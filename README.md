@@ -1,1 +1,1 @@
-Find projects I created in DPI-851M Data Viz and Information here. 
+Use this repository to store completed and in progress projects for class. 
