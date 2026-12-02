@@ -1,0 +1,9 @@
+model,sample,n_states,predictor,coef_log,se,rate_ratio_per_doubling,ci_low,ci_high,pct_change_per_doubling,p_value,alpha,loglik
+Both predictors,All states and D.C.,51,Operating data centers,-0.0155,0.097,0.985,0.814,1.191,-1.5,0.8733,0.614,-153.307
+Both predictors,All states and D.C.,51,Proposed projects,0.5104,0.1118,1.666,1.338,2.074,66.6,0.0,0.614,-153.307
+Both predictors,Without Virginia and Texas,49,Operating data centers,0.0391,0.0965,1.04,0.861,1.256,4.0,0.6849,0.531,-143.198
+Both predictors,Without Virginia and Texas,49,Proposed projects,0.5763,0.1114,1.779,1.43,2.213,77.9,0.0,0.531,-143.198
+Operating alone,All states and D.C.,51,Operating data centers,0.2584,0.0868,1.295,1.092,1.535,29.5,0.0029,0.904,-162.188
+Operating alone,Without Virginia and Texas,49,Operating data centers,0.3083,0.1013,1.361,1.116,1.66,36.1,0.0024,0.905,-154.348
+Proposals alone,All states and D.C.,51,Proposed projects,0.5003,0.0923,1.649,1.376,1.976,64.9,0.0,0.615,-153.319
+Proposals alone,Without Virginia and Texas,49,Proposed projects,0.598,0.0974,1.818,1.502,2.201,81.8,0.0,0.53,-143.281

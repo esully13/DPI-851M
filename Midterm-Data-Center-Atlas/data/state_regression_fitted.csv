@@ -1,0 +1,52 @@
+State,Operating sites,Proposals,Local restrictions,expected,pearson_resid
+Washington,17,5,17,4.4,3.12
+Tennessee,4,8,20,6.1,2.58
+Wisconsin,2,18,29,10.7,2.03
+North Carolina,7,25,32,13.2,1.71
+Michigan,1,25,31,13.6,1.54
+Kansas,0,11,17,7.8,1.36
+Florida,0,11,16,7.8,1.21
+West Virginia,0,12,0,8.3,-1.17
+Texas,64,166,4,49.6,-1.15
+Wyoming,0,6,0,5.3,-1.12
+South Carolina,2,9,13,6.7,1.08
+Delaware,0,3,0,3.5,-1.05
+Louisiana,1,13,1,8.6,-1.04
+Maine,0,4,8,4.1,1.02
+Mississippi,1,9,1,6.7,-0.98
+Hawaii,0,1,0,2.1,-0.96
+Nevada,4,14,2,8.9,-0.91
+Montana,0,5,1,4.7,-0.87
+District of Columbia,0,0,0,1.3,-0.84
+North Dakota,3,4,1,4.0,-0.81
+Virginia,180,286,27,72.2,-0.79
+Pennsylvania,41,71,11,26.9,-0.73
+Alabama,4,10,11,7.1,0.64
+Oregon,9,13,4,8.3,-0.61
+Ohio,18,49,31,21.0,0.59
+Idaho,0,4,2,4.1,-0.55
+Iowa,5,19,6,11.0,-0.54
+New Hampshire,1,1,1,2.1,-0.49
+Georgia,85,102,21,34.5,-0.49
+Missouri,5,30,9,15.1,-0.49
+Alaska,1,1,1,2.1,-0.49
+California,9,38,11,17.7,-0.46
+South Dakota,0,3,2,3.5,-0.45
+Nebraska,6,3,2,3.3,-0.42
+Oklahoma,5,9,9,6.6,0.42
+Arizona,9,22,8,12.0,-0.4
+New Mexico,5,5,3,4.5,-0.37
+Colorado,4,8,8,6.1,0.35
+Illinois,5,36,22,17.2,0.34
+New Jersey,5,10,5,7.1,-0.33
+Connecticut,0,4,3,4.1,-0.29
+Utah,0,14,7,9.2,-0.28
+Maryland,3,12,10,8.0,0.28
+Massachusetts,2,3,4,3.4,0.19
+Rhode Island,0,0,1,1.3,-0.17
+Vermont,0,0,1,1.3,-0.17
+Kentucky,2,18,12,10.7,0.14
+Indiana,7,37,19,17.5,0.11
+Minnesota,2,13,9,8.6,0.06
+New York,15,21,12,11.5,0.05
+Arkansas,2,6,5,5.1,-0.03

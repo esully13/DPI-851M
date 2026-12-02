@@ -1,0 +1,498 @@
+fips,policy_id,locality,state,name,category,status,end_date_moratorium,last_action_date,rank
+01015,72431,"Anniston, Calhoun County",Alabama,Data center moratorium (1 year),Moratorium in effect,Passed,2027-08-18,2026-08-18,2
+01073,72432,"Birmingham, Jefferson County",Alabama,Data center zoning ordinance,Zoning & siting rules only,Passed,,2026-06-09,4
+01073,72433,"Birmingham, Jefferson County",Alabama,Data center moratorium (6 months),Moratorium expired,Passed,2026-09-03,2026-03-03,3
+01043,72434,"Cullman, City of Cullman",Alabama,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-22,2026-06-22,2
+01003,72435,"Foley, Baldwin County",Alabama,Data center moratorium (6 months),Moratorium in effect,Passed,2027-03-08,2026-09-08,2
+01049,72436,"Fort Payne, DeKalb County",Alabama,Data center moratorium (6 months),Moratorium in effect,Passed,2026-12-16,2026-06-16,2
+01117,72437,"Harpersville, Shelby County",Alabama,Data center moratorium (6 months),Moratorium in effect,Passed,2027-03-01,2026-09-01,2
+01073,72438,"Homewood, Jefferson County",Alabama,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-22,2026-06-22,2
+45059,72439,Laurens County,South Carolina,Data center moratorium (1 year),Moratorium in effect,Passed,2027-09-14,2026-09-14,2
+01073,72440,"Leeds, Jefferson, St. Clair, Shelby Counties",Alabama,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-08,2026-06-08,2
+01115,72440,"Leeds, Jefferson, St. Clair, Shelby Counties",Alabama,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-08,2026-06-08,2
+01117,72440,"Leeds, Jefferson, St. Clair, Shelby Counties",Alabama,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-08,2026-06-08,2
+01103,72441,Morgan County,Alabama,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-23,2026-06-23,2
+01117,72442,"Westover, Shelby County",Alabama,Data center moratorium (6 months),Moratorium expired,Passed,2026-02-18,2026-08-18,3
+02020,72443,Anchorage,Alaska,Data center zoning ordinance,Zoning & siting rules only,Passed,,2026-03-27,4
+04013,72444,"Chandler, Maricopa County",Arizona,Ord. No. 5033 Amendment to City Code,Zoning & siting rules only,Passed,,2022-12-08,4
+04019,72445,"Marana, Pima, Pinal Counties",Arizona,Amendment of Title 17 (Land Development),Zoning & siting rules only,Passed,,2025-12-17,4
+04021,72445,"Marana, Pima, Pinal Counties",Arizona,Amendment of Title 17 (Land Development),Zoning & siting rules only,Passed,,2025-12-17,4
+04013,72446,Maricopa County,Arizona,Amendment to Maricopa County Zoning Ordinance,Zoning & siting rules only,Passed,,2025-12-10,4
+04013,72447,"Mesa, Maricopa County",Arizona,Data Center and PAD Ordinance,Zoning & siting rules only,Passed,,2025-07-08,4
+04015,72448,Mohave County,Arizona,Amendment to Mohave County Zoning Ordinance,Zoning & siting rules only,Passed,,2025-12-01,4
+04013,72449,"Phoenix, Maricopa County",Arizona,"Amends §§ 202, 507 Tab A.II.D and 647.A.2, data centers",Zoning & siting rules only,Passed,,2025-07-02,4
+04021,72450,Pinal County,Arizona,Major Comprehensive Plan Amendment,Zoning & siting rules only,Passed,,2025-11-19,4
+04013,72451,"Tempe, Maricopa County",Arizona,Amendment of Tempe Zoning and Development Code,Zoning & siting rules only,Passed,,2025-07-01,4
+05015,72452,Carroll County,Arkansas,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-16,2026-06-16,2
+05063,72453,Independence County,Arkansas,Data center moratorium (5 years),Moratorium in effect,Passed,2031-08-31,2026-08-10,2
+05087,72454,Madison County,Arkansas,Data center moratorium (3 years),Moratorium in effect,Passed,2029-08-31,2026-08-17,2
+05115,72455,"Russellville, Pope County",Arkansas,Data center moratorium (6 months),Moratorium in effect,Passed,2027-01-15,2026-07-15,2
+05139,72456,Union County,Arkansas,Data center moratorium (1 year),Moratorium in effect,Passed,2027-07-09,2026-06-30,2
+06065,72457,"Desert Hot Springs, Riverside County",California,Data center moratorium (45 days),Moratorium in effect,Passed,2028-06-16,2026-06-16,2
+06073,72458,"Escondido, San Diego County",California,Data center moratorium (45 days),Moratorium expired,Passed,2026-10-10,2026-08-26,3
+06025,72459,Imperial County,California,Data center moratorium (45 days),Moratorium in effect,Passed,2027-05-29,2026-06-16,2
+06065,72460,"Indio, Riverside County",California,Data center moratorium (45 days),Moratorium expired,Passed,2026-10-16,2026-06-03,3
+06065,72461,"Lake Elsinore, Riverside County",California,Data center moratorium (45 days),Moratorium expired,Passed,2026-10-10,2026-08-25,3
+06045,72462,Mendocino County,California,Data center moratorium (45 days),Moratorium expired,Passed,2026-10-16,2026-09-01,3
+06037,72463,"Monterey Park, Los Angeles County",California,Data center moratorium (45-day),Moratorium expired,Signed/Enacted,2026-06-02,2026-01-21,3
+06037,72464,"Monterey Park, Los Angeles County",California,Data center ban,Ban,Passed,,2026-06-02,1
+06013,72465,"Oakley, Contra Costa County",California,Data center moratorium (45 days),Moratorium in effect,Passed,2027-04-14,2026-04-14,2
+06065,72466,"Palm Springs, Riverside County",California,Data center moratorium (45 days),Moratorium expired,Passed,2026-10-10,2026-08-26,3
+06107,72467,Tulare County,California,Data center moratorium (45 days),Moratorium expired,Passed,2026-10-02,2026-08-18,3
+08013,72468,Boulder County,Colorado,Data center moratorium (6 months),Moratorium in effect,Passed,2026-12-02,2026-06-02,2
+08014,72469,Broomfield,Colorado,Data center moratorium (18 months),Moratorium in effect,Passed,2028-01-07,2026-07-07,2
+08031,72470,Denver,Colorado,Data center moratorium (1 year),Moratorium in effect,Passed,2027-05-21,2026-05-21,2
+08059,72471,Jefferson County,Colorado,Data center moratorium (10 months),Moratorium in effect,Passed,2027-03-19,2026-05-19,2
+08069,72472,Larimer County,Colorado,Data center moratorium,Moratorium in effect,Passed,2027-02-25,2026-01-27,2
+08123,72473,"Mead, Weld County",Colorado,Data center moratorium (1 year),Moratorium in effect,Passed,2027-08-26,2026-08-31,2
+08041,72474,"Monument, El Paso County",Colorado,Data center moratorium (6 months),Moratorium in effect,Passed,2027-01-20,2026-07-20,2
+08119,72475,"Woodland Park, Teller County",Colorado,Data center moratorium (18 months),Moratorium in effect,Passed,2028-01-18,2026-07-16,2
+09011,72476,"Groton, New London County",Connecticut,Data center moratorium (1 year)/Data center ban,Ban,Passed,2023-06-21,2022-06-21,1
+09005,72477,"Morris, Litchfield County",Connecticut,Data center moratorium (1 year),Moratorium in effect,Passed,2027-05-19,2026-05-19,2
+09009,72478,"West Haven, New Haven County",Connecticut,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-08,2026-06-08,2
+12017,72480,Citrus County,Florida,Data center moratorium (1 year),Moratorium in effect,Passed,2027-05-26,2026-05-26,2
+12019,72481,Clay County,Florida,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-23,2026-06-23,2
+12027,72482,DeSoto County,Florida,Data center moratorium (1 year),Moratorium in effect,Passed,2027-07-28,2026-07-28,2
+12053,72483,Hernando County,Florida,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-23,2026-06-23,2
+12063,72484,Jackson County,Florida,Data center ban,Ban,Passed,,2026-06-09,1
+12069,72485,Lake County,Florida,Data center moratorium (90 days),Moratorium in effect,Passed,2027-09-23,2026-06-23,2
+12105,72486,"Lakeland, Polk County",Florida,Data center moratorium (1 year),Moratorium in effect,Passed,2027-08-03,2026-08-03,2
+12073,72487,Leon County,Florida,Data center moratorium (18 months),Moratorium in effect,Passed,2028-04-13,2026-10-13,2
+12075,72488,Levy County,Florida,Data center moratorium (1 year),Moratorium in effect,Passed,2027-09-30,2026-09-08,2
+12089,72489,Nassau County,Florida,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-08,2026-06-08,2
+12101,72491,Pasco County,Florida,Data center moratorium (1 year),Moratorium in effect,Passed,2027-07-14,2026-07-14,2
+12105,72492,Polk County,Florida,Tax exemption for Fort meade data center,Other local rule,Passed,,2025-11-12,5
+12105,72493,Polk County,Florida,Rezoning for hyperscale data center,Zoning & siting rules only,Passed,,2026-04-15,4
+12115,72494,Sarasota County,Florida,Data center moratorium (1 year),Moratorium in effect,Passed,2027-07-08,2026-07-08,2
+12133,72496,Washington County,Florida,Data center moratorium (1 year),Moratorium in effect,Passed,2027-08-20,2026-08-20,2
+12101,72497,"Zephyrhills, Pasco County",Florida,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-22,2026-06-22,2
+13095,72498,"Albany, Dougherty County",Georgia,Data center moratorium (180 days),Moratorium in effect,Passed,2027-02-27,2026-08-31,2
+13059,72499,Athens-Clarke County,Georgia,Data center moratorium,Moratorium expired,Passed,2026-04-07,2025-12-01,3
+13121,72500,"Atlanta, Fulton, DeKalb Counties",Georgia,Data center definition in zoning,Zoning & siting rules only,Signed/Enacted,,2024-09-04,4
+13089,72500,"Atlanta, Fulton, DeKalb Counties",Georgia,Data center definition in zoning,Zoning & siting rules only,Signed/Enacted,,2024-09-04,4
+13121,72501,"Atlanta, Fulton, DeKalb Counties",Georgia,"Data Center Ban in certain areas, Special Use Permit elsewhere",Ban,Signed/Enacted,,2025-06-01,1
+13089,72501,"Atlanta, Fulton, DeKalb Counties",Georgia,"Data Center Ban in certain areas, Special Use Permit elsewhere",Ban,Signed/Enacted,,2025-06-01,1
+13245,72502,Augusta-Richmond County,Georgia,Data center moratorium (60 days),Moratorium expired,Passed,2026-09-15,2026-07-21,3
+13015,72503,Bartow County,Georgia,Definition. Data Center.,Zoning & siting rules only,Signed/Enacted,,2025-01-01,4
+13039,72504,Camden County,Georgia,Data center moratorium (6 months),Moratorium in effect,Passed,2026-12-05,2026-05-05,2
+13057,72505,Cherokee County,Georgia,Data center moratorium (30 days),Moratorium expired,Passed,2026-08-21,2026-07-21,3
+13063,72506,Clayton County,Georgia,Moratorium on New Data Centers in Clayton County,Moratorium in effect,Passed,2026-12-31,2025-09-03,2
+13063,72507,Clayton County,Georgia,,Other local rule,Passed,,2025-06-12,5
+13077,72508,Coweta County,Georgia,Coweta County Data Center Ordinance (Zoning & Development Standards for Data Centers),Zoning & siting rules only,Signed/Enacted,,2025-12-16,4
+13089,72510,DeKalb County,Georgia,Data center moratorium,Moratorium in effect,Passed,2027-03-30,2025-07-08,2
+13095,72511,Dougherty County,Georgia,Data center moratorium (45 days),Moratorium in effect,Passed,2027-02-27,2026-08-31,2
+13097,72512,Douglas County,Georgia,Data center moratorium,Moratorium expired,Passed,2026-06-17,2026-03-17,3
+13169,72513,Jones County,Georgia,Jones County Data Center Zoning Ordinance (Unified Development Ordinance Amendment),Zoning & siting rules only,Passed,,2026-01-01,4
+13169,72514,Jones County,Georgia,Data center moratorium (90 days),Moratorium expired,Signed/Enacted,2026-01-19,2025-10-21,3
+13169,72515,Jones County,Georgia,Data center zoning amendment,Zoning & siting rules only,Passed,,2026-01-16,4
+13185,72516,Lowndes County,Georgia,Data center moratorium (60 days),Moratorium expired,Passed,2026-08-25,2026-08-25,3
+13247,72517,Rockdale County,Georgia,Data center moratorium (180 days),Moratorium expired,Passed,2026-09-08,2026-03-10,3
+13051,72518,"Savannah, Chatham County",Georgia,Data center moratorium (155 days),Moratorium in effect,Passed,2027-01-29,2026-08-27,2
+13285,72520,Troup County,Georgia,Data center moratorium,Moratorium expired,Signed/Enacted,2026-05-08,2025-09-16,3
+16005,72521,Bannock County,Idaho,Data center moratorium,Moratorium in effect,Passed,2027-01-26,2026-07-30,2
+16055,72522,Kootenai County,Idaho,Data center moratorium (6 months),Moratorium expired,Passed,2025-08-27,2025-02-27,3
+17043,72523,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,City of Aurora data center Moratorium,Moratorium expired,Passed,2026-03-23,2025-09-25,3
+17089,72523,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,City of Aurora data center Moratorium,Moratorium expired,Passed,2026-03-23,2025-09-25,3
+17093,72523,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,City of Aurora data center Moratorium,Moratorium expired,Passed,2026-03-23,2025-09-25,3
+17197,72523,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,City of Aurora data center Moratorium,Moratorium expired,Passed,2026-03-23,2025-09-25,3
+17043,72524,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,City of Aurora data center zoning ordinance - Performance Standards and reporting,Zoning & siting rules only,Passed,,2026-03-24,4
+17089,72524,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,City of Aurora data center zoning ordinance - Performance Standards and reporting,Zoning & siting rules only,Passed,,2026-03-24,4
+17093,72524,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,City of Aurora data center zoning ordinance - Performance Standards and reporting,Zoning & siting rules only,Passed,,2026-03-24,4
+17197,72524,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,City of Aurora data center zoning ordinance - Performance Standards and reporting,Zoning & siting rules only,Passed,,2026-03-24,4
+17043,72525,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,City of Aurora data center zoning ordinance - Conditional Use,Zoning & siting rules only,Passed,,2026-03-24,4
+17089,72525,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,City of Aurora data center zoning ordinance - Conditional Use,Zoning & siting rules only,Passed,,2026-03-24,4
+17093,72525,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,City of Aurora data center zoning ordinance - Conditional Use,Zoning & siting rules only,Passed,,2026-03-24,4
+17197,72525,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,City of Aurora data center zoning ordinance - Conditional Use,Zoning & siting rules only,Passed,,2026-03-24,4
+17043,72526,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,"City of Aurora data center zoning ordinance - ORI, M1, M2",Zoning & siting rules only,Passed,,2026-03-24,4
+17089,72526,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,"City of Aurora data center zoning ordinance - ORI, M1, M2",Zoning & siting rules only,Passed,,2026-03-24,4
+17093,72526,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,"City of Aurora data center zoning ordinance - ORI, M1, M2",Zoning & siting rules only,Passed,,2026-03-24,4
+17197,72526,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,"City of Aurora data center zoning ordinance - ORI, M1, M2",Zoning & siting rules only,Passed,,2026-03-24,4
+17043,72527,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,City of Aurora data center zoning ordinance - Building code,Zoning & siting rules only,Passed,,2026-03-24,4
+17089,72527,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,City of Aurora data center zoning ordinance - Building code,Zoning & siting rules only,Passed,,2026-03-24,4
+17093,72527,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,City of Aurora data center zoning ordinance - Building code,Zoning & siting rules only,Passed,,2026-03-24,4
+17197,72527,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,City of Aurora data center zoning ordinance - Building code,Zoning & siting rules only,Passed,,2026-03-24,4
+17113,72528,"Bloomington, McLean County",Illinois,Data center moratorium (6 months),Moratorium expired,Passed,2026-11-26,2026-05-26,3
+17007,72529,Boone County,Illinois,Ordinance No. 2024?14,Zoning & siting rules only,Passed,,2024-08-07,4
+17019,72530,Champaign County,Illinois,Zoning Amendment (Case 030-AT-21),Zoning & siting rules only,Passed,,2024-08-11,4
+17019,72531,Champaign County,Illinois,"Zoning Cases: 109?AM?23, 110?S?23, 111?S?23, and 112?V?23",Zoning & siting rules only,Passed,,2022-05-19,4
+17019,72532,Champaign County,Illinois,Data center moratorium (1 year),Moratorium in effect,Passed,2027-04-23,2026-04-23,2
+17031,72533,Cook County,Illinois,Village Ordinance #3519,Zoning & siting rules only,Passed,,2025-02-27,4
+17031,72534,Cook County,Illinois,Ordiance No. SO2024-0008201,Zoning & siting rules only,Signed/Enacted,,2025-01-01,4
+17043,72536,DuPage County,Illinois,Ordiance No. 3826,Zoning & siting rules only,Passed,,2024-08-21,4
+17043,72537,DuPage County,Illinois,Ordiance No. 2025- 105,Zoning & siting rules only,Passed,,2024-08-07,4
+17049,72538,Effingham County,Illinois,"Ordinance No.?017?2024, Appendix?B (Zoning Ordinance No.?44?89)",Zoning & siting rules only,Passed,,2025-03-01,4
+17093,72539,Kendall County,Illinois,Data Center Development Standards,Other local rule,Passed,,2025-06-27,5
+17097,72540,Lake County,Illinois,Data center moratorium (8 months),Moratorium in effect,Passed,2027-05-10,2026-09-10,2
+17107,72541,Logan County,Illinois,Data center moratorium (1-year),Moratorium expired,Passed,2026-06-29,2026-02-24,3
+17029,72542,"Mattoon, Coles County",Illinois,Data center moratorium (1 year),Moratorium in effect,Passed,2027-09-03,2026-09-03,2
+17113,72544,"Normal, McLean County",Illinois,Data center moratorium (6 months),Moratorium expired,Passed,2026-11-30,2026-05-15,3
+17197,72545,Will County,Illinois,Ordinance 2024?50,Zoning & siting rules only,Signed/Enacted,,2024-11-26,4
+17197,72546,Will County,Illinois,HG?2502?A,Zoning & siting rules only,Signed/Enacted,,2025-02-27,4
+18011,72547,Boone County,Indiana,Data center moratorium,Moratorium in effect,Passed,2027-06-15,2026-06-15,2
+18029,72548,Dearborn County,Indiana,Data center moratorium (1 year),Moratorium in effect,Passed,2027-02-25,2026-02-25,2
+18039,72549,"Elkhart, Elkhart County",Indiana,Data center moratorium,Moratorium in effect,Passed,2027-12-31,2026-08-27,2
+18047,72550,Franklin County,Indiana,Data center moratorium (1-year),Moratorium in effect,Passed,2027-02-24,2026-02-26,2
+18049,72551,Fulton County,Indiana,Data center moratorium (1 year),Moratorium in effect,Passed,2027-03-02,2026-03-02,2
+18097,72553,"Indianapolis, Marion County",Indiana,Data center moratorium,Moratorium in effect,Passed,2027-12-31,2026-08-19,2
+18085,72554,Kosciusko County,Indiana,Zoning Ordinance Amendment to Classify Data Centers as Exceptional Uses in Heavy Industrial (I-3) Districts.,Zoning & siting rules only,Signed/Enacted,,2025-05-25,4
+18095,72555,Madison County,Indiana,Data center moratorium extension (12 months),Moratorium in effect,Passed,2027-06-16,2026-06-16,2
+18099,72556,Marshall County,Indiana,Data center ban,Ban,Passed,,2026-04-20,1
+18099,72557,Marshall County,Indiana,Data center moratorium,Moratorium expired,Passed,2026-04-20,2025-01-23,3
+18119,72558,Owen County,Indiana,Data center moratorium (1 year),Moratorium in effect,Passed,2027-09-22,2026-09-22,2
+18131,72559,Pulaski County,Indiana,Data center moratorium (1 year),Moratorium in effect,Passed,2027-02-02,2026-02-02,2
+18133,72560,Putnam County,Indiana,Data center moratorium,Moratorium expired,Passed,2026-11-17,2025-11-17,3
+18145,72561,Shelby County,Indiana,Data center moratorium (6-month),Moratorium expired,Passed,2026-08-23,2026-02-23,3
+18147,72562,Spencer County,Indiana,Data center moratorium,Moratorium in effect,Passed,2027-09-22,2026-09-22,2
+18149,72563,Starke County,Indiana,Data center moratorium (1 year),Moratorium in effect,Passed,2026-12-15,2025-12-15,2
+18181,72564,White County,Indiana,Ban on data centers,Ban,Passed,,2026-07-21,1
+18181,72565,White County,Indiana,Data center moratorium,Moratorium expired,Passed,2026-07-21,2025-10-20,3
+18011,72566,"Zionsville, Boone County",Indiana,Data center moratorium (1 year),Moratorium in effect,Passed,2027-09-21,2026-09-21,2
+19001,72567,Adair County,Iowa,Data center moratorium,Moratorium expired,Passed,2026-11-08,2026-03-11,3
+19039,72568,Clarke County,Iowa,Data center moratorium (1 year),Moratorium in effect,Passed,2027-05-26,2026-06-01,2
+19061,72570,Dubuque County,Iowa,Data center moratorium (1 year),Moratorium in effect,Passed,2027-05-26,2026-05-26,2
+19103,72571,Johnson County,Iowa,Data center moratorium (1 year),Moratorium expired,Passed,2026-11-08,2025-11-06,3
+19121,72572,Madison County,Iowa,Data center moratorium (1-year),Moratorium in effect,Passed,2027-05-26,2026-05-26,2
+19127,72573,Marshall County,Iowa,Data center moratorium (6 months),Moratorium in effect,Passed,2027-03-23,2026-09-23,2
+20013,72574,Brown County,Kansas,Data center moratorium (18 months),Moratorium in effect,Passed,2027-09-02,2026-03-02,2
+20031,72575,Coffey County,Kansas,Data center moratorium (1 year),Moratorium in effect,Passed,2027-05-11,2026-05-11,2
+20015,72576,"El Dorado, Butler County",Kansas,Data center moratorium (3 months),Moratorium expired,Passed,2026-11-30,2026-07-14,3
+20061,72577,Geary County,Kansas,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-22,2026-06-22,2
+20079,72578,Harvey County,Kansas,Data center moratorium,Moratorium in effect,Passed,2028-12-31,2026-01-13,2
+20087,72579,Jefferson County,Kansas,Data center moratorium (1 year),Moratorium in effect,Passed,2027-05-04,2026-05-04,2
+20095,72580,Kingman County,Kansas,Data center moratorium,Moratorium in effect,Passed,2027-08-09,2026-02-09,2
+20045,72581,"Lawrence, Douglas County",Kansas,Data center moratorium (2 years),Moratorium in effect,Passed,2028-07-14,2026-07-14,2
+20103,72582,Leavenworth County,Kansas,Data center moratorium (90 days),Moratorium expired,Passed,2026-08-11,2026-05-13,3
+20111,72583,Lyon County,Kansas,Data center moratorium (6 months),Moratorium in effect,Passed,2027-01-23,2026-07-23,2
+20113,72584,McPherson County,Kansas,Data center moratorium,Moratorium expired,Passed,2026-12-01,2026-02-13,3
+20121,72585,Miami County,Kansas,Data center moratorium (3 years),Moratorium in effect,Passed,2029-05-04,2026-05-04,2
+20161,72586,Riley County,Kansas,Data center moratorium (6 months),Moratorium expired,Passed,2026-11-12,2026-05-18,3
+20169,72587,Saline County,Kansas,Data center moratorium (1 year),Moratorium in effect,Passed,2029-03-01,2026-03-18,2
+20173,72588,Sedgwick County,Kansas,Data center moratorium (90 days),Moratorium in effect,Passed,2026-12-24,2026-01-14,2
+20155,72589,"South Hutchinson, Reno County",Kansas,Data center moratorium (1 year),Moratorium in effect,Passed,2027-05-26,2026-05-26,2
+20177,72590,"Topeka, Shawnee County",Kansas,Data center moratorium (1 year),Moratorium in effect,Passed,2027-07-14,2026-07-14,2
+21003,72591,Allen County,Kentucky,Data center moratorium (2 years),Moratorium in effect,Passed,2028-06-10,2026-06-10,2
+21019,72592,"Ashland, Boyd County",Kentucky,Data center moratorium (6 months),Moratorium expired,Passed,2026-08-26,2026-02-26,3
+21019,72593,Boyd County,Kentucky,Data center moratorium (6 months),Moratorium in effect,Passed,2027-01-09,2026-07-09,2
+21021,72594,Boyle County,Kentucky,Data center moratorium,Moratorium in effect,Passed,2027-06-09,2026-06-09,2
+21031,72595,Butler County,Kentucky,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-26,2026-06-26,2
+21009,72596,"Cave City, Barren County",Kentucky,Data center moratorium (1 year),Moratorium in effect,Passed,2027-05-20,2026-05-20,2
+21059,72597,Daviess County,Kentucky,Data center moratorium (1 year),Moratorium in effect,Passed,2027-05-28,2026-05-28,2
+21067,72598,"Lexington, Fayette County",Kentucky,Data center moratorium,Moratorium expired,Passed,2026-10-31,2026-06-09,3
+21111,72599,"Louisville, Jefferson County",Kentucky,Data center moratorium (6 months),Moratorium in effect,Passed,2027-02-13,2026-08-13,2
+21163,72600,Meade County,Kentucky,Data center moratorium (1 year),Moratorium in effect,Passed,2027-01-13,2026-01-13,2
+21167,72601,Mercer County,Kentucky,Data center moratorium (1 year),Moratorium in effect,Passed,2027-08-11,2026-08-11,2
+21185,72602,Oldham County,Kentucky,Data center moratorium (150 days),Moratorium expired,Passed,2026-10-06,2025-06-09,3
+22071,72603,New Orleans,Louisiana,Data center moratorium (1 year),Moratorium in effect,Passed,2027-01-28,2026-01-28,2
+23005,72604,"Brunswick, Cumberland County",Maine,Data center moratorium (180 days),Moratorium expired,Passed,2026-09-28,2026-04-01,3
+23029,72605,"Eastport, Washington County",Maine,Data center moratorium (6 months),Moratorium in effect,Passed,2027-02-13,2026-08-13,2
+23017,72606,"Peru, Oxford County",Maine,Temporary Moratorium of the Development and Permitting of Data Centers,Moratorium in effect,Passed,2027-05-02,2026-11-03,2
+23031,72607,"Sanford, York County",Maine,Data center moratorium (91 days),Moratorium in effect,Passed,2027-01-31,2026-08-04,2
+23005,72608,"Scarborough, Cumberland County",Maine,Data center moratorium (180 days),Moratorium expired,Passed,2026-09-28,2026-04-01,3
+23013,72609,"Warren, Knox County",Maine,Data center moratorium (180 days),Moratorium expired,Passed,2026-11-15,2026-05-19,3
+23031,72610,"Wells, York County",Maine,An Ordinance to Establish a Retroactive Ordinance on Data Centers,Moratorium in effect,Passed,2026-12-13,2026-06-16,2
+23015,72611,"Wiscasset, Lincoln County",Maine,"Wiscasset Data Center Moratorium
+Ordinance",Moratorium in effect,Passed,2027-05-03,2026-11-03,2
+24510,72612,Baltimore City,Maryland,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-16,2026-06-16,2
+24005,72613,Baltimore County,Maryland,Zoning Regulations - Data Center Study,Zoning & siting rules only,Passed,,2026-01-05,4
+24005,72614,Baltimore County,Maryland,Data center moratorium,Moratorium in effect,Passed,2027-12-31,2026-09-22,2
+24009,72615,Calvert County,Maryland,Data center moratorium (6 months),Moratorium in effect,Passed,2027-02-28,2026-08-28,2
+24013,72616,Carroll County,Maryland,Data center moratorium (12 months),Moratorium in effect,Passed,2028-02-19,2026-02-01,2
+24025,72618,Harford County,Maryland,Data center ban,Ban,Passed,,2026-06-10,1
+24027,72619,Howard County,Maryland,Data center moratorium (18 months),Moratorium in effect,Passed,2027-11-02,2026-06-01,2
+24031,72620,Montgomery County,Maryland,Data center moratorium (18 months),Moratorium in effect,Passed,2028-01-28,2026-07-28,2
+24033,72621,Prince George's County,Maryland,Data center moratorium (2 years),Moratorium in effect,Passed,2028-07-07,2025-09-16,2
+24035,72622,Queen Anne's County,Maryland,Data center moratorium,Moratorium in effect,Passed,2027-06-04,2026-06-04,2
+25011,72623,"Greenfield, Franklin County",Massachusetts,Data center moratorium (1 year),Moratorium in effect,Passed,2027-09-16,2026-09-16,2
+25017,72624,"Lowell, Middlesex County",Massachusetts,Data center moratorium (360 days),Moratorium in effect,Passed,2027-03-05,2026-03-10,2
+25011,72625,"Shutesbury, Franklin County",Massachusetts,Data center moratorium (1 year),Moratorium expired,Passed,2026-06-30,2025-09-30,3
+25013,72626,"Westfield, Hampden County",Massachusetts,Data center moratorium (1 year),Moratorium in effect,Passed,2027-07-06,2026-07-06,2
+26099,72627,"Armada Township, Macomb County",Michigan,Data center moratorium,Moratorium expired,Passed,2026-07-13,2026-01-14,3
+26161,72628,"Augusta Township, Washtenaw County",Michigan,Referendum vote on conditional rezoning ordinance in May 2026 election,Zoning & siting rules only,Passed,,2026-02-01,4
+26107,72630,"Big Rapids Township, Mecosta County",Michigan,Industrial Park — Intent and Permitted Uses,Ban,Passed,,2025-12-02,1
+26077,72631,"Comstock Township, Kalamazoo County",Michigan,Data center moratorium (1 year),Moratorium in effect,Passed,2027-03-16,2026-03-16,2
+26163,72632,"Dearborn Heights, Wayne County",Michigan,Data center moratorium (1-year),Moratorium in effect,Passed,2027-02-24,2026-02-24,2
+26163,72633,"Detroit, Wayne County",Michigan,Detroit Zoning District “SD3” Sec. 50?11?261,Zoning & siting rules only,Passed,,2019-08-07,4
+26115,72634,"Dundee Township, Monroe County",Michigan,Data center moratorium,Moratorium in effect,Passed,2027-06-22,2025-10-14,2
+26065,72635,"East Lansing, Ingham County",Michigan,Data center moratorium (6 months),Moratorium in effect,Passed,2027-03-17,2026-03-17,2
+26049,72636,"Flint, Genesee County",Michigan,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-08,2026-06-08,2
+26049,72637,"Grand Blanc Township, Genesee County",Michigan,Data center moratorium (1 year),Moratorium in effect,Passed,2027-01-21,2026-01-21,2
+26107,72638,"Green Charter Township, Mecosta County",Michigan,Resolution Enacting a Temporary One?Year Moratorium on Data Center Facilities,Moratorium in effect,Passed,2026-12-09,2025-12-09,2
+26165,72639,"Haring Township, Wexford County",Michigan,Data center moratorium (6 months),Moratorium in effect,Passed,2027-01-10,2026-07-14,2
+26077,72642,"Kalamazoo, Kalamazoo County",Michigan,Data center moratorium (1 year),Moratorium in effect,Passed,2027-08-17,2026-08-17,2
+26161,72643,"Manchester Township, Washtenaw County",Michigan,Data center moratorium (2 years),Moratorium in effect,Passed,2027-10-14,2025-10-14,2
+26025,72644,"Marengo Township, Calhoun County",Michigan,Data center moratorium (1 year),Moratorium in effect,Passed,2027-02-24,2026-02-24,2
+26065,72645,"Mason, Ingham County",Michigan,An Ordinance to Amend the City Code to Create a Technology Innovation (M?3) Zoning District and Related Zoning Amendments,Zoning & siting rules only,Passed,,2026-02-02,4
+26065,72646,"Meridian Township, Ingham County",Michigan,Data center moratorium (6 months),Moratorium expired,Passed,2026-11-19,2026-05-19,3
+26125,72648,"Northville, Oakland, Wayne Counties",Michigan,Data center moratorium (12 months),Moratorium in effect,Passed,2027-01-06,2026-01-06,2
+26163,72648,"Northville, Oakland, Wayne Counties",Michigan,Data center moratorium (12 months),Moratorium in effect,Passed,2027-01-06,2026-01-06,2
+26163,72649,"Northville, Wayne County",Michigan,Data center moratorium (1 year),Moratorium in effect,Passed,2027-01-06,2026-01-06,2
+26161,72650,"Pittsfield Township, Washtenaw County",Michigan,Resolution Enacting a Temporary Moratorium on Approval of Data Centers,Moratorium expired,Passed,2026-11-09,2025-11-20,3
+26125,72651,"Pontiac, Oakland County",Michigan,Data center moratorium (6 months),Moratorium expired,Passed,2026-07-21,2026-01-21,3
+26145,72652,"Saginaw, Saginaw County",Michigan,Data center moratorium (6 months),Moratorium expired,Passed,2026-07-13,2026-01-13,3
+26161,72653,"Saline, Washtenaw County",Michigan,Data center moratroium,Moratorium in effect,Passed,2027-01-12,2026-01-12,2
+26125,72654,"Springfield Township, Oakland County",Michigan,Data center moratorium (180 days),Moratorium expired,Passed,2026-07-06,2026-01-07,3
+26099,72655,"Sterling Heights, Macomb County",Michigan,Data center moratorium (1 year),Moratorium in effect,Passed,2027-02-03,2026-02-03,2
+26099,72656,"Washington Township, Macomb County",Michigan,Data center moratorium (6 months),Moratorium expired,Passed,2026-11-23,2026-05-23,3
+26125,72657,"Waterford Township, Oakland County",Michigan,Data center moratorium (6 months),Moratorium expired,Passed,2026-09-23,2026-03-23,3
+26121,72658,"White River Township, Muskegon County",Michigan,Data center moratorium,Moratorium expired,Passed,2026-08-17,2026-02-18,3
+26125,72659,"Wixom, Oakland County",Michigan,Data center moratorium (6 months),Moratorium expired,Passed,2026-09-24,2026-03-24,3
+26161,72660,"Ypsilanti Township, Washtenaw County",Michigan,Zoning Ordinance Amendment to Restrict Data Centers to Industrial and Commercial Revitalization (ICR) District,Zoning & siting rules only,Passed,,2025-08-22,4
+26161,72661,"Ypsilanti Township, Washtenaw County",Michigan,Data center moratorium (1 year),Moratorium in effect,Passed,2027-04-22,2026-04-22,2
+27053,72662,"Bloomington, Hennepin County",Minnesota,Data Center Standards Ordinance,Zoning & siting rules only,Passed,,2024-09-05,4
+27035,72663,"Brainerd, Crow Wing County",Minnesota,Data Center Ordinance Regulating Data Centers in Brainerd (amends the city zoning code to regulate data centers),Zoning & siting rules only,Signed/Enacted,,2025-05-05,4
+27049,72664,"Cannon Falls, Goodhue County",Minnesota,Zoning Text Amendment,Zoning & siting rules only,Passed,,2025-08-12,4
+27037,72665,"Eagan, Dakota County",Minnesota,Data center moratorium (1 year),Moratorium in effect,Passed,2027-02-17,2026-02-12,2
+27085,72666,"Hutchinson, McLeod County",Minnesota,"An Ordinance of the City of Hutchinson, Minnesota Vacating the Right-of-Way (Sanitary Sewer) Easement Located at 126 Franklin St. NW",Zoning & siting rules only,Signed/Enacted,,2025-09-09,4
+27037,72667,"Inver Grove Heights, Dakota County",Minnesota,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-26,2026-06-26,2
+27053,72668,"Minneapolis, Hennepin County",Minnesota,Data center moratorium (6 months),Moratorium expired,Passed,2026-11-21,2026-06-25,3
+27103,72669,"North Mankato, Nicollet County",Minnesota,Data center moratorium (1 year),Moratorium in effect,Passed,2027-09-21,2026-09-21,2
+27163,72670,"Woodberry, Washington County",Minnesota,Data center moratorium (1 year),Moratorium in effect,Passed,2027-09-23,2026-09-23,2
+28049,72671,"Jackson, Hinds County",Mississippi,Data center moratorium (6 months),Moratorium in effect,Passed,2027-01-13,2026-07-14,2
+29029,72672,"Camdenton, Camden County",Missouri,Data center moratorium (1 year),Moratorium in effect,Passed,2027-05-05,2026-05-05,2
+29095,72673,"Independence, Jackson County",Missouri,Data center moratorium (180 days),Moratorium in effect,Passed,2027-01-02,2026-07-06,2
+29095,72674,Jackson County,Missouri,Data center moratorium (180 days),Moratorium in effect,Passed,2026-12-19,2026-06-22,2
+29145,72675,"Neosho, Newton County",Missouri,Data center moratorium (1 year),Moratorium in effect,Passed,2027-07-07,2026-07-07,2
+29077,72676,"Springfield, Greene County",Missouri,Data center moratorium (120 days),Moratorium expired,Passed,2026-11-17,2026-06-29,3
+29183,72677,St. Charles County,Missouri,Data center moratorium (6 months),Moratorium in effect,Passed,2027-01-09,2026-07-13,2
+29183,72678,"St. Charles, St. Charles County",Missouri,Data Center Resolution,Moratorium expired,Passed,2026-05-19,2025-08-26,3
+29183,72679,"St. Charles, St. Charles County",Missouri,Data Center Ban,Ban,Passed,,2026-05-19,1
+29225,72680,Webster County,Missouri,Data center moratorium (6 months),Moratorium in effect,Passed,2026-12-13,2026-06-16,2
+30063,72682,Missoula County,Montana,Data center moratorium (1 year),Moratorium in effect,Passed,2027-07-09,2026-07-09,2
+31025,72683,Cass County,Nebraska,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-30,2026-08-11,2
+31041,72684,"City of Broken Bow, Custer County",Nebraska,Data center moratorium (6 months),Moratorium in effect,Passed,2027-01-15,2026-07-15,2
+32023,72685,Nye County,Nevada,Data center moratorium (3 months)/Data center ban,Ban,Passed,2026-10-28,2026-06-02,1
+32031,72686,"Reno, Washoe County",Nevada,Data center moratorium,Moratorium in effect,Passed,2027-08-31,2026-05-14,2
+33015,72687,"Nottingham, Rockingham County",New Hampshire,Data center moratorium (1 year),Moratorium in effect,Passed,2027-09-09,2026-09-08,2
+34037,72688,"Andover Township, Sussex County",New Jersey,Data center ban,Ban,Passed,,2026-05-28,1
+34011,72689,"Millville, Cumberland County",New Jersey,Data center ban,Ban,Passed,,2026-05-19,1
+34005,72690,"Pemberton Township, Burlington County",New Jersey,Data center ban,Ban,Passed,,2026-02-20,1
+34025,72691,"Red Bank, Monmouth County",New Jersey,Data center ban,Ban,Passed,,2026-06-11,1
+34023,72692,"Sayreville, Middlesex County",New Jersey,Data center moratorium (18 months),Moratorium in effect,Passed,2028-01-20,2026-07-20,2
+35049,72693,Santa Fe County,New Mexico,Data center moratorium (18 months),Moratorium in effect,Passed,2027-12-30,2026-06-30,2
+35051,72694,Sierra County,New Mexico,Data center moratorium (18 months),Moratorium in effect,Passed,2028-01-21,2026-07-21,2
+35053,72695,Socorro County,New Mexico,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-09,2026-06-09,2
+36011,72696,"Auburn, Cayuga County",New York,Data center moratorium (1 year),Moratorium in effect,Passed,2027-08-06,2026-08-06,2
+36103,72697,"Brookhaven, Suffolk County",New York,Data center moratorium (18 months),Moratorium in effect,Passed,2028-01-16,2026-07-16,2
+36091,72698,"Clifton Park, Saratoga County",New York,Data center moratorium (1 year),Moratorium in effect,Passed,2027-07-07,2026-07-07,2
+36083,72699,"East Greenbush, Rensselaer County",New York,Data center moratorium (6 months),Moratorium in effect,Passed,2027-01-15,2026-07-15,2
+36067,72700,"Lysander, Onondaga County",New York,Data center moratorium (6 months),Moratorium expired,Passed,2026-11-06,2026-05-07,3
+36109,72701,"Newfield, Tompkins County",New York,Data center moratorium (1 year),Moratorium in effect,Passed,2027-07-09,2026-07-09,2
+36043,72702,"Newport, Herkimer County",New York,Data center moratorium (1 year),Moratorium in effect,Passed,2027-08-10,2026-08-10,2
+36087,72703,"Orangetown, Rockland County",New York,Orangetown Comprehensive Plan (2022),Zoning & siting rules only,Signed/Enacted,,2023-10-10,4
+36087,72704,"Orangetown, Rockland County",New York,Data center moratorium (6 months),Moratorium in effect,Passed,2027-02-25,2026-08-25,2
+36035,72705,"Perth, Fulton County",New York,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-04,2026-06-04,2
+36075,72706,"Schroeppel, Oswego County",New York,Data center moratorium (1 year),Moratorium in effect,Passed,2027-07-14,2026-07-14,2
+36029,72707,"Tonawanda, Erie County",New York,Data center moratorium (1 year),Moratorium in effect,Passed,2027-08-03,2026-08-04,2
+37001,72708,Alamance County,North Carolina,Data center moratorium (1 year),Moratorium in effect,Passed,2027-08-17,2026-08-17,2
+37189,72709,"Boone, Watauga County",North Carolina,Data center moratorium (12 months),Moratorium in effect,Passed,2027-03-23,2026-03-23,2
+37019,72710,Brunswick County,North Carolina,Unified Development Ordinance Amendment,Zoning & siting rules only,Passed,,2023-10-17,4
+37087,72712,"Canton, Haywood County",North Carolina,Data center moratorium (12 months),Moratorium in effect,Passed,2027-02-11,2026-02-11,2
+37183,72713,"Cary, Wake County",North Carolina,Data center moratorium (18 months),Moratorium in effect,Passed,2028-02-27,2026-08-27,2
+37119,72714,"Charlotte, Mecklenburg County",North Carolina,Data center moratorium (150 days),Moratorium in effect,Passed,2027-10-18,2026-06-08,2
+37037,72715,Chatham County,North Carolina,Data center moratorium (12 months),Moratorium in effect,Passed,2027-02-11,2026-02-11,2
+37063,72716,Durham County,North Carolina,Data center moratorium (9 months),Moratorium in effect,Passed,2027-05-24,2026-08-24,2
+37065,72717,Edgecombe County,North Carolina,Unified Development Ordinance Amendment,Zoning & siting rules only,Passed,,2025-11-03,4
+37065,72718,Edgecombe County,North Carolina,Data center moratorium (2 years),Moratorium in effect,Passed,2028-08-03,2026-08-03,2
+37147,72719,"Farmville, Pitt County",North Carolina,Data center moratorium (1 year),Moratorium in effect,Passed,2027-08-03,2026-08-03,2
+37073,72720,Gates County,North Carolina,An Ordinance Imposing A Temporary Moratorium On Development Approvals For Data Centers And Related High-Impact Facilities In Gates County,Moratorium in effect,Passed,2026-12-17,2025-12-17,2
+37081,72721,"Greensboro, Guilford County",North Carolina,Data center moratorium,Moratorium in effect,Passed,2026-12-16,2026-08-18,2
+37147,72722,"Greenville, Pitt County",North Carolina,Amendment to City Code,Zoning & siting rules only,Passed,,2022-01-01,4
+37085,72723,Harnett County,North Carolina,Data center moratorium (1 year),Moratorium in effect,Passed,2027-05-04,2026-05-04,2
+37087,72724,Haywood County,North Carolina,High Impact Development Amendment,Zoning & siting rules only,Passed,,2023-11-06,4
+37183,72725,"Holly Springs, Wake County",North Carolina,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-16,2026-06-16,2
+37099,72726,Jackson County,North Carolina,Data center moratorium (1 year),Moratorium in effect,Passed,2027-08-18,2026-08-18,2
+37115,72727,Madison County,North Carolina,Limited Moratorium on Data Processing Facilities,Zoning & siting rules only,Signed/Enacted,,2023-06-16,4
+37127,72728,Nash County,North Carolina,Data center moratorium,Moratorium in effect,Passed,2027-06-30,2026-09-08,2
+37131,72729,Northampton County,North Carolina,Unified Development Ordinance Amendment,Zoning & siting rules only,Signed/Enacted,,2020-11-16,4
+37131,72730,Northampton County,North Carolina,Data center moratorium (32 months),Moratorium in effect,Passed,2029-01-04,2026-05-04,2
+37135,72731,Orange County,North Carolina,Data center moratorium (1 year),Moratorium in effect,Passed,2027-04-21,2026-04-21,2
+37147,72732,Pitt County,North Carolina,Zoning Ordinance Amendment,Zoning & siting rules only,Passed,,2021-08-18,4
+37019,72733,"Southport, Brunswick County",North Carolina,Data center moratorium (15 months),Moratorium in effect,Passed,2027-12-10,2026-09-10,2
+37097,72734,"Statesville, Iredell County",North Carolina,Data center moratorium,Moratorium in effect,Passed,2027-03-13,2026-09-14,2
+37171,72735,Surry County,North Carolina,Data center moratorium (2 years),Moratorium in effect,Passed,2028-07-20,2026-07-20,2
+37173,72736,Swain County,North Carolina,Data center moratorium (1 year),Moratorium in effect,Passed,2027-04-21,2026-04-21,2
+37179,72737,"Waxhaw, Union County",North Carolina,Data center moratorium (1 year),Moratorium in effect,Passed,2027-08-11,2026-08-11,2
+37047,72738,"Whiteville, Columbus County",North Carolina,Data center moratorium (1 year),Moratorium in effect,Passed,2027-08-25,2026-08-25,2
+37195,72739,"Wilson, Wilson County",North Carolina,Data center moratorium (1 year),Moratorium in effect,Passed,2027-05-21,2026-05-21,2
+37021,72740,"Woodfin, Buncombe County",North Carolina,Data center moratorium (1 year),Moratorium in effect,Passed,2027-05-19,2026-05-19,2
+38003,72741,Barnes County,North Dakota,Data center moratorium (6 months),Moratorium expired,Passed,2026-11-19,2026-05-19,3
+39129,72743,"Ashville, Pickaway County",Ohio,Data center moratorium (180 days),Moratorium in effect,Passed,2027-01-01,2026-07-01,2
+39153,72744,"Barberton, Summit County",Ohio,Moratorium on data centers,Ban,Passed,,2025-11-20,1
+39155,72745,"Braceville Township, Trumbull County",Ohio,Data center moratorium (6-month),Moratorium in effect,Passed,2026-12-02,2026-06-02,2
+39061,72746,"Cincinnati, Hamilton County",Ohio,Data center moratorium (to end of 2026),Moratorium in effect,Passed,2026-12-31,2026-02-01,2
+39155,72747,"Hubbard, Trumbull County",Ohio,Data center moratorium (1-year),Moratorium in effect,Passed,2027-06-02,2026-06-02,2
+39087,72748,"Ironton, Lawrence County",Ohio,Moratorium on AI data centers; Proposal on Ordinance change to data centers,Moratorium expired,Passed,2026-05-14,2026-02-12,3
+39087,72749,"Ironton, Lawrence County",Ohio,New Ordinance on Data Centers,Zoning & siting rules only,Passed,,2026-05-14,4
+39049,72750,"Jackson Township, Franklin County",Ohio,Data center moratorium (1-year),Moratorium in effect,Passed,2027-05-13,2026-05-13,2
+39159,72751,"Jerome Township, Union County",Ohio,New Ordinance on Data Centers,Zoning & siting rules only,Passed,,2026-03-17,4
+39159,72752,"Jerome Township, Union County",Ohio,Data center moratorium (9 months),Moratorium in effect,Passed,2027-06-03,2026-09-03,2
+39155,72753,"Lordstown, Trumbull County",Ohio,Data center moratorium (180 days),Moratorium in effect,Passed,2027-01-01,2026-07-05,2
+39151,72754,"Massillon, Stark County",Ohio,Data center moratorim (180-day + 60day extension),Moratorium expired,Passed,2026-08-03,2026-04-06,3
+39151,72755,"Massillon, Stark County",Ohio,New Ordinance on Data Centers restricted to Industrial,Zoning & siting rules only,Passed,,2026-08-03,4
+39095,72756,"Maumee, Lucas County",Ohio,Data center moratorium (1-year),Moratorium in effect,Passed,2027-02-02,2026-02-02,2
+39095,72757,"Monclova Township, Lucas County",Ohio,Data center moratorium (1-year),Moratorium in effect,Passed,2027-02-28,2026-02-18,2
+39129,72758,"Muhlenberg Township, Pickaway County",Ohio,Data center moratorium (1 year),Moratorium in effect,Passed,2027-02-02,2026-02-02,2
+39049,72759,"New Albany, Franklin, Licking Counties",Ohio,A Resolution Authorizing a Tax Abatement Agreement for a Data Center Development Project.,Other local rule,Passed,,2024-10-02,5
+39089,72759,"New Albany, Franklin, Licking Counties",Ohio,A Resolution Authorizing a Tax Abatement Agreement for a Data Center Development Project.,Other local rule,Passed,,2024-10-02,5
+39155,72760,"Niles, Trumbull County",Ohio,Data center moratorium (6-month),Moratorium expired,Passed,2026-11-20,2026-05-20,3
+39153,72761,"Norton, Summit County",Ohio,"An Ordinance Enacting a 180-Day Moratorium on the Receipt, Processing, Issuance, and Approval of Zoning Certificates for Data-Processing and Hosting Facilities",Moratorium expired,Passed,2026-07-20,2025-12-01,3
+39151,72762,"Perry Township, Stark County",Ohio,Data center tax abatement,Other local rule,Passed,,2026-03-24,5
+39151,72763,"Plain Township, Stark County",Ohio,Data center moratorium,Moratorium in effect,Passed,2027-03-27,2026-03-27,2
+39009,72764,"Plain, Athens County",Ohio,Data center moratorium (1 year),Moratorium in effect,Passed,2027-03-01,2026-03-01,2
+39049,72765,"Pleasant Township, Franklin County",Ohio,Data center moratorium,Ban,Passed,,2026-02-24,1
+39129,72766,"South Bloomfield, Pickaway County",Ohio,Zoning amendment and data center moratorium,Moratorium expired,Passed,2026-11-14,2025-12-19,3
+39087,72767,"South Point, Lawrence County",Ohio,Moratorim on AI data centers,Moratorium expired,Passed,2026-11-12,2026-05-12,3
+39155,72768,"Vienna, Trumbull County",Ohio,Data center moratorium (180 days),Moratorium in effect,Passed,2027-10-16,2026-02-17,2
+39041,72770,"Washington Township, Delaware, Franklin, Union Counties",Ohio,Resolution Establishing a Temporary Moratorium on Data Center Development.,Moratorium in effect,Passed,2027-03-09,2025-12-08,2
+39049,72770,"Washington Township, Delaware, Franklin, Union Counties",Ohio,Resolution Establishing a Temporary Moratorium on Data Center Development.,Moratorium in effect,Passed,2027-03-09,2025-12-08,2
+39159,72770,"Washington Township, Delaware, Franklin, Union Counties",Ohio,Resolution Establishing a Temporary Moratorium on Data Center Development.,Moratorium in effect,Passed,2027-03-09,2025-12-08,2
+39113,72771,"Washington Township, Montgomery County",Ohio,Data center moratorium (1-year),Moratorium in effect,Passed,2027-04-21,2026-04-21,2
+39113,72772,"Washington, Montgomery County",Ohio,Data center moratorium (360 days),Moratorium in effect,Passed,2027-04-15,2026-04-20,2
+39095,72773,"Waterville, Lucas County",Ohio,Moratorium on Data Center Applications and Permits,Moratorium expired,Signed/Enacted,2026-06-08,2025-12-08,3
+39095,72774,"Waterville, Lucas County",Ohio,An Ordinance Establishing a Franchise Fee for CenterPoint Energy.,Zoning & siting rules only,Passed,,2025-09-10,4
+40143,72775,"Broken Arrow, Tulsa County",Oklahoma,Data center moratorium (6 months),Moratorium in effect,Passed,2026-12-15,2026-06-15,2
+40109,72776,"Edmond, Oklahoma County",Oklahoma,Data center moratorium,Moratorium in effect,Passed,2026-12-31,2026-06-08,2
+40109,72777,"Luther, Oklahoma County",Oklahoma,Data center moratorium (6 months),Moratorium in effect,Passed,2026-12-31,2026-06-17,2
+40137,72778,"Marlow, Stephens County",Oklahoma,Data center moratorium,Moratorium in effect,Passed,2026-12-31,2026-08-25,2
+40027,72779,"Norman, Cleveland County",Oklahoma,Data center moratorium,Moratorium in effect,Passed,2027-06-09,2026-06-23,2
+40109,72780,"Oklahoma City, Oklahoma County",Oklahoma,Data center moratorium,Moratorium in effect,Passed,2026-12-31,2026-04-21,2
+40113,72781,"Pawhuska, Osage County",Oklahoma,Data center moratorium,Moratorium in effect,Passed,2026-12-31,2026-04-14,2
+40125,72782,"Shawnee, Pottawatomie County",Oklahoma,Data center moratorium,Moratorium in effect,Passed,2027-12-31,2026-08-17,2
+40143,72783,"Tulsa, Tulsa County",Oklahoma,Data center moratorium (9 months),Moratorium in effect,Passed,2026-12-25,2026-03-25,2
+41067,72784,"Hillsboro, Washington County",Oregon,Data center moratorium (120 days),Moratorium expired,Passed,2026-11-24,2026-07-27,3
+41027,72785,"Hood River, Hood River County",Oregon,Data center moratorium (until end 2026),Moratorium in effect,Passed,2026-12-31,2026-04-13,2
+41047,72787,"Salem, Marion County",Oregon,Data center moratorium (120 days),Moratorium in effect,Passed,2027-01-19,2026-09-21,2
+41047,72788,"Woodburn, Marion County",Oregon,Data center moratorium (120 days),Moratorium in effect,Passed,2027-01-12,2026-09-14,2
+42019,72789,"Adams, Butler County",Pennsylvania,Data center moratorium (180 days),Moratorium in effect,Passed,2026-12-19,2026-06-22,2
+42017,72790,"Bensalem, Bucks County",Pennsylvania,Data center moratorium (180 days),Moratorium in effect,Passed,2026-12-05,2026-06-08,2
+42079,72791,"Butler, Luzerne County",Pennsylvania,Data center moratorium (180 days),Moratorium expired,Passed,2026-11-08,2026-05-12,3
+42081,72792,"Cummings, Lycoming County",Pennsylvania,Data center moratorium (180 days),Moratorium in effect,Passed,2027-01-10,2026-07-14,2
+42119,72794,"Gregg, Union County",Pennsylvania,Data center moratorium (180 days),Moratorium in effect,Passed,2027-02-16,2026-08-20,2
+42079,72795,"Hazle, Luzerne County",Pennsylvania,Data center moratorium (180 days),Moratorium in effect,Passed,2026-12-05,2026-06-08,2
+42019,72796,"Lancaster, Butler County",Pennsylvania,Data center moratorium (180 days),Moratorium in effect,Passed,2027-01-16,2026-07-20,2
+42081,72798,"Muncy, Lycoming County",Pennsylvania,Data center moratorium (9 months),Moratorium in effect,Passed,2027-01-28,2026-04-28,2
+42069,72799,"Olyphant, Lackawanna County",Pennsylvania,Data center moratorium (6 months),Moratorium expired,Passed,2026-10-14,2026-04-14,3
+42081,72800,"Watson, Lycoming County",Pennsylvania,Data center moratorium (180 days),Moratorium in effect,Passed,2027-01-12,2026-07-16,2
+42107,72801,"West Mahanoy, Schuylkill County",Pennsylvania,Data center moratorium (6 months),Moratorium in effect,Passed,2027-03-14,2026-09-15,2
+44007,72802,"Smithfield, Providence County",Rhode Island,Data center zoning moratorium,Moratorium expired,Passed,2026-10-20,2026-06-04,3
+45045,72803,Greenville County,South Carolina,Prohibition,Other local rule,Signed/Enacted,,2025-12-02,5
+45015,72804,Berkeley County,South Carolina,An ordinance to amend ordinance 22-08-63 to implement a large-scale development moratorium,Moratorium in effect,Signed/Enacted,,2022-08-22,2
+45027,72805,Clarendon County,South Carolina,Data center moratorium (6 months),Moratorium expired,Passed,2026-01-14,2026-07-14,3
+45029,72806,Colleton County,South Carolina,"An ordinance to amend Title 14-Land Management Article 14.04-6.040 to add the definition of ""Data Center"", Article 14.08-2 Zoning District Regulations and Article 14.08-3 Conditional Uses, of the Colleton County Code of Ordinances",Zoning & siting rules only,Signed/Enacted,,2025-11-10,4
+45029,72807,Colleton County,South Carolina,Data center moratorium (6 months),Moratorium expired,Passed,2026-01-06,2026-07-06,3
+45039,72808,Fairfield County,South Carolina,Data center moratorium (1 year),Moratorium in effect,Passed,2027-08-10,2026-08-10,2
+45047,72809,Greenwood County,South Carolina,Data center moratorium (1 year),Moratorium in effect,Passed,2027-07-14,2026-07-14,2
+45055,72810,Kershaw County,South Carolina,Rezoning for Terra Nexus Ventures data center,Zoning & siting rules only,Signed/Enacted,,2025-09-08,4
+45055,72811,Kershaw County,South Carolina,Data center moratorium (1 year),Moratorium in effect,Passed,2027-07-21,2026-07-21,2
+45051,72812,"Myrtle Beach, Horry County",South Carolina,"Granting a non-exclusive consent agreement to DC Blox, Inc. to install, maintain, and operate telecommunication facilities in the public streets and rights of way",Other local rule,Signed/Enacted,,2022-11-08,5
+45083,72813,Spartanburg County,South Carolina,Tax Exemption for new unnamed data center,Other local rule,Signed/Enacted,,2026-02-26,5
+45083,72814,Spartanburg County,South Carolina,Data center moratorium (1 year),Moratorium in effect,Passed,2027-07-21,2026-07-21,2
+46013,72815,"Aberdeen, Brown County",South Dakota,Data center moratorium,Moratorium expired,Passed,2026-11-18,2026-07-20,3
+46135,72816,Yankton County,South Dakota,Data center moratorium (6 months),Moratorium in effect,Passed,2027-01-21,2026-07-21,2
+47001,72817,Anderson County,Tennessee,Data center moratorium (2 years),Moratorium in effect,Passed,2028-06-15,2026-06-15,2
+47163,72818,"Bristol, Sullivan County",Tennessee,Data center moratorium (2 years),Moratorium in effect,Passed,2027-10-07,2025-10-07,2
+47147,72819,"Cedar Hill, Robertson County",Tennessee,Data center moratorium (2 years),Moratorium in effect,Passed,2028-06-01,2026-06-01,2
+47001,72820,"Clinton, Anderson County",Tennessee,Data center moratorium (6 months),Moratorium in effect,Passed,2026-12-22,2026-06-22,2
+47031,72821,Coffee County,Tennessee,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-09,2026-06-09,2
+47035,72822,"Crossville, Cumberland County",Tennessee,Data center moratorium (24 months),Moratorium in effect,Passed,2028-08-11,2026-08-11,2
+47035,72823,Cumberland County,Tennessee,Data center moratorium (2 years),Moratorium in effect,Passed,2028-06-15,2026-06-15,2
+47063,72824,Hamblen County,Tennessee,Data center moratorium (1 year),Moratorium in effect,Passed,2027-07-06,2026-07-06,2
+47065,72825,Hamilton County,Tennessee,Data center moratorium (1 year),Moratorium in effect,Passed,2027-07-15,2026-07-15,2
+47179,72826,"Jonesborough, Washington County",Tennessee,Data center moratorium (2 years),Moratorium in effect,Passed,2027-11-03,2025-11-03,2
+47093,72827,Knox County,Tennessee,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-30,2026-06-22,2
+47093,72828,"Knoxville, Knox County",Tennessee,Data center moratorium (1 year),Moratorium in effect,Passed,2027-07-07,2026-07-07,2
+47105,72829,Loudon County,Tennessee,Data center moratorium (6 months),Moratorium in effect,Passed,2026-12-29,2026-06-29,2
+47105,72830,"Loudon, Loudon County",Tennessee,Data center moratorium (1 year),Moratorium in effect,Passed,2027-08-24,2026-08-24,2
+47177,72831,"McMinnville, Warren County",Tennessee,Data center moratorium (18 months),Moratorium in effect,Passed,2027-12-03,2026-06-03,2
+47129,72832,Morgan County,Tennessee,Data center moratorium (2 years),Moratorium in effect,Passed,2028-06-12,2026-06-12,2
+47037,72833,"Nashville, Davidson County",Tennessee,Data center moratorium,Moratorium expired,Passed,2026-12-01,2026-07-21,3
+47143,72834,"Spring City, Rhea County",Tennessee,Data center moratorium (2 years),Moratorium in effect,Passed,2028-07-16,2026-07-16,2
+47175,72835,Van Buren County,Tennessee,Data center moratorium (2 years),Moratorium in effect,Passed,2028-07-20,2026-07-20,2
+47179,72836,Washington County,Tennessee,Data center moratorium,Moratorium in effect,Passed,2027-06-30,2026-03-23,2
+48213,72837,"Athens, Henderson County",Texas,Data center ban,Ban,Passed,,2026-08-24,1
+48015,72838,Austin County,Texas,Data center moratorium,Moratorium in effect,Passed,2026-12-31,2026-07-27,2
+48209,72839,Hays County,Texas,Data center moratorium,Moratorium in effect,Passed,2026-12-31,2026-06-23,2
+48209,72840,"San Marcos, Hays County",Texas,Data center ban,Ban,Passed,,2026-06-16,1
+49003,72841,Box Elder County,Utah,Data center moratorium (180 days),Moratorium in effect,Passed,2026-12-07,2026-06-10,2
+49005,72842,Cache County,Utah,Data center moratorium (180 days),Moratorium in effect,Passed,2026-12-20,2026-06-23,2
+49019,72843,Grand County,Utah,Data center moratorium (180 days),Moratorium in effect,Passed,2027-01-03,2026-07-07,2
+49021,72844,Iron County,Utah,Data center moratorium (180 days),Moratorium expired,Passed,2026-11-22,2026-05-26,3
+49005,72845,"Logan, Cache County",Utah,Data center moratorium (180 days),Moratorium in effect,Passed,2026-12-27,2026-06-30,2
+49001,72846,"Milford, Beaver County",Utah,Data center moratorium (180 days),Moratorium in effect,Passed,2026-12-13,2026-06-16,2
+49035,72847,Salt Lake County,Utah,Data center moratorium,Moratorium in effect,Passed,2027-03-15,2026-09-15,2
+50027,72848,"Royalton, Windsor County",Vermont,Data center moratorium (5 years),Moratorium in effect,Passed,2031-03-03,2026-03-03,2
+51033,72852,Caroline County,Virginia,"Amendment to the M-1 Zoning Classification moving from ""by-right"" to Special Exception Permit.",Zoning & siting rules only,Passed,,2024-10-24,4
+51550,72853,Chesapeake,Virginia,Data Center zoning ordinance,Zoning & siting rules only,Signed/Enacted,,2026-08-18,4
+51041,72854,Chesterfield County,Virginia,Zoning ordinance update,Zoning & siting rules only,Signed/Enacted,,2026-01-01,4
+51121,72855,"Christiansburg, Montgomery County",Virginia,Data Center Permit Amendment,Zoning & siting rules only,Passed,,2026-09-10,4
+51047,72856,Culpeper County,Virginia,Zoning text amendment: Conditional use for data centers outside Culpeper Tech Zone,Zoning & siting rules only,Passed,,2025-09-02,4
+51047,72857,Culpeper County,Virginia,Culpeper Tech Zone (CTZ),Zoning & siting rules only,Passed,,2024-03-28,4
+51059,72859,Fairfax County,Virginia,Data Center Zoning Ordiance Amendment,Zoning & siting rules only,Signed/Enacted,,2024-09-11,4
+51061,72860,Fauquier County,Virginia,New Data Center Policy,Zoning & siting rules only,Signed/Enacted,,2023-12-13,4
+51061,72861,Fauquier County,Virginia,Underground Transmission Lines,Other local rule,Passed,,2025-10-10,5
+51069,72863,Frederick County,Virginia,"Chapter 165 - Zoning Ordinance to add a definition
+(§165-101.02) for data centers and additional regulations for specific uses (§165-204)",Zoning & siting rules only,Passed,,2024-10-24,4
+51630,72865,Fredericksburg,Virginia,Data center policy,Ban,Signed/Enacted,,2025-02-26,1
+51085,72868,Hanover County,Virginia,Hanover County 2023 comprehensive plan update,Zoning & siting rules only,Signed/Enacted,,2023-09-27,4
+51660,72869,Harrisonburg,Virginia,Amended zoning code for data center development,Zoning & siting rules only,Signed/Enacted,,2025-01-01,4
+51087,72870,Henrico County,Virginia,Amened to sections of Henrico County Code,Zoning & siting rules only,Signed/Enacted,,2025-06-01,4
+51089,72871,Henry County,Virginia,Amended zoning ordinance,Zoning & siting rules only,Signed/Enacted,,2026-08-25,4
+51095,72872,James City County,Virginia,Data center zoning policy,Zoning & siting rules only,Signed/Enacted,,2025-09-01,4
+51099,72873,King George County,Virginia,Data center planning,Zoning & siting rules only,Signed/Enacted,,2025-03-03,4
+51101,72874,King William County,Virginia,Chapter 86 – Zoning & Subdivision Ordinance,Zoning & siting rules only,Signed/Enacted,,2026-01-29,4
+51107,72875,Loudoun County,Virginia,Ordiance to Amend the zoning ordiance of Loudoun County; Phase 1 data center zoning amendment,Zoning & siting rules only,Signed/Enacted,,2025-03-18,4
+51107,72877,Loudoun County,Virginia,"Zoning Ordinance 
+4.06.02 Data Centers",Zoning & siting rules only,Signed/Enacted,,2025-03-01,4
+51153,72882,Prince William County,Virginia,Noise Ordinance,Zoning & siting rules only,Passed,,2026-05-01,4
+51153,72883,Prince William County,Virginia,Noise Ordinance Amendment,Zoning & siting rules only,Passed,,2023-02-23,4
+51153,72884,Prince William County,Virginia,The Data Center Opportunity Zone Overlay District (DCOZOD,Zoning & siting rules only,Passed,,2021-05-18,4
+51153,72885,Prince William County,Virginia,Zoning Text Amendment to the Data Center Opportunity Zone Overlay District,Zoning & siting rules only,Passed,,,4
+51810,72887,Virginia Beach,Virginia,12-month moratorium on new data center permits,Moratorium in effect,Passed,2027-08-18,2026-08-18,2
+51061,72889,"Warrenton, Fauquier County",Virginia,Remove data centers as permissable use,Ban,Signed/Enacted,,2025-07-08,1
+51199,72890,York County,Virginia,Zoning Ordiance Amendment No. 25-16,Zoning & siting rules only,Signed/Enacted,,2025-06-01,4
+53033,72891,"Burien, King County",Washington,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-29,2026-06-29,2
+53037,72892,"Cle Elum, Kittitas County",Washington,Data center moratorium (6 months),Moratorium in effect,Passed,2027-01-31,2026-07-31,2
+53037,72893,"Ellensburg, Kittitas County",Washington,Data center moratorium (6 months),Moratorium in effect,Passed,2027-04-05,2026-10-05,2
+53033,72894,"Federal Way, King County",Washington,Data center moratorium (1 year),Moratorium in effect,Passed,2027-07-07,2026-07-07,2
+53037,72895,Kittitas County,Washington,Data center moratorium (6 months),Moratorium in effect,Passed,2027-02-10,2026-08-10,2
+53061,72896,"Marysville, Snohomish County",Washington,Data center moratorium (6 months),Moratorium in effect,Passed,2027-01-13,2026-07-13,2
+53063,72897,"Millwood, Spokane County",Washington,Data center moratorium,Moratorium in effect,Passed,2027-01-16,2026-07-14,2
+53021,72898,"Pasco, Franklin County",Washington,Data center moratorium (6 months),Moratorium in effect,Passed,2027-01-20,2026-07-20,2
+53053,72899,Pierce County,Washington,Data center moratorium (1 year),Moratorium in effect,Passed,2027-08-25,2026-08-25,2
+53033,72900,"Renton, King County",Washington,Data center moratorium,Moratorium in effect,Passed,2027-08-17,2026-08-17,2
+53033,72901,"Seattle, King County",Washington,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-11,2026-06-09,2
+53057,72902,Skagit County,Washington,Data center moratorium (6 months),Moratorium expired,Passed,2026-12-01,2026-06-01,3
+53059,72903,Skamania County,Washington,Data center moratorium,Moratorium in effect,Passed,2027-02-18,2026-08-18,2
+53061,72904,Snohomish County,Washington,Data center moratorium (6 months),Moratorium in effect,Passed,2026-12-24,2026-06-24,2
+53063,72905,Spokane County,Washington,Data center moratorium (4 months),Moratorium in effect,Passed,2026-12-15,2026-08-18,2
+53063,72906,"Spokane, Spokane County",Washington,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-22,2026-06-22,2
+53077,72907,Yakima County,Washington,Data center moratorium (6 months),Moratorium in effect,Passed,2027-02-11,2026-08-11,2
+55009,72908,"Ashwaubenon, Brown County",Wisconsin,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-23,2026-06-23,2
+55009,72909,"Bellevue, Brown County",Wisconsin,Data center moratorium (1 year),Moratorium in effect,Passed,2027-08-12,2026-08-12,2
+55043,72910,"Cassville, Grant County",Wisconsin,Data center zoning moratorium (2 years),Moratorium in effect,Passed,2028-04-16,2026-04-16,2
+55017,72911,Chippewa County,Wisconsin,Data center moratorium (1 year),Moratorium in effect,Passed,2027-08-11,2026-08-11,2
+55025,72912,"Cottage Grove, Dane County",Wisconsin,Data center moratorium (1 year),Moratorium in effect,Passed,2027-07-20,2026-07-20,2
+55025,72913,Dane County,Wisconsin,Data center moratorium (18 months),Moratorium in effect,Passed,2027-12-04,2026-06-04,2
+55027,72914,Dodge County,Wisconsin,Data center moratorium (18 months),Moratorium in effect,Passed,2028-02-18,2026-08-18,2
+55043,72915,Grant County,Wisconsin,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-16,2026-06-16,2
+55045,72916,Green County,Wisconsin,Data center moratorium (1 year),Moratorium in effect,Passed,2027-07-14,2026-07-14,2
+55087,72917,"Greenville, Outagamie County",Wisconsin,Data center zoning moratorium (1 year),Moratorium in effect,Passed,2027-07-13,2026-07-13,2
+55021,72918,"Hampden, Columbia County",Wisconsin,Data center moratorium (1 year),Moratorium in effect,Passed,2027-05-26,2026-05-26,2
+55009,72919,"Hobart, Brown County",Wisconsin,Data center moratorium (1 year),Moratorium in effect,Passed,2027-07-07,2026-07-07,2
+55105,72920,"Janesville (Town), Rock County",Wisconsin,Data center moratorium (1 year),Moratorium in effect,Passed,2027-08-03,2026-08-03,2
+55105,72921,"Janesville, Rock County",Wisconsin,Data center moratorium (1 year),Moratorium in effect,Passed,2027-09-28,2026-09-28,2
+55063,72922,La Crosse County,Wisconsin,Data center moratorium (18 months),Moratorium in effect,Passed,2027-12-18,2026-06-18,2
+55025,72923,"Madison, Dane County",Wisconsin,Data center moratorium,Moratorium in effect,Passed,2027-01-24,2026-01-13,2
+55071,72924,Manitowoc County,Wisconsin,Data center moratorium (18 months),Moratorium in effect,Passed,2027-10-28,2026-04-28,2
+55073,72925,Marathon County,Wisconsin,Data center moratorium (1 year),Moratorium in effect,Passed,2027-08-25,2026-08-25,2
+55105,72926,"Milton, Rock County",Wisconsin,Data center moratorium (18 months),Moratorium in effect,Passed,2028-02-18,2026-08-18,2
+55081,72927,Monroe County,Wisconsin,Data center moratorium (18 months),Moratorium in effect,Passed,2028-01-22,2026-07-22,2
+55009,72928,"New Denmark, Brown County",Wisconsin,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-08,2026-06-08,2
+55085,72929,Oneida County,Wisconsin,Data center moratorium (1 year),Moratorium in effect,Passed,2027-08-18,2026-08-18,2
+55139,72930,"Oshkosh, Winnebago County",Wisconsin,Data center moratorium (1 year),Moratorium in effect,Passed,2027-09-08,2026-09-08,2
+55089,72931,"Port Washington, Ozaukee County",Wisconsin,Data Center referendum,Zoning & siting rules only,Passed,,2026-04-07,4
+55117,72932,"Sheboygan, Sheboygan County",Wisconsin,Data center moratorium,Moratorium in effect,Passed,2027-07-20,2026-07-20,2
+55025,72933,"Sun Prairie, Dane County",Wisconsin,Data center moratorium (1 year),Moratorium in effect,Passed,2027-09-01,2026-09-01,2
+55031,72934,"Superior, Douglas County",Wisconsin,Data center moratorium (1 year),Moratorium in effect,Passed,2027-06-16,2026-06-16,2
+55025,72935,"Westport, Dane County",Wisconsin,Data center moratorium (1 year),Moratorium in effect,Passed,2027-04-06,2026-04-06,2
+55009,72936,"Wrightstown, Brown County",Wisconsin,Data center moratorium (1 year),Moratorium in effect,Passed,2027-07-07,2026-07-07,2

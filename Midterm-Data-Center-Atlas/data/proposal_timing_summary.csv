@@ -1,0 +1,9 @@
+proposals,group,n,share_pct,ci_low,ci_high,median_gap_months,p_value
+All proposals,Real restrictions,451,60.5,,,7.0,
+All proposals,Random towns (uniform),451,45.1,40.8,49.7,8.9,0.0
+All proposals,Random towns (population-weighted),451,65.2,61.0,69.2,9.6,0.989
+All proposals,Random county centers,451,27.1,23.1,31.0,8.6,0.0
+Strict proposals,Real restrictions,451,49.2,,,7.5,
+Strict proposals,Random towns (uniform),451,39.7,35.5,43.9,9.1,0.0
+Strict proposals,Random towns (population-weighted),451,59.3,55.0,63.6,9.6,1.0
+Strict proposals,Random county centers,451,23.3,19.5,27.1,8.8,0.0

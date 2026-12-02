@@ -1,0 +1,537 @@
+name,place,lat,lon,size_class,size_value,pushback,location,operator
+Upper Burrell Data Center/TECfusions Keystone Connect,"New Kensington (Upper Burrell), PA",40.54624,-79.64745,Mega campus,30,Community pushback,Exact,TECfusions/TensorWave
+Fairwater 2,"Fayetteville, GA",33.46006,-84.523994,Mega campus,30,None reported,Exact,Microsoft
+New Carlisle Data Center,"New Carlisle, IN",41.68848,-86.4736,Mega campus,30,None reported,Exact,Amazon
+Amazon Jeffersonville Data Center,"Jeffersonville, OH",39.62815,-83.57187,Mega campus,30,None reported,Exact,Amazon
+New Albany Meta Data Center/Prometheus,"New Albany, OH",40.06873,-82.75027,Mega campus,30,None reported,Exact,Meta
+Open AI/ SoftBank Stargate Data Center (Lancium Clean Campus),"Abilene, TX",32.50204,-99.7907,Mega campus,30,None reported,Exact,Microsoft (previously Open AI/Oracle)
+Microsoft Fairwater Data Center,"Mount Pleasant, WI",42.68015,-87.90021,Mega campus,30,None reported,Exact,Microsoft
+Atlas Power,"Williston, ND",48.1455,-103.77432,Hyperscale,14,Community pushback,Exact,
+xAI Colossus 1,"Memphis, TN",35.05983,-90.1562,Hyperscale,14,Community pushback,Exact,xAI
+MARA Bitcoin Mining Data Center,"Granbury, TX",32.341797,-97.731636,Hyperscale,14,Community pushback,Exact,Marathon Digital Holdings (MARA)
+Temple Meta Data Center,"Temple, TX",31.13252,-97.3644,Hyperscale,14,Community pushback,Exact,Meta
+Prudhoe Bay Data Center,"Prudhoe Bay, AK",70.18478,-148.44,Hyperscale,14,None reported,Approximate (Medium),"Far North Digital, LLC"
+Google Data Center,"Bridgeport, AL",34.92019,-85.7446,Hyperscale,14,None reported,Exact,Google
+NTT Data Center,"Mesa, AZ",33.35061,-111.61,Hyperscale,14,None reported,Exact,
+Aligned Data Center,"Phoenix, AZ",33.65898,-112.111,Hyperscale,14,None reported,Exact,
+QTS Data Center,"Phoenix, AZ",33.46237,-111.996,Hyperscale,14,None reported,Exact,QTS Data Centers
+Edged ATL01-2 Data Center,"Atlanta, GA",33.8084,-84.45469,Hyperscale,14,None reported,Exact,Edged
+QTS Atlanta Metro Data Center,"Atlanta, GA",33.77595,-84.421074,Hyperscale,14,None reported,Exact,
+Vantage College Parks Data Center Campus,"College Park, GA",33.708233,-84.52996,Hyperscale,14,None reported,Exact,Vantage Data Centers
+Core Scientific Dalton 1 & 2 Data Center Campus,"Dalton, GA",34.71316,-84.95143,Hyperscale,14,None reported,Exact,Core Scientific
+Douglasville Campus,"Douglasville, GA",33.73178,-84.61917,Hyperscale,14,None reported,Exact,Microsoft
+DC BLOX Atlanta West Campus,"Lithia Springs, GA",33.733944,-84.615234,Hyperscale,14,None reported,Exact,DC BLOX
+Switch Atlanta: The Keep Campus,"Lithia Springs, GA",33.756165,-84.59596,Hyperscale,14,None reported,Exact,Switch SUPERNAP
+T5 @ Atlanta III,"Lithia Springs, GA",33.763447,-84.604774,Hyperscale,14,None reported,Exact,T5
+T5 @ Atlanta IV,"Newnan, GA",33.49088,-84.66487,Hyperscale,14,None reported,Exact,T5
+Cleanspark Sandersville,"Sandersville, GA",33.003277,-82.837395,Hyperscale,14,None reported,Exact,CleanSpark
+Westlake,"South Fulton, GA",33.708332,-84.584564,Hyperscale,14,None reported,Exact,Vantage Data Centers
+QTS Suwanee,"Suwanee, GA",34.03671,-84.06008,Hyperscale,14,None reported,Exact,
+Stream Atlanta West Data Center,"Winston, GA",33.739944,-84.80678,Hyperscale,14,None reported,Exact,Stream Data Centers
+DKL Meta Data Center,"DeKalb, IL",41.89183,-88.7238,Hyperscale,14,None reported,Exact,Meta
+Hyperscale Data Michigan Data Center,"Dowagiac, MI",41.992455,-86.098976,Hyperscale,14,None reported,Exact,
+Amazon Madison Mega Site,"Canton, MS",32.595337,-90.09618,Hyperscale,14,None reported,Exact,Amazon
+CoreWeave/ Applied Digital,"Jamestown, ND",47.02708,-98.6796,Hyperscale,14,None reported,Exact,
+Project Fighting Pike,"Williston, ND",48.221992,-103.62824,Hyperscale,14,None reported,Exact,Critical Data House
+Omaha Data Center,"Omaha, NE",41.344105,-96.09118,Hyperscale,14,None reported,Exact,
+Novva Data Center,"Las Vegas, NV",36.2705,-115.048,Hyperscale,14,None reported,Exact,
+Switch Las Vegas CORE campus,"Las Vegas, NV",36.0603,-115.21189,Hyperscale,14,None reported,Exact,Switch
+Viking Data Centers,"Akron, OH",41.050426,-81.4743,Hyperscale,14,None reported,Exact,
+Bitdeer Crypto Mine,"Massillon, OH",40.772533,-81.53784,Hyperscale,14,None reported,Exact,Bitdeer
+Google Pryor Data Center,"Lusta, OK",36.240967,-95.33059,Hyperscale,14,None reported,Exact,Google
+Meta Prineville Data Center,"Prineville, OR",44.295624,-120.88721,Hyperscale,14,None reported,Exact,Meta
+Childress Data Center,"Childress, TX",34.383278,-100.056885,Hyperscale,14,None reported,Exact,IREN
+Barber Lake Data Center,"Colorado City, TX",32.396473,-100.91535,Hyperscale,14,None reported,Exact,Fluidstack/ Cipher
+Denton Data Center,"Denton, TX",33.21948,-97.2129,Hyperscale,14,None reported,Exact,
+QTS-Irving,"Irving, TX",32.89704,-96.9832,Hyperscale,14,None reported,Exact,
+Skybox PowerCampus Dallas,"Lancaster, TX",32.56777,-96.7739,Hyperscale,14,None reported,Approximate (Medium),
+Skybox Atlantic Station,"Plano, TX",33.00508,-96.7421,Hyperscale,14,None reported,Exact,
+Pyote Data Center,"Pyote, TX",31.52544,-103.117,Hyperscale,14,None reported,Approximate (Medium),
+Rowdy Data Center,"Vernon, TX",34.08236,-99.1772,Hyperscale,14,None reported,Exact,
+CloudHQ LC1 Data Center,"Ashburn, VA",39.01003,-77.46274,Hyperscale,14,None reported,Exact,CloudHQ
+Iron Mountain Data Center VA-1,"Manassas, VA",38.77727,-77.5477,Hyperscale,14,None reported,Exact,
+QTS Richmond Data Center (RIC1),"Sandston, VA",37.489464,-77.24603,Hyperscale,14,None reported,Exact,QTS Data Centers
+Sandston Data Center Campus,"Sandston, VA",37.47669,-77.2329,Hyperscale,14,None reported,Exact,
+Core Scientific,"Dalton, GA",34.6883,-84.9408,Large,7,Community pushback,Exact,Core Scientific
+Vulcan Infrastructure and Power Inc (formerly Greenidge Generation Yates County facility),"Dresden, NY",42.67687,-76.94491,Large,7,Community pushback,Exact,
+EdgeCore Data Center,"Santa Clara, CA",37.38413,-121.965744,Large,7,None reported,Exact,EdgeCore
+Atlanta Metro DC1,"Atlanta, GA",33.775944,-84.421074,Large,7,None reported,Exact,QTS Data Centers
+Atlanta Metro DC2,"Atlanta, GA",33.77647,-84.41955,Large,7,None reported,Exact,QTS Data Centers
+Windstream Atlanta,"Atlanta, GA",33.835022,-84.32718,Large,7,None reported,Exact,Windstream
+Serverfarm ATL2,"Covington, GA",33.61121,-83.83438,Large,7,None reported,Exact,Severfarm
+Lithia Springs Google Data Center,"Lithia Springs, GA",33.749466,-84.584785,Large,7,None reported,Exact,Google
+Project Rita Campus,"Tyrone, GA",33.517883,-84.57948,Large,7,None reported,Exact,Fayette County Development Authority
+"Equinix (NY2, NY3, NY4) Data Centers","Secaucus, NJ",40.778534,-74.0711,Large,7,None reported,Exact,
+BlockFusion aka North East Data Center LLC,"Niagara Falls, NY",43.083187,-79.00317,Large,7,None reported,Exact,
+Keel Infrastructure Scrubgrass,"Kennerdell, PA",41.26942,-79.81057,Large,7,None reported,Exact,Keel Infrastructure
+Aligned Data Centers Ashburn Campus - Building IAD-03,"Sterling, VA",38.98857,-77.4409,Large,7,None reported,Exact,Vantage Data Centers VA2 LLC; Ryan Dorsett
+H5 Data Center,"Quincy, WA",47.247917,-119.82491,Large,7,None reported,Exact,H5 Data Centers
+QTS,"East Windsor, NJ",40.275524,-74.5491,Medium,4,Community pushback,Exact,
+North Tonawanda Data Center,"North Tonawanda, NY",43.06086,-78.85376,Medium,4,Community pushback,Exact,
+H5 Data Center,"Chandler, AZ",33.27716,-111.886,Medium,4,None reported,Exact,H5 Data Centers
+Edged Mesa Data Center,"Mesa, AZ",33.335514,-111.64406,Medium,4,None reported,Exact,Edged
+Expedient Data Center,"Phoenix, AZ",33.56452,-112.112,Medium,4,None reported,Exact,Expedient
+QTS,"Phoenix, AZ",33.45193,-112.072,Medium,4,None reported,Exact,QTS Data Centers
+NetworkOcean Data Center,"San Francisco, CA",37.733433,-122.325226,Medium,4,None reported,Approximate (Medium),NetworkOcean
+CoreSite DE1 Data Center,"Denver, CO",39.74566,-104.99561,Medium,4,None reported,Exact,CoreSite
+ATL2,"Alpharetta, GA",34.057144,-84.273,Medium,4,None reported,Exact,Lincoln Rackhouse
+AT&T Data Center,"Alpharetta, GA",34.086502,-84.27612,Medium,4,None reported,Exact,
+ATL1,"Atlanta, GA",33.926537,-84.32673,Medium,4,None reported,Exact,Lincoln Rackhouse
+DataBank ATL1 Midtown Atlanta Data Center,"Atlanta, GA",33.77551,-84.38868,Medium,4,None reported,Exact,Georgia Tech Foundation
+EDC ATL02,"Atlanta, GA",33.731815,-84.42362,Medium,4,None reported,Exact,EdgeConnex
+Edged ATL01-1,"Atlanta, GA",33.8084,-84.45469,Medium,4,None reported,Exact,Edged
+Edged ATL01-3,"Atlanta, GA",33.8084,-84.45469,Medium,4,None reported,Exact,Edged
+Equinix Atlanta AT4,"Atlanta, GA",33.895363,-84.453636,Medium,4,None reported,Exact,Equinix
+JMF IXP Farm Colombus,"Columbus, GA",32.498444,-84.883575,Medium,4,None reported,Exact,JMF Solutions
+Atlanta-Douglasville 1,"Douglasville, GA",33.73072,-84.61699,Medium,4,None reported,Exact,Flexential
+Atlanta-Douglasville 2,"Douglasville, GA",33.730686,-84.61119,Medium,4,None reported,Exact,Flexential
+East Point Campus,"East Point, GA",33.642456,-84.514824,Medium,4,None reported,Exact,Microsoft
+Atlanta ATL1b,"Lithia Springs, GA",33.74414,-84.581215,Medium,4,None reported,Exact,Centersquare
+Palmetto Campus,"Palmetto, GA",33.52662,-84.636375,Medium,4,None reported,Exact,Microsoft
+ATL1 - Atlanta Data Center,"Suwanee, GA",34.03615,-84.06378,Medium,4,None reported,Exact,Server Farm Realty
+Atlanta Suwanee DC1,"Suwanee, GA",34.035347,-84.06126,Medium,4,None reported,Exact,QTS Data Centers
+Atlanta Suwanee DC2,"Suwanee, GA",34.03704,-84.05765,Medium,4,None reported,Exact,QTS Data Centers
+Stream Data Center: Chicago 1,"Elk Grove Village, IL",42.00269,-87.9518,Medium,4,None reported,Exact,
+Stream Data Center: Chicago 2,"Elk Grove Village, IL",41.99923,-87.9578,Medium,4,None reported,Exact,
+ORD-01 Data Center,"Northlake, IL",41.91402,-87.9177,Medium,4,None reported,Exact,Aligned Data Centers
+Project Sophie,"Murray, KY",36.61113,-88.3167,Medium,4,None reported,Approximate (Low),
+Markely Data Center,"Boston, MA",42.354603,-71.05991,Medium,4,None reported,Exact,
+"WhiteFiber/ Enovum Data Center, NC-1/ MAD01","Madison, NC",36.40428,-79.98908,Medium,4,None reported,Exact,
+H5 Data Center,"La Vista, NE",41.180862,-96.08503,Medium,4,None reported,Exact,
+Global AI,"Endicott, NY",42.104294,-76.04444,Medium,4,None reported,Exact,
+H5 Data Center,"Lockport, NY",43.169827,-78.74797,Medium,4,None reported,Exact,
+DataBank LGA3 and LGA4,"Orangeburg, NY",41.03986,-73.9899,Medium,4,None reported,Exact,
+Orangeburg Data Center,"Orangeburg, NY",41.0345,-73.9758,Medium,4,None reported,Exact,
+COL 1 (Cologix) Data Center,"Columbus, OH",40.11592,-83.0025,Medium,4,None reported,Exact,
+COL 2 (Cologix) Data Center,"Columbus, OH",40.11582,-83.0025,Medium,4,None reported,Exact,
+COL 3 (Cologix) Data Center,"Columbus, OH",40.11585,-83.0023,Medium,4,None reported,Exact,
+COL 4 (Cologix) Data Center,"Columbus, OH",40.11852,-82.9993,Medium,4,None reported,Exact,
+Flexential Hillsboro 1,"Hillsboro, OR",45.55948,-122.938,Medium,4,None reported,Exact,
+Flexential Hillsboro 2,"Hillsboro, OR",45.54989,-122.891,Medium,4,None reported,Exact,
+Flexential Hillsboro 3,"Hillsboro, OR",45.55947,-122.938,Medium,4,None reported,Exact,
+Flexential Hillsboro 4,"Hillsboro, OR",45.55543,-122.939,Medium,4,None reported,Exact,
+Flexential Hillsboro 5,"Hillsboro, OR",45.55651,-122.939,Medium,4,None reported,Exact,
+Nautilus crypto mine,"Berwick, PA",41.08303,-76.1527,Medium,4,None reported,Exact,
+Iron Mountain Data Center,"Boyers, PA",41.09156,-79.913376,Medium,4,None reported,Exact,
+Northern Data/ Ardent Data Center,"McKees Rock, PA",40.43956,-80.1421,Medium,4,None reported,Exact,Northern Data
+Centersquare Allen DFW2 Data Center,"Allen, TX",33.09598,-96.6816,Medium,4,None reported,Exact,Centersquare
+Data Foundry 01,"Austin, TX",30.1991,-97.7134,Medium,4,None reported,Exact,Data Foundry
+Dallas Data Center,"Dallas, TX",32.83822,-96.8789,Medium,4,None reported,Exact,
+Edged (DFW01-1) Data Center,"Irving, TX",32.817696,-96.91813,Medium,4,None reported,Exact,Edged
+Houston One Data Center,"Katy, TX",29.803122,-95.75579,Medium,4,None reported,Exact,Element Critical
+Colovore Data Center DFW01,"Mesquite, TX",32.768143,-96.57164,Medium,4,None reported,Exact,
+CoreWeave Plano,"Plano, TX",33.01469,-96.7651,Medium,4,None reported,Exact,
+Evocative DAL6,"Plano, TX",33.01578,-96.7688,Medium,4,None reported,Exact,
+Richardson Data Center,"Richardson, TX",32.98529,-96.6969,Medium,4,None reported,Exact,
+CyrusOne: SAT2-SAT3,"San Antonio, TX",29.47104,-98.67294,Medium,4,None reported,Exact,CyrusOne
+CyrusOne: SAT5-SAT6,"San Antonio, TX",29.418684,-98.78819,Medium,4,None reported,Exact,CyrusOne
+Project Dorothy 1A and 1B,"Silverton, TX",34.39186,-101.315926,Medium,4,None reported,Exact,
+Databank Data Centers - Intergate.Ashburn Building B,"Ashburn, VA",39.01779,-77.48172,Medium,4,None reported,Exact,ZCOLO LLC
+H5 Data Center,"Ashburn, VA",39.01393,-77.4516,Medium,4,None reported,Exact,
+Digital Fortress: Richmond,"Chester, VA",37.36048,-77.32741,Medium,4,None reported,Exact,CHIRISA RICHMOND LLC
+NVA06 Campus,"Leesburg, VA",39.082626,-77.56523,Medium,4,None reported,Exact,STACK INFRASTRUCTURE
+NVA06 Campus,"Leesburg, VA",39.080227,-77.56473,Medium,4,None reported,Exact,STACK INFRASTRUCTURE
+C1 NORTHERN VA - STERLING I-III,"Sterling, VA",39.026066,-77.414536,Medium,4,None reported,Exact,CyrusOne
+NV-4 CYRUSONE LLC,"Sterling, VA",38.984684,-77.42581,Medium,4,None reported,Exact,CyrusOne
+Digital Reality Data Center,"Seattle, WA",47.614384,-122.33889,Medium,4,None reported,Exact,Digital Reality
+Canton Data Center,"Canton, OH",40.8489,-81.4408,Small,2,Community pushback,Exact,Ark Data Centers
+Harrison Data Center,"Harrison, AR",36.21472,-93.0786,Small,2,None reported,Exact,Windstream
+PHX1,"Phoenix, AZ",33.56456,-112.112,Small,2,None reported,Exact,
+EdgeConneX Edge Data Center,"Rancho Cordoba, CA",38.59231,-121.277,Small,2,None reported,Exact,EdgeConnex
+DEN1,"Centennial, CO",39.58275,-104.841,Small,2,None reported,Exact,
+Colorado Springs Data Center,"Colorado Springs, CO",38.99734,-104.792,Small,2,None reported,Exact,Flexential
+CoreSite DE2 Data Center,"Denver, CO",39.745472,-104.97931,Small,2,None reported,Exact,CoreSite
+Alpharetta GA1,"Alpharetta, GA",34.063183,-84.272896,Small,2,None reported,Exact,365 Data Centers
+Atlanta-Alpharetta,"Alpharetta, GA",34.086994,-84.25179,Small,2,None reported,Exact,Flexential
+American Tower EDC Atlanta,"Atlanta, GA",33.68953,-84.51075,Small,2,None reported,Exact,American Tower Corporation
+ATL2 Colo Data Center,"Atlanta, GA",33.761627,-84.39127,Small,2,None reported,Exact,Hivelocity
+Atlanta,"Atlanta, GA",33.75543,-84.39146,Small,2,None reported,Exact,Corespace
+Atlanta AT1,"Atlanta, GA",33.75585,-84.39107,Small,2,None reported,Exact,CoreSite
+Atlanta ATL13,"Atlanta, GA",33.75543,-84.39146,Small,2,None reported,Exact,Digital Realty
+Atlanta ATL14,"Atlanta, GA",33.76157,-84.3915,Small,2,None reported,Exact,Digital Realty
+Colo@ Atlanta Data Center #3,"Atlanta, GA",33.83952,-84.37284,Small,2,None reported,Exact,Facility Gateway Corporation
+ColoCrossing GA1,"Atlanta, GA",33.755016,-84.389626,Small,2,None reported,Exact,ColoCrossing
+DataBank ATL1 Data Center,"Atlanta, GA",33.775368,-84.387764,Small,2,None reported,Exact,DataBank
+DataBank ATL2 Data Center,"Atlanta, GA",33.733864,-84.425735,Small,2,None reported,Exact,DataBank
+DataBank ATL3 Data Center,"Atlanta, GA",33.73448,-84.4265,Small,2,None reported,Exact,DataBank
+EDC ATL01,"Atlanta, GA",33.72936,-84.42015,Small,2,None reported,Exact,EdgeConnex
+Equinix Atlanta AT1,"Atlanta, GA",33.758602,-84.387856,Small,2,None reported,Exact,Equinix
+Equinix Atlanta AT2 AT3,"Atlanta, GA",33.75543,-84.39146,Small,2,None reported,Exact,Equinix
+H5 Atlanta,"Atlanta, GA",33.76513,-84.38366,Small,2,None reported,Exact,H5 Data Centers
+Lumen Atlanta 5,"Atlanta, GA",33.728493,-84.41872,Small,2,None reported,Exact,Lumen
+Southern Telecom Atlanta,"Atlanta, GA",33.762527,-84.387886,Small,2,None reported,Exact,Southern Telecom
+ATL Data Center,"College Park, GA",33.614918,-84.467186,Small,2,None reported,Exact,ATL Data Centers LLC
+Data center,"Dalton, GA",34.76418,-84.9711,Small,2,None reported,Exact,
+Atlanta ATL1a,"Lithia Springs, GA",33.74414,-84.581215,Small,2,None reported,Exact,Centersquare
+Atlanta AT2,"Marietta, GA",33.925495,-84.48163,Small,2,None reported,Exact,CoreSite
+Atlanta-Norcross,"Norcross, GA",33.95475,-84.198616,Small,2,None reported,Exact,Flexential
+Smyrna GA2,"Smyrna, GA",33.841206,-84.522415,Small,2,None reported,Exact,365 Data Centers
+Verizon Atlanta,"Smyrna, GA",33.8291,-84.503174,Small,2,None reported,Exact,Verizon Communications Inc.
+Edge Presence,"Statesboro, GA",32.43269,-81.76039,Small,2,None reported,Exact,Ubiquity
+Dubuque Data Center,"Dubuque, IA",42.44434,-90.679,Small,2,None reported,Exact,Windstream
+US Signal Data Center,"Aurora, IL",41.772236,-88.21706,Small,2,None reported,Exact,
+IND1,"Carmell, IN",39.96264,-86.1456,Small,2,None reported,Exact,
+Medford Data Center,"Medford, MA",42.40601,-71.0752,Small,2,None reported,Exact,
+Tidepoint,"Baltimore, MD",39.27421,-76.5911,Small,2,None reported,Exact,
+BWI1,"Owings Mills, MD",39.42716,-76.8118,Small,2,None reported,Exact,
+DataBank Data Center,"Eagan, MN",44.838566,-93.14581,Small,2,None reported,Exact,DataBank
+Cologix MN3 Minneapolis Data Center,"Minneapolis, MN",44.97139,-93.25459,Small,2,None reported,Exact,
+CLT10 Data Center,"Charlotte, NC",35.2219,-80.8356,Small,2,None reported,Exact,
+Crexi Cryptomine,"High Point, NC",35.92155,-80.041664,Small,2,None reported,Exact,Crexi
+First Light Data Center,"Bedford, NH",42.928246,-71.46393,Small,2,None reported,Exact,
+NJFX,"Wall, NJ",40.161446,-74.05334,Small,2,None reported,Exact,
+Lumen Technologies mini Data Center,"Reno, NV",39.52402,-119.827,Small,2,None reported,Exact,
+DataVerge/ Industry City Data Center,"Brooklyn, NY",40.65775,-74.004974,Small,2,None reported,Exact,DataVerge
+H5 Data Centers Buffalo,"Buffalo, NY",42.88409,-78.875725,Small,2,None reported,Exact,
+LGA1,"New York, NY",40.717728,-74.00832,Small,2,None reported,Exact,DataBank
+LGA2,"New York, NY",40.740993,-74.00215,Small,2,None reported,Exact,DataBank
+Telehouse: Chelsea,"New York, NY",40.743084,-74.007866,Small,2,None reported,Exact,
+Bloomberg-RDC 8/ Sentinel NY-1,"Orangeburg, NY",41.03556,-73.9866,Small,2,None reported,Exact,
+Telehouse: Teleport,"Staten Island, NY",40.60713,-74.174934,Small,2,None reported,Exact,
+H5 Data Center,"Cincinnati, OH",39.10586,-84.5366,Small,2,None reported,Exact,
+CLE1,"Cleveland, OH",41.42835,-81.574,Small,2,None reported,Exact,
+CLE2,"Cleveland, OH",41.42939,-81.5739,Small,2,None reported,Exact,
+CMH2,"Dublin, OH",40.09205,-83.1436,Small,2,None reported,Exact,
+CMH3,"Lewis Center, OH",40.15455,-83.0143,Small,2,None reported,Exact,
+CMH1,"Upper Arlington, OH",40.05789,-83.0785,Small,2,None reported,Exact,
+Cerebras Systems Data Center,"Oklahoma City, OK",35.53575,-97.5223,Small,2,None reported,Exact,
+Portland Edge Data Center (EDC) campus,"Hillsboro, OR",45.55167,-122.915,Small,2,None reported,Exact,
+Flexential Collegeville Data Center,"Collegeville, PA",40.152084,-75.476875,Small,2,None reported,Exact,Flexential
+viLogics Ebensburg,"Ebensburg, PA",40.45876,-78.758766,Small,2,None reported,Exact,viLogics
+Ark Pittsburgh Data Center,"Freeport, PA",40.752384,-79.63733,Small,2,None reported,Exact,Ark Data Centers
+365 Data Centers Philadelphia Data Center,"Philadelphia, PA",39.962574,-75.16374,Small,2,None reported,Exact,365 Data Centers
+Consolidated Communications Pittsburgh Data Center,"Pittsburgh, PA",40.5186,-80.0152,Small,2,None reported,Exact,
+DataBank Downtown Pittsburgh Campus,"Pittsburgh, PA",40.451286,-80.00508,Small,2,None reported,Exact,DataBank
+DataBank Summit Park Campus,"Pittsburgh, PA",40.45133,-80.1902,Small,2,None reported,Exact,DataBank
+Expedient PIT1,"Pittsburgh, PA",40.42745,-80.0425,Small,2,None reported,Exact,Expedient
+Expedient PIT2,"Pittsburgh, PA",40.45128,-80.0056,Small,2,None reported,Exact,Expedient
+DaSTOR (Reading) Data Center,"Reading, PA",40.380787,-75.98114,Small,2,None reported,Exact,DaSTOR
+Direct LTx Cloud Data Center,"Reading, PA",40.381546,-75.98202,Small,2,None reported,Exact,Directlink Technologies
+DaSTOR Data Center,"Upper Merion Township, PA",40.08822,-75.339264,Small,2,None reported,Exact,DaSTOR
+Contegix Wyomissing Data Center,"Wyomissing, PA",40.354046,-75.98731,Small,2,None reported,Exact,Contegix
+LightEdge/Lumen Data Center (Austin 1),"Austin, TX",30.214367,-97.71271,Small,2,None reported,Exact,
+Flexential Dallas - Richardson Data Center,"Dallas, TX",32.99478,-96.7526,Small,2,None reported,Exact,
+Athlon Blockchain Technology,"El Reno, TX",35.492172,-97.962364,Small,2,None reported,Exact,Athlon Blockchain Technology
+Chase Tower McAllen Data Center,"McAllen, TX",26.20193,-98.2316,Small,2,None reported,Exact,
+365 Data Centers - Richardson,"Richardson, TX",32.97615,-96.7073,Small,2,None reported,Exact,
+Digital Realty Dallas DFW16,"Richardson, TX",32.96619,-96.7159,Small,2,None reported,Exact,
+Digital Realty Dallas DFW28,"Richardson, TX",32.96746,-96.7132,Small,2,None reported,Exact,
+CyrusOne: SAT1,"San Antonio, TX",29.46661,-98.68811,Small,2,None reported,Exact,CyrusOne
+Middletown Data Center,"MIddletown, VA",39.01765,-78.29093,Small,2,None reported,Exact,MIDDLETOWN DATA CENTER LLC
+Seattle EdgeConneX Edge Data Center,"Seattle, WA",47.49822,-122.29,Small,2,None reported,Exact,EdgeConnex
+Expedient Milwaukee (MKE1) Data Center,"Franklin, WI",42.86316,-87.9779,Small,2,None reported,Exact,
+DC Blox,"Greenville, SC",34.8071,-82.3455,Size unknown,1,Community pushback,Exact,
+DC Blox,"Birmingham, AL",33.50051,-86.821,Size unknown,1,None reported,Exact,
+DC Blox,"Huntsville, AL",34.71003,-86.693,Size unknown,1,None reported,Exact,
+Meta Data Center,"Huntsville, AL",34.84065,-86.6295,Size unknown,1,None reported,Exact,Meta
+Brightspeed Data Center,"Russellville, AR",35.27746,-93.1372,Size unknown,1,None reported,Exact,
+Apple Data Center,"Mesa, AZ",33.3471,-111.604,Size unknown,1,None reported,Exact,
+ECL,"Mountain View, CA",37.39589,-122.047,Size unknown,1,None reported,Exact,
+Colovore SJC01,"Santa Clara, CA",37.37668,-121.953,Size unknown,1,None reported,Exact,
+Colovore SJC02,"Santa Clara, CA",37.37739,-121.953,Size unknown,1,None reported,Exact,
+EdgeConneX Edge Data Center Santa Clara,"Santa Clara, CA",37.36431,-121.959,Size unknown,1,None reported,Exact,EdgeConnex
+Nautilus Data Technology,"Stockton, CA",37.96411,-121.369,Size unknown,1,None reported,Exact,
+Cerebras Systems Data Center,"Sunnyvale, CA",37.38112,-121.993,Size unknown,1,None reported,Exact,
+Atlanta ATL12,"Atlanta, GA",33.657166,-84.41514,Size unknown,1,None reported,Exact,Digital Realty
+Atlanta Metro DC3,"Atlanta, GA",33.78121,-84.42252,Size unknown,1,None reported,Exact,QTS Data Centers
+Atlanta Metro DC4,"Atlanta, GA",33.784534,-84.42251,Size unknown,1,None reported,Exact,QTS Data Centers
+ATLDC 55 Marietta,"Atlanta, GA",33.75585,-84.39107,Size unknown,1,None reported,Exact,ATLDC
+AT&T Southern Bell Telephone Company Building,"Atlanta, GA",33.7558,-84.3857,Size unknown,1,None reported,Exact,AT&T
+Cogent Data Center Atlanta 1,"Atlanta, GA",33.75585,-84.39107,Size unknown,1,None reported,Exact,Cogent Communications
+Cogent Data Center Atlanta 2,"Atlanta, GA",33.722496,-84.412796,Size unknown,1,None reported,Exact,Cogent Communications
+Coloblox SMY1 Data Center,"Atlanta, GA",33.88972,-84.465515,Size unknown,1,None reported,Exact,Coloblox
+FOGO Atlanta,"Atlanta, GA",33.75543,-84.39146,Size unknown,1,None reported,Exact,FOGO Solutions
+Intero Systems,"Atlanta, GA",33.61318,-84.44704,Size unknown,1,None reported,Exact,Intero Systems
+Lumen Atlanta 2,"Atlanta, GA",33.758602,-84.387856,Size unknown,1,None reported,Exact,Lumen
+Lumen Atlanta 6,"Atlanta, GA",33.75479,-84.358734,Size unknown,1,None reported,Exact,Lumen
+Lumen Doraville 1,"Atlanta, GA",33.90809,-84.236206,Size unknown,1,None reported,Exact,Lumen
+Marrietta Data Center,"Atlanta, GA",33.884117,-84.47229,Size unknown,1,None reported,Exact,Coloblox
+Sungard Availability Services Atlanta Data Center,"Atlanta, GA",33.78344,-84.38862,Size unknown,1,None reported,Exact,Sunguard
+FOGO Carrollton,"Carrollton, GA",33.558292,-85.09067,Size unknown,1,None reported,Exact,FOGO Solutions
+Lumen College Park,"College Park, GA",33.63764,-84.458496,Size unknown,1,None reported,Exact,Lumen
+Digital Realty Atlanta ATL11 Data Center,"Lithia Springs, GA",33.74681,-84.5797,Size unknown,1,None reported,Exact,Digital Realty
+PWC Lithia Springs,"Lithia Springs, GA",33.74222,-84.59638,Size unknown,1,None reported,Exact,PricewaterhouseCoopers
+Equinix Atlanta AT5,"Norcross, GA",33.938904,-84.2272,Size unknown,1,None reported,Exact,Equinix
+Council Bluffs Google Data Center,"Council Bluffs, IA",41.22147,-95.864914,Size unknown,1,None reported,Exact,Google
+Project Osmium,"Cumming, IA",41.49686,-93.7887,Size unknown,1,None reported,Exact,Microsoft
+Project Alluvion,"West Des Moines, IA",41.51533,-93.7107,Size unknown,1,None reported,Exact,Microsoft
+Project Mountain,"West Des Moines, IA",41.53982,-93.8242,Size unknown,1,None reported,Exact,Microsoft
+DartPoints Data Center,"Columbus, IN",39.18256,-85.8968,Size unknown,1,None reported,Exact,
+Digital Crossroad Data Center,"Hammond, IN",41.70743,-87.5205,Size unknown,1,None reported,Exact,
+Lifeline Data Center,"Indianapolis, IN",39.77702,-86.0434,Size unknown,1,None reported,Exact,
+Netrality Data Center,"Indianapolis, IN",39.75977,-86.1723,Size unknown,1,None reported,Exact,
+US Signal Data Center,"Indianapolis, IN",39.87038,-86.2369,Size unknown,1,None reported,Exact,
+Lexington Data center,"Lexington, KY",38.04255,-84.4997,Size unknown,1,None reported,Exact,
+DartPoints Data Center,"Shreveport, LA",32.51101,-93.7498,Size unknown,1,None reported,Exact,
+Prosperity Drive Data Center,"Silver Spring, MD",39.05859,-76.9644,Size unknown,1,None reported,Exact,
+Meta Data Kansas City Center,"Kansas City, MO",39.32488,-94.6011,Size unknown,1,None reported,Exact,Meta
+1831 Chestnut Condominium Data Center,"St. Louis, MO",38.630444,-90.20682,Size unknown,1,None reported,Exact,
+Netrality Data Centers St. Louis- 210 North Tucker,"St. Louis, MO",38.62937,-90.1973,Size unknown,1,None reported,Exact,
+Netrality Data Centers St. Louis - 900 Walnut,"St. Louis, MO",38.62554,-90.1953,Size unknown,1,None reported,Exact,
+TierPoint - St Louis Olive Data Center,"St. Louis, MO",38.62968,-90.1963,Size unknown,1,None reported,Exact,
+DartPoints Data Center,"Asheville, NC",35.48821,-82.5582,Size unknown,1,None reported,Exact,
+Facebook Forest City Data Center,"Forest City, NC",35.31632,-81.8251,Size unknown,1,None reported,Exact,
+T5 Data Center,"Kings Mountain, NC",35.25142,-81.397,Size unknown,1,None reported,Exact,
+Apple Maiden Data Center,"Maiden, NC",35.58726,-81.2595,Size unknown,1,None reported,Exact,
+Bellevue Data Center,"Bellevue, NE",41.17724,-95.9248,Size unknown,1,None reported,Exact,
+Lincoln Data Centers,"Lincoln, NE",40.81206,-96.7024,Size unknown,1,None reported,Exact,
+TierPoint Midlands Data Center,"Papillion, NE",41.13467,-96.0391,Size unknown,1,None reported,Exact,
+Meta Data Center,"Springfield, NE",41.11734,-96.1425,Size unknown,1,None reported,Exact,Meta
+DataVerge,"Jersey City, NJ",40.726536,-74.03348,Size unknown,1,None reported,Exact,DataVerge
+GI Partners Data Center,"Nutley, NJ",40.82151,-74.1342,Size unknown,1,None reported,Exact,
+bigbyte.cc Corp. Data Center,"Albuquerque, NM",35.08452,-106.649,Size unknown,1,None reported,Exact,
+Centersquare Albuquerque Data Center,"Albuquerque, NM",35.0862,-106.652,Size unknown,1,None reported,Exact,
+H5 Data Center,"Albuquerque, NM",35.08857,-106.652,Size unknown,1,None reported,Exact,
+Hobbs Data Center,"Hobbs, NM",32.70361,-103.137,Size unknown,1,None reported,Exact,
+Aerospace Data Facility Southwest,"Las Cruces, NM",32.49551,-106.614,Size unknown,1,None reported,Exact,
+Apple Data Center,"Sparks, NV",39.56298,-119.551,Size unknown,1,None reported,Exact,
+Oxford Quantum Circuits Data Center,"New York, NY",40.74102,-74.0021,Size unknown,1,None reported,Exact,
+Columbus Data Center,"Columbus, OH",39.85241,-82.9974,Size unknown,1,None reported,Exact,Google
+DartPoints Data Center,"Dublin, OH",40.09327,-83.1337,Size unknown,1,None reported,Exact,
+Johnstown Data Center (Beech Rd NW),"Johnstown, OH",40.09421,-82.7514,Size unknown,1,None reported,Exact,Amazon
+Valor C3 Data Center,"Oklahoma City, OK",35.42508,-97.5998,Size unknown,1,None reported,Exact,
+Cherokee Data Center,"Tulsa, OK",36.26277,-95.9097,Size unknown,1,None reported,Exact,
+Tierpoint Data Center,"Tulsa, OK",36.09664,-95.8402,Size unknown,1,None reported,Exact,
+Adobe Data Center,"Hillsboro, OR",45.550182,-122.93266,Size unknown,1,None reported,Exact,
+Apple Prineville Data Center,"Prineville, OR",44.28842,-120.876,Size unknown,1,None reported,Approximate (Low),
+Tierpoint Bethlehem Data Center,"Bethlehem, PA",40.67062,-75.37491,Size unknown,1,None reported,Exact,Tierpoint
+Tierpoint Lehigh Valley Data Center,"Bethlehem, PA",40.675163,-75.37803,Size unknown,1,None reported,Exact,Tierpoint
+Tierpoint Allentown TekPark Data Center,"Breinigsville, PA",40.543934,-75.649666,Size unknown,1,None reported,Exact,Tierpoint
+Lumen: Lancaster 1 Data Center,"Lancaster, PA",40.049385,-76.25195,Size unknown,1,None reported,Exact,Lumen
+Tierpoint Valley Forge Data Center,"Norristown, PA",40.1223,-75.42087,Size unknown,1,None reported,Exact,Tierpoint
+H5 Philadelphia Data Center,"Philadelphia, PA",39.96254,-75.16369,Size unknown,1,None reported,Exact,H5 Data Centers
+Lumen Philadelphia 1,"Philadelphia, PA",39.959843,-75.160965,Size unknown,1,None reported,Exact,Lumen
+Lumen Philadelphia 2,"Philadelphia, PA",39.951508,-75.15258,Size unknown,1,None reported,Exact,Lumen
+Lumen Philadelphia 3,"Philadelphia, PA",39.95495,-75.1846,Size unknown,1,None reported,Exact,Lumen
+Lumen Philadelphia 4,"Philadelphia, PA",39.95055,-75.18009,Size unknown,1,None reported,Exact,Lumen
+Netrality Philadelphia Data Center,"Philadelphia, PA",39.960106,-75.161545,Size unknown,1,None reported,Exact,Netrality
+Philadelphia IBX Data Center,"Philadelphia, PA",39.959885,-75.16155,Size unknown,1,None reported,Exact,Equinix
+Philadelphia Vanguard Data Center,"Philadelphia, PA",40.116432,-75.00086,Size unknown,1,None reported,Exact,The Vanguard Group
+Tierpoint Philadelphia Navy Yard Data Center,"Philadelphia, PA",39.892517,-75.166374,Size unknown,1,None reported,Exact,Tierpoint
+365 Data Centers Philadelphia Data Center,"Philadephia, PA",39.956966,-75.19623,Size unknown,1,None reported,Exact,365 Data Centers
+Ascent Data,"Pittsburgh, PA",40.49623,-79.866455,Size unknown,1,None reported,Exact,
+H5 Pittsburgh,"Pittsburgh, PA",40.451946,-79.980896,Size unknown,1,None reported,Exact,H5 Data Centers
+Lumen: Pittsburgh Data Center 1,"Pittsburgh, PA",40.45482,-79.98007,Size unknown,1,None reported,Exact,Lumen
+Lumen: Pittsurgh Data Center 2,"Pittsburgh, PA",40.430367,-79.95969,Size unknown,1,None reported,Exact,Lumen
+Omega Systems Reading Data Center,"Reading, PA",40.34144,-76.00547,Size unknown,1,None reported,Exact,Omega
+Centre WISP SCDC1,"State College, PA",40.785908,-77.90064,Size unknown,1,None reported,Exact,"Centre WISP Venture Company, LLC"
+Tarentum (Rockpointe) Data Center,"Tarentum, PA",40.60163,-79.8196,Size unknown,1,None reported,Exact,
+Comcast West Chester Data Center,"West Chester, PA",39.9987,-75.5737,Size unknown,1,None reported,Exact,Comcast
+York 1 Data Center,"Rock Hill, SC",35.03438,-81.1071,Size unknown,1,None reported,Exact,
+DC Blox,"Chattanooga, TN",35.03158,-85.2973,Size unknown,1,None reported,Exact,
+Google Clarksville Data Center,"Clarksville, TN",36.62078,-87.2622,Size unknown,1,None reported,Exact,Google
+Gallatin Data Center,"Gallatin, TN",36.41011,-86.3724,Size unknown,1,None reported,Exact,Meta
+Experian Allen Data Center,"Allen, TX",33.08641,-96.6802,Size unknown,1,None reported,Exact,
+AIG Amarillo Data Center,"Amarillo, TX",35.18739,-101.812,Size unknown,1,None reported,Exact,
+Giga Texas Datacenter,"Austin, TX",30.22492,-97.6196,Size unknown,1,None reported,Exact,
+Oracle Austin Data Center,"Austin, TX",30.38364,-97.6863,Size unknown,1,None reported,Exact,Oracle
+Centersquare Dallas/Fort Worth Data Center,"Dallas, TX",32.91178,-96.8711,Size unknown,1,None reported,Exact,
+Cologix Dallas Data Centers,"Dallas, TX",32.80122,-96.81958,Size unknown,1,None reported,Exact,
+Equinix Data Center,"Dallas, TX",32.78737,-96.7944,Size unknown,1,None reported,Exact,
+TierPoint - Dallas Data Center,"Dallas, TX",32.80838,-96.8576,Size unknown,1,None reported,Exact,
+Centersquare Dallas/Fort Worth Data Center,"Fort Worth, TX",32.83233,-97.0405,Size unknown,1,None reported,Exact,
+Meta Forth Worth Data Center,"Fort Worth, TX",32.98489,-97.262,Size unknown,1,None reported,Exact,Meta
+NTT Global Data Centers Americas - Dallas TX1,"Garland, TX",32.98221,-96.6574,Size unknown,1,None reported,Exact,
+Georgetown Data Center,"Georgetown, TX",30.60149,-97.6773,Size unknown,1,None reported,Exact,
+CyrusOne LLC - Houston West III Data Center,"Houston, TX",29.84402,-95.5609,Size unknown,1,None reported,Exact,CyrusOne
+Digital Realty Data Center,"Lewisville, TX",32.9994,-96.9996,Size unknown,1,None reported,Exact,
+Experian McKinney Data Center,"McKinney, TX",33.17172,-96.7252,Size unknown,1,None reported,Exact,
+DataBank Legacy Park Plano Data Center,"Plano, TX",33.08736,-96.8139,Size unknown,1,None reported,Exact,
+DFW-04 Data Center,"Plano, TX",33.00439,-96.6502,Size unknown,1,None reported,Exact,
+Equinix DA7 Data Center,"Plano, TX",33.06499,-96.8109,Size unknown,1,None reported,Exact,
+Red Oak Data Center 2,"Red Oak, TX",32.53665,-96.79767,Size unknown,1,None reported,Exact,Google
+Red Oak Google Data Center,"Red Oak, TX",32.53763,-96.7968,Size unknown,1,None reported,Exact,Google
+Cornerstone Southwest Data Center,"Roanoke, TX",33.00576,-97.2459,Size unknown,1,None reported,Exact,
+Sabey Data Center,"Round Rock, TX",30.48796,-97.6468,Size unknown,1,None reported,Exact,
+Chevron Data Center,"San Antonio, TX",29.48045,-98.6963,Size unknown,1,None reported,Exact,
+Citicorp Data Systems,"San Antonio, TX",29.41341,-98.7773,Size unknown,1,None reported,Exact,
+CyrusOne: SAT4,"San Antonio, TX",29.471006,-98.67035,Size unknown,1,None reported,Exact,CyrusOne
+H5 Data Center,"San Antonio, TX",29.42938,-98.4868,Size unknown,1,None reported,Exact,
+Lowes San Antonio Data Center,"San Antonio, TX",29.47334,-98.69,Size unknown,1,None reported,Exact,
+Microsoft Data Center: SAT46,"San Antonio, TX",29.41427,-98.8029,Size unknown,1,None reported,Exact,Microsoft
+Microsoft San Antonio Data Center,"San Antonio, TX",29.47843,-98.693,Size unknown,1,None reported,Exact,Microsoft
+QTS San Antonio,"San Antonio, TX",29.44862,-98.6509,Size unknown,1,None reported,Exact,
+Stream Data Center,"San Antonio, TX",29.47177,-98.6716,Size unknown,1,None reported,Exact,
+Sugar Land Data Center,"Sugar Land, TX",29.62003,-95.6306,Size unknown,1,None reported,Exact,
+Texarkana Data center,"Texarkana, TX",33.4248,-94.044,Size unknown,1,None reported,Exact,
+Amazon AWS IAD - Quail Campus,"Aldie, VA",38.94905,-77.56043,Size unknown,1,None reported,Exact,Amazon
+Allegro South Campus,"ALDIE, VA",38.949844,-77.54914,Size unknown,1,None reported,Exact,YONDR JK 2 LLC
+ACC5 ACC6 Digital Realty,"Ashburn, VA",39.020702,-77.46347,Size unknown,1,None reported,Exact,FOX PROPERTIES LLC
+ACC7 Digital Realty,"Ashburn, VA",39.01753,-77.465675,Size unknown,1,None reported,Exact,ALSHAIN VENTURES LLC
+Aligned Data Center AID01,"Ashburn, VA",39.013935,-77.46997,Size unknown,1,None reported,Exact,Aligned Data Centers
+Aligned Data Centers - Ashburn IAD-02,"Ashburn, VA",39.010254,-77.474976,Size unknown,1,None reported,Exact,Aligned Data Centers
+ALIGNED ENERGY DATA CENTERS ASHBURN,"Ashburn, VA",39.01321,-77.47297,Size unknown,1,None reported,Exact,Aligned Data Centers
+Amazon AWS IAD114 Data Center,"Ashburn, VA",39.03563,-77.450935,Size unknown,1,None reported,Exact,BEAUMEADE LC PHASE III LLC
+Amazon AWS IAD-169/179,"Ashburn, VA",39.01585,-77.45341,Size unknown,1,None reported,Exact,BEAUMEADE DC BUILDING LLC
+Amazon AWS IAD50 Data Center,"Ashburn, VA",39.02908,-77.45896,Size unknown,1,None reported,Exact,DC 8 9 10 DE LLC
+ASH3 DC2,"Ashburn, VA",38.998657,-77.47419,Size unknown,1,None reported,Exact,QTS Data Centers
+BCORE COPT DC-15,"Ashburn, VA",39.026398,-77.45115,Size unknown,1,None reported,Exact,BCORE COPT DC-15 LLC
+BEAUMEADE LC PHASE III LLC,"Ashburn, VA",39.03638,-77.44979,Size unknown,1,None reported,Exact,BEAUMEADE LC PHASE III LLC
+BLUE SLING ACC 9,"Ashburn, VA",39.01549,-77.46758,Size unknown,1,None reported,Exact,BLUE SLING ACC 9 LLC
+Centersquare Washington DC Data Center,"Ashburn, VA",39.021942,-77.45329,Size unknown,1,None reported,Exact,MONTEREY DC ASSETS LLC
+CloudHQ LC2,"Ashburn, VA",39.01214,-77.46291,Size unknown,1,None reported,Exact,KAVEH VENTURES LLC
+CLOUD HQ LC3,"Ashburn, VA",39.011154,-77.45961,Size unknown,1,None reported,Exact,LOHRASP VENTURES LLC
+Cologix ASH1 Scalelogix Data Center,"Ashburn, VA",39.018513,-77.4589,Size unknown,1,None reported,Exact,21673 BEAUMEADE CIRCLE LLC
+DBT-DATA ASHBURN HOLDING I,"Ashburn, VA",39.0249,-77.45765,Size unknown,1,None reported,Exact,NTT GLOBAL DATA CENTERS AMERICAS INC
+DIGITAL-GCEAR1 ASHBURN,"Ashburn, VA",39.00286,-77.48192,Size unknown,1,None reported,Exact,GI TC DEVIN SHAFRON LLC
+DIGITAL REALTY ACC10,"Ashburn, VA",39.013275,-77.46602,Size unknown,1,None reported,Exact,BLUE SLING ACC 10 LLC
+Digital Realty ACC2,"Ashburn, VA",39.02134,-77.4583,Size unknown,1,None reported,Exact,BLUE SLING ACC 2 LLC
+Digital Realty IAD13,"Ashburn, VA",39.002693,-77.485344,Size unknown,1,None reported,Exact,Digital Realty
+Digital Realty Northern Virginia ACC3,"Ashburn, VA",39.019936,-77.45989,Size unknown,1,None reported,Exact,QUILL EQUITY LLC
+Digital Realty Northern Virginia IAD12,"Ashburn, VA",39.001984,-77.48332,Size unknown,1,None reported,Exact,Digital Realty
+Digital Realty Northern Virginia IAD14,"Ashburn, VA",39.003296,-77.48721,Size unknown,1,None reported,Exact,Digital Realty
+Digital Realty Northern Virginia IAD24,"Ashburn, VA",39.00466,-77.48497,Size unknown,1,None reported,Exact,DIGITAL LOUDOUN II LLC
+Digital Realty Northern Virginia IAD35,"Ashburn, VA",39.000828,-77.4792,Size unknown,1,None reported,Exact,Digital Realty
+Digital Realty Northern Virginia IAD41,"Ashburn, VA",39.008408,-77.45795,Size unknown,1,None reported,Exact,DIGITAL LOUDOUN 3 LLC
+DULLES BERRY LC4,"Ashburn, VA",39.00252,-77.47228,Size unknown,1,None reported,Exact,
+EQUINEX DC13,"Ashburn, VA",39.012604,-77.475334,Size unknown,1,None reported,Exact,Equinix
+Equinix Data Center,"Ashburn, VA",39.02129,-77.4518,Size unknown,1,None reported,Exact,
+Equinix DC12 International Business Exchange,"Ashburn, VA",39.02357,-77.450905,Size unknown,1,None reported,Exact,Equinix
+EQUINIX DC21,"Ashburn, VA",39.011864,-77.45481,Size unknown,1,None reported,Exact,Equinix
+Equinix DC3 Data Center,"Ashburn, VA",39.02221,-77.46144,Size unknown,1,None reported,Exact,Equinix
+Filigree Ct Campus,"Ashburn, VA",39.015854,-77.459885,Size unknown,1,None reported,Exact,Equinix
+IAD Round Table Campus,"Ashburn, VA",39.00663,-77.466194,Size unknown,1,None reported,Exact,DIGITAL LOUDOUN 3 LLC
+PowerHouse/AREP ABX-1,"Ashburn, VA",39.01958,-77.45049,Size unknown,1,None reported,Exact,AREP BEAUMEADE LLC
+QTS DATA CENTER ASH3-DC1,"Ashburn, VA",38.998035,-77.47548,Size unknown,1,None reported,Exact,QTS Data Centers
+RAGING WIRE VA1,"Ashburn, VA",39.02266,-77.45487,Size unknown,1,None reported,Exact,RAGINGWIRE DATA CENTERS INC
+Sabey Data Centers - Intergate.Ashburn Building C,"Ashburn, VA",39.0147,-77.478455,Size unknown,1,None reported,Exact,INTERGATE ASHBURN I LLC
+STACK NVA04,"Ashburn, VA",39.000748,-77.460304,Size unknown,1,None reported,Exact,STACK INFRASTRUCTURE
+STACK NVA04,"Ashburn, VA",38.999165,-77.460785,Size unknown,1,None reported,Exact,STACK INFRASTRUCTURE
+VISA USA INC,"Ashburn, VA",39.049206,-77.445564,Size unknown,1,None reported,Exact,VISA USA INC
+Pixel Factory,"Ashland, VA",37.69901,-77.43627,Size unknown,1,None reported,Exact,PIXEL FACTORY DEVELOPMENT LLC
+Brush Mountain Blacksburg,"Blacksburg, VA",37.203728,-80.4118,Size unknown,1,None reported,Exact,BRUSH MOUNTAIN DATA CENTER LLC
+Microsoft Data Center,"Boydton, VA",36.67847,-78.3752,Size unknown,1,None reported,Exact,Microsoft
+Nova Mango Farms Data Center,"Bristow, VA",38.77619,-77.583405,Size unknown,1,None reported,Exact,NOVA MANGO FARMS LLC C/O CORPORATION SERVICE COMPANY
+or the SES Americom Inc. Data Center,"Bristow, VA",38.78381,-77.57232,Size unknown,1,None reported,Exact,SES AMERICOM INC
+MANUCHEHR VENTURES LLC,"Buckhall, VA",38.715088,-77.49477,Size unknown,1,None reported,Exact,MANUCHEHR VENTURES LLC
+Independence Center I,"Chantilly, VA",38.880272,-77.462234,Size unknown,1,None reported,Exact,TFG INDEPENDENCE CENTER I PROPERTY LLC
+Lee Road Property,"Chantilly, VA",38.890537,-77.453674,Size unknown,1,None reported,Exact,LEE ROAD PROPERTY LLC
+AWS IAD61-IAD63 South Riding,"Chantily, VA",38.916767,-77.4938,Size unknown,1,None reported,Exact,Amazon
+AWS Westfax A,"Chantily, VA",38.897987,-77.454025,Size unknown,1,None reported,Exact,Amazon
+AWS Westfax B,"Chantily, VA",38.899593,-77.45344,Size unknown,1,None reported,Exact,Amazon
+CHANTILLY TECHNOLOGY PARTNERS,"Chantily, VA",38.91007,-77.472694,Size unknown,1,None reported,Exact,CHANTILLY TECHNOLOGY PARTNERS LLC
+Virginia Information Technologies Agency,"Chester, VA",37.360416,-77.33178,Size unknown,1,None reported,Exact,SLK GLOBAL SOLUTIONS AMERICA
+Equinix Data Center,"Culpeper, VA",38.45487,-77.9783,Size unknown,1,None reported,Exact,Equinix
+Swift Culpeper Data Center,"Culpeper, VA",38.45554,-77.98348,Size unknown,1,None reported,Approximate (Medium),
+Duffield Premier Data Center Site,"Duffield, VA",36.712566,-82.802505,Size unknown,1,None reported,Exact,ONEPARTNER LLC
+DIGITAL LOUDOUN IV,"Dulles, VA",39.005142,-77.451195,Size unknown,1,None reported,Exact,DIGITAL LOUDOUN IV LLC
+Fadeley Campus,"Dulles, VA",38.948956,-77.52148,Size unknown,1,None reported,Exact,Amazon
+IAD44,"Dulles, VA",38.96118,-77.490524,Size unknown,1,None reported,Exact,Digital Realty
+SENTINEL ASHBURN II,"Dulles, VA",39.000603,-77.43986,Size unknown,1,None reported,Exact,GI TC LOUDOUN LLC
+WATERSIDE AWS,"Dulles, VA",38.98125,-77.41793,Size unknown,1,None reported,Exact,WATERSIDE I LLC
+BIT HOLDINGS FIFTY-FOUR,"Fairfax, VA",38.860844,-77.39341,Size unknown,1,None reported,Exact,BIT HOLDINGS FIFTY-FOUR INC
+COPT STONECROFT,"Fairfax, VA",38.876263,-77.46178,Size unknown,1,None reported,Exact,COPT STONECROFT LLC
+Northrop Grumman Systems Corporation,"Falls Church, VA",38.92188,-77.20684,Size unknown,1,None reported,Exact,NORTHROP GRUMMAN SYSTEMS CORP
+Northrop Grummon Systems Corporation,"Falls Church, VA",38.867813,-77.21562,Size unknown,1,None reported,Exact,NORTHROP GRUMMAN SYSTEMS CORP
+Vantage Data Center,"Fredericksburg, VA",38.39153,-77.46516,Size unknown,1,None reported,Exact,
+COPT DC 19 LLC,"Gainesville, VA",38.779423,-77.54248,Size unknown,1,None reported,Exact,COPT DC 19 LLC
+Digital Realty Linton Hall data center,"Gainesville, VA",38.778057,-77.59468,Size unknown,1,None reported,Exact,PORPOISE VENTURES LLC (Digital Realty Trust)
+Cavalier Innsbrook Data Center,"Glen Allen, VA",37.660877,-77.57392,Size unknown,1,None reported,Exact,HIGHWOODS PROP
+Amazon AWS IAD55,"Haymarket, VA",38.815174,-77.64868,Size unknown,1,None reported,Exact,Amazon
+Amazon AWS IAD - John Marshall Campus,"Haymarket, VA",38.815937,-77.652245,Size unknown,1,None reported,Exact,Amazon
+EdgeConneX Richmond - EDCRIC01,"Henrico, VA",37.63892,-77.46779,Size unknown,1,None reported,Exact,"EdgeConnex, NORTH RUN LH LLC"
+Lumen Richmond 2,"Henrico, VA",37.623894,-77.50267,Size unknown,1,None reported,Exact,LEVEL 3 COMMUNICATIONS LLC
+Equinix Washinton (DC97),"Herndon, VA",38.96167,-77.37743,Size unknown,1,None reported,Exact,LDI PROPCO 2 LLC
+COMPASS DATACENTERS IAD I,"Leesburg, VA",39.04382,-77.5376,Size unknown,1,None reported,Exact,COMPASS DATACENTERS IAD I LLC
+IAD 01-04,"Leesburg, VA",39.067856,-77.56021,Size unknown,1,None reported,Exact,Microsoft
+Amazon AWS - Brewers Spring Road,"Manassas, VA",38.79109,-77.54837,Size unknown,1,None reported,Exact,Amazon
+Amazon AWS IAD11,"Manassas, VA",38.790344,-77.54118,Size unknown,1,None reported,Exact,Amazon
+Amazon AWS IAD14 Data Center,"Manassas, VA",38.789906,-77.54799,Size unknown,1,None reported,Exact,Amazon
+Amazon AWS IAD44 Data Center,"Manassas, VA",38.792156,-77.54833,Size unknown,1,None reported,Exact,Amazon
+Amazon AWS IAD73,"Manassas, VA",38.778107,-77.558235,Size unknown,1,None reported,Exact,DC 12 14 DE LLC (Amazon)
+Amazon AWS IAD7- Mason Campus,"Manassas, VA",38.791252,-77.53829,Size unknown,1,None reported,Exact,MANASSAS TECHNOLOGY PARTNERS LLC (Amazon)
+Amazon AWS IAD81,"Manassas, VA",38.74406,-77.529854,Size unknown,1,None reported,Exact,COPT DC INNOVATION LLC
+Amazon AWS Tanner Way Campus,"Manassas, VA",38.734943,-77.504524,Size unknown,1,None reported,Exact,Amazon
+CloudHQ Manassas Campus,"Manassas, VA",38.716854,-77.49974,Size unknown,1,None reported,Exact,ABTEEN VENTURES LLC (CloudHQ)
+CloudHQ MCC2 Data Center,"Manassas, VA",38.72298,-77.49923,Size unknown,1,None reported,Exact,CloudHQ
+EQUINIX LLC,"Manassas, VA",38.80344,-77.510796,Size unknown,1,None reported,Exact,Equinix
+Iron Mountain VA-5,"Manassas, VA",38.7768,-77.54394,Size unknown,1,None reported,Exact,KH DATA CAPITAL DEVELOPMENT LAND LLC C/O IRON MOUNTAIN GLOBAL REAL ESTATE
+KH Data Capital Development,"Manassas, VA",38.77393,-77.54234,Size unknown,1,None reported,Exact,IRON MOUNTAIN DATA CENTERS VA 4/5 SUBSIDIARY LLC
+MANASSAS NCP LLC,"Manassas, VA",38.760582,-77.51869,Size unknown,1,None reported,Exact,MANASSAS NCP LLC
+MCI COMMUNICATION SERVICES LLC VERIZON GLOBAL REAL ESTATE,"Manassas, VA",38.80486,-77.51249,Size unknown,1,None reported,Exact,MCI COMMUNICATION SERVICES LLC VERIZON GLOBAL REAL ESTATE
+POWERLOFT @ INNOVATION I,"Manassas, VA",38.74736,-77.53177,Size unknown,1,None reported,Exact,POWERLOFT @ INNOVATION I
+QTS Manassas DC 2,"Manassas, VA",38.752438,-77.513145,Size unknown,1,None reported,Exact,QTS Manassas DC 2
+QTS Manassas DC 5,"Manassas, VA",38.75485,-77.51758,Size unknown,1,None reported,Exact,QTS Manassas DC 5
+Stack Infrastructure NVA02A,"Manassas, VA",38.74435,-77.53293,Size unknown,1,None reported,Exact,STACK INFRASTRUCTURE
+Stack Infrastructure NVA02B,"Manassas, VA",38.743156,-77.53342,Size unknown,1,None reported,Exact,STACK INFRASTRUCTURE
+Stack Infrastructure NVA04,"Manassas, VA",38.74576,-77.53817,Size unknown,1,None reported,Exact,STACK INFRASTRUCTURE
+Stack Infrastructure NVA05,"Manassas, VA",38.748386,-77.521545,Size unknown,1,None reported,Exact,STACK INFRASTRUCTURE
+Stack Infrastructure NVA06,"Manassas, VA",38.747314,-77.51989,Size unknown,1,None reported,Exact,STACK INFRASTRUCTURE
+Stack Infrastructure NVA07,"Manassas, VA",38.746647,-77.51876,Size unknown,1,None reported,Exact,STACK INFRASTRUCTURE
+Stack Infrastructure NVA08,"Manassas, VA",38.746067,-77.51748,Size unknown,1,None reported,Exact,STACK INFRASTRUCTURE
+VA6B1 and VA6B2,"Manassas, VA",38.76804,-77.53841,Size unknown,1,None reported,Exact,IRON MOUNTAIN DATA CENTERS LLC
+Roosevelt Building,"McLean, VA",38.919983,-77.211754,Size unknown,1,None reported,Exact,YOSEMITE DC ASSETS LLC
+EdgeConneX Norfolk,"Norfolk, VA",36.86186,-76.235344,Size unknown,1,None reported,Exact,"EdgeConnex, Warehouse 888, Llc"
+LEMUR PROPERTIES LLC,"Reston, VA",38.948555,-77.32714,Size unknown,1,None reported,Exact,Digital Realty
+RDC-1807 MICHAEL FARADAY COURT,"Reston, VA",38.948864,-77.32922,Size unknown,1,None reported,Exact,RDC-1807 MICHAEL FARADAY COURT LLC
+Science Applications International Corp (SAIC),"Reston, VA",38.952652,-77.34998,Size unknown,1,None reported,Exact,DISCOVERY SQUARE LLC
+SUNRISE TECHNOLOGY PARK,"Reston, VA",38.950703,-77.36489,Size unknown,1,None reported,Exact,Coresite
+Infotel Systems Data Center,"Richmond, VA",37.61285,-77.47348,Size unknown,1,None reported,Exact,Infotel
+Lumen Richmond 1,"Richmond, VA",37.646786,-77.438446,Size unknown,1,None reported,Exact,LEVEL 3 COMMUNICATIONS LLC
+Richmond Data Center,"Richmond, VA",37.60576,-77.4211,Size unknown,1,None reported,Exact,
+Valo Park,"Ruther Glen, VA",38.932384,-77.21859,Size unknown,1,None reported,Exact,TAMARES 7950 OWNER LLC
+Bank of America,"Sandston, VA",37.495663,-77.23808,Size unknown,1,None reported,Exact,Bank of America
+Meta Henrico Data Center,"Sandston, VA",37.48185,-77.236465,Size unknown,1,None reported,Exact,Meta
+Meta Richmond Data Center,"Sandston, VA",37.47831,-77.22688,Size unknown,1,None reported,Exact,Meta
+Amazon AWS IAD - Sutton Bay Campus,"South Riding, VA",38.91631,-77.47834,Size unknown,1,None reported,Exact,Amazon
+VA 95 BUILDING NINE LP,"Springfield, VA",38.739193,-77.20798,Size unknown,1,None reported,Exact,VA 95 BUILDING NINE LP
+Aligned Data Centers Ashburn Campus - Building IAD-01,"Sterling, VA",38.993076,-77.43411,Size unknown,1,None reported,Exact,Aligned Data Centers
+Amazon AWS IAD - 21641 Charles View Data Center,"Sterling, VA",39.017963,-77.43968,Size unknown,1,None reported,Exact,Amazon
+Amazon AWS IAD - 22350 Kipper Drive Data Center,"Sterling, VA",38.99509,-77.43511,Size unknown,1,None reported,Exact,Amazon
+Amazon AWS IAD - 22370 Kipper Drive Data Center,"Sterling, VA",38.996964,-77.43581,Size unknown,1,None reported,Exact,Amazon
+Amazon AWS IAD - 22520 Randolph Drive Data Center,"Sterling, VA",38.994057,-77.45023,Size unknown,1,None reported,Exact,FR RANDOLPH DRIVE LLC
+Amazon AWS IAD - 22745 Relocation Drive Data Center,"Sterling, VA",38.98633,-77.4419,Size unknown,1,None reported,Exact,
+Amazon AWS IAD - 22760 Pacific Blvd Data Center,"Sterling, VA",38.986732,-77.43558,Size unknown,1,None reported,Exact,
+Amazon AWS IAD - 22945 International Drive Data Center,"Sterling, VA",38.98216,-77.42751,Size unknown,1,None reported,Exact,Amazon
+Amazon AWS IAD - 23005 International Drive Data Center,"Sterling, VA",38.98,-77.42562,Size unknown,1,None reported,Exact,DULLES NCP II LLC
+Amazon AWS IAD - Severn & Squire Campus,"Sterling, VA",39.02153,-77.43476,Size unknown,1,None reported,Exact,ELECTRIC BUILDING LLC
+CPUS STERLING LP,"Sterling, VA",38.987747,-77.410866,Size unknown,1,None reported,Exact,CPUS STERLING LP
+Csquare Northern Virginia Data Center,"Sterling, VA",39.02387,-77.41527,Size unknown,1,None reported,Exact,MEDINA DC 2 ASSETS LLC
+CyrusOne Northern Virginia Sterling V & VI Data,"Sterling, VA",39.02435,-77.434105,Size unknown,1,None reported,Exact,CyrusOne
+CYXTERA COLOCATION,"Sterling, VA",39.0248,-77.41234,Size unknown,1,None reported,Exact,MEDINA DC 2 ASSETS LLC
+CYXTERA DC2 COLOCATION,"Sterling, VA",39.023247,-77.413185,Size unknown,1,None reported,Exact,MEDINA DC 2 ASSETS LLC
+DATA CENTER BUILDING C,"Sterling, VA",38.99172,-77.448555,Size unknown,1,None reported,Exact,DCT DULLES PHASE II LLC
+DC 21/IAD 98,"Sterling, VA",39.01946,-77.434006,Size unknown,1,None reported,Exact,BCORE COPT DC-21 LLC
+DCT DULLES DOWNS Land Bay A,"Sterling, VA",38.991177,-77.44137,Size unknown,1,None reported,Exact,DCT DULLES DOWNS LLC
+DCT DULLES DOWNS Land Bay B,"Sterling, VA",38.990135,-77.437294,Size unknown,1,None reported,Exact,DCT DULLES DOWNS LLC
+DCT DULLES PHASE II,"Sterling, VA",38.988132,-77.450516,Size unknown,1,None reported,Exact,DCT DULLES PHASE II LLC
+DIGITAL STERLING PREMIER,"Sterling, VA",38.99004,-77.43468,Size unknown,1,None reported,Exact,DIGITAL STERLING PREMIER LLC
+DULLES NCP LLC,"Sterling, VA",38.9824,-77.42485,Size unknown,1,None reported,Exact,DULLES NCP LLC
+FR SUMMIT AWS,"Sterling, VA",38.98871,-77.44765,Size unknown,1,None reported,Exact,FR SUMMIT LLC
+GI TC 45360 SEVERN WAY LLC,"Sterling, VA",39.021675,-77.432915,Size unknown,1,None reported,Exact,GI TC 45360 SEVERN WAY LLC
+IAD2 Evoque Cyxtera,"Sterling, VA",38.984196,-77.42402,Size unknown,1,None reported,Exact,22810-22860 INTERNATIONAL DRIVE LLC
+IAD3 Evoque Cyxtera,"Sterling, VA",38.98106,-77.444336,Size unknown,1,None reported,Exact,22995 WILDER COURT LLC
+IAD57 Data Center,"Sterling, VA",38.98704,-77.4426,Size unknown,1,None reported,Exact,
+MARIES TECH PARK LLC,"Sterling, VA",39.024,-77.4195,Size unknown,1,None reported,Exact,Amazon
+MECP1 ASHBURN 1 LLC,"Sterling, VA",39.028484,-77.42769,Size unknown,1,None reported,Exact,
+MECP2 ASHBURN 2 LLC,"Sterling, VA",39.03041,-77.429016,Size unknown,1,None reported,Exact,
+MECP3 ASHBURN 3 LLC,"Sterling, VA",39.03235,-77.42991,Size unknown,1,None reported,Exact,
+NV-8 CYRUSONE,"Sterling, VA",39.021248,-77.41337,Size unknown,1,None reported,Exact,CyrusOne
+NVA01 STACK INFRASTRUCTURE,"Sterling, VA",39.004543,-77.44198,Size unknown,1,None reported,Exact,"SI NVA01, LLC"
+QTS Ashburn Data Center - Building 1 (ASH1),"Sterling, VA",38.995537,-77.455315,Size unknown,1,None reported,Exact,ASHBURN ACQUISITION CO II LLC
+QTS Ashburn Data Center - Building 2 (ASH2),"Sterling, VA",38.995434,-77.456924,Size unknown,1,None reported,Exact,QTS Data Centers
+QTS Ashburn-Moran,"Sterling, VA",38.99446,-77.44814,Size unknown,1,None reported,Exact,QTS DULLES LLC
+QTS BRODERICK ACQUISITION CO LLC,"Sterling, VA",38.999104,-77.44982,Size unknown,1,None reported,Exact,QTS INVESTMENT PROPERTIES ASHBURN LLC
+Sterling Data Center,"Sterling, VA",38.99129,-77.4414,Size unknown,1,None reported,Exact,
+Vantage Data Centers Ashburn I Campus - Building VA16,"Sterling, VA",38.99909,-77.44114,Size unknown,1,None reported,Exact,
+Vantage Data Centers Ashburn II Campus,"Sterling, VA",38.997974,-77.43019,Size unknown,1,None reported,Exact,VANTAGE DATA CENTERS VA2 LLC
+VANTAGE DATA CENTERS VA11,"Sterling, VA",39.002132,-77.43738,Size unknown,1,None reported,Exact,VANTAGE DATA CENTERS VA11 LLC
+VANTAGE DATA CENTERS VA12,"Sterling, VA",39.003056,-77.4401,Size unknown,1,None reported,Exact,VANTAGE DATA CENTERS VA12 LLC
+VERISIGN INC,"Sterling, VA",38.997738,-77.44368,Size unknown,1,None reported,Exact,VERISIGN INC
+Amazon AWS IAD - Quail Campus,"Stone Ridge, VA",38.94839,-77.55884,Size unknown,1,None reported,Exact,
+Microsoft Growth Mindset Campus - Building IAD11,"Stone Ridge, VA",38.948166,-77.55538,Size unknown,1,None reported,Exact,Microsoft
+ELIAS DC ASSETS,"Tysons, VA",38.91998,-77.21348,Size unknown,1,None reported,Exact,ELIAS DC ASSETS LLC
+Sabey Data Centers - Columbia,"East Wenatchee, WA",47.4067,-120.187,Size unknown,1,None reported,Exact,
+Equinix Data Center,"Kent, WA",47.42195,-122.247,Size unknown,1,None reported,Exact,
+TierPoint - Spokane Data Center (SPO03),"Liberty Lake, WA",47.67205,-117.096,Size unknown,1,None reported,Exact,
+Csquare Seattle Data Center,"Lynnwood, WA",47.84165,-122.302,Size unknown,1,None reported,Exact,
+Digital Fortress Data Center,"Lynnwood, WA",47.82266,-122.289,Size unknown,1,None reported,Exact,
+Microsoft Malaga Campus,"Malaga, WA",47.3591,-120.159,Size unknown,1,None reported,Exact,Microsoft
+State Data Center,"Olympia, WA",47.03483,-122.895,Size unknown,1,None reported,Exact,
+North Olympic Peninsula Data Centers,"Port Hadlock-Irondale, WA",48.04007,-122.785,Size unknown,1,None reported,Exact,
+CyrusOne Quincy,"Quincy, WA",47.24391,-119.87,Size unknown,1,None reported,Exact,CyrusOne
+Vantage Data Center,"Quincy, WA",47.24988,-119.814,Size unknown,1,None reported,Exact,
+Digital Fortress Seattle Data Center,"Seattle, WA",47.49397,-122.294,Size unknown,1,None reported,Exact,
+H5 Data Centers,"Seattle, WA",47.61901,-122.337,Size unknown,1,None reported,Exact,
+TierPoint - Seattle Data Center,"Seattle, WA",47.61893,-122.349,Size unknown,1,None reported,Exact,
+Csquare Seattle SEA2-A Data Center,"Tukwila, WA",47.44046,-122.256,Size unknown,1,None reported,Exact,

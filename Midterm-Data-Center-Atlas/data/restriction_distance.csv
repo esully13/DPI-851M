@@ -1,0 +1,471 @@
+policy_id,locality,state,policy_types,last_action_date,county_fips,miles_to_nearest_operating,band,nearest_site,nearest_site_place,quarter
+72431,"Anniston, Calhoun County",Alabama,Moratorium,2026-08-18,01015,44.8,25–50 miles,FOGO Carrollton,"Carrollton, GA",2026 Q3
+72432,"Birmingham, Jefferson County",Alabama,Zoning; Setback; Water; Renewables; Energy Planning; Air Quality; Size,2026-06-09,01073,5.7,Under 25 miles,DC Blox,"Birmingham, AL",2026 Q2
+72433,"Birmingham, Jefferson County",Alabama,Moratorium,2026-03-03,01073,5.7,Under 25 miles,DC Blox,"Birmingham, AL",2026 Q1
+72434,"Cullman, City of Cullman",Alabama,Moratorium,2026-06-22,01043,41.1,25–50 miles,DC Blox,"Huntsville, AL",2026 Q2
+72435,"Foley, Baldwin County",Alabama,Moratorium,2026-09-08,01003,190.1,100+ miles,Amazon Madison Mega Site,"Canton, MS",2026 Q3
+72436,"Fort Payne, DeKalb County",Alabama,Moratorium,2026-06-16,01049,31.9,25–50 miles,Google Data Center,"Bridgeport, AL",2026 Q2
+72437,"Harpersville, Shelby County",Alabama,Moratorium,2026-09-01,01117,18.7,Under 25 miles,DC Blox,"Birmingham, AL",2026 Q3
+72438,"Homewood, Jefferson County",Alabama,Moratorium,2026-06-22,01073,5.7,Under 25 miles,DC Blox,"Birmingham, AL",2026 Q2
+72439,Laurens County,South Carolina,Moratorium,2026-09-14,45059,29.6,25–50 miles,DC Blox,"Greenville, SC",2026 Q3
+72440,"Leeds, Jefferson, St. Clair, Shelby Counties",Alabama,Moratorium,2026-06-08,01073,5.7,Under 25 miles,DC Blox,"Birmingham, AL",2026 Q2
+72441,Morgan County,Alabama,Moratorium,2026-06-23,01103,19.9,Under 25 miles,DC Blox,"Huntsville, AL",2026 Q2
+72442,"Westover, Shelby County",Alabama,Moratorium,2026-08-18,01117,18.7,Under 25 miles,DC Blox,"Birmingham, AL",2026 Q3
+72443,Anchorage,Alaska,Zoning,2026-03-27,02020,624.5,100+ miles,Prudhoe Bay Data Center,"Prudhoe Bay, AK",2026 Q1
+72444,"Chandler, Maricopa County",Arizona,Data Center Definition; Zoning; Land Use,2022-12-08,04013,25.3,25–50 miles,QTS,"Phoenix, AZ",2022 Q4
+72445,"Marana, Pima, Pinal Counties",Arizona,Data Center Definition; Zoning,2025-12-17,04021,34.1,25–50 miles,Apple Data Center,"Mesa, AZ",2025 Q4
+72446,Maricopa County,Arizona,Land Use; Zoning; Data Center Definition,2025-12-10,04013,25.3,25–50 miles,QTS,"Phoenix, AZ",2025 Q4
+72447,"Mesa, Maricopa County",Arizona,Data Center Definition; Zoning; Land Use,2025-07-08,04013,25.3,25–50 miles,QTS,"Phoenix, AZ",2025 Q3
+72448,Mohave County,Arizona,Zoning; Water; Energy Planning,2025-12-01,04015,82.0,50–100 miles,Novva Data Center,"Las Vegas, NV",2025 Q4
+72449,"Phoenix, Maricopa County",Arizona,Data Center Definition; Zoning,2025-07-02,04013,25.3,25–50 miles,QTS,"Phoenix, AZ",2025 Q3
+72450,Pinal County,Arizona,Land Use; Zoning,2025-11-19,04021,34.1,25–50 miles,Apple Data Center,"Mesa, AZ",2025 Q4
+72451,"Tempe, Maricopa County",Arizona,Data Center Definition; Zoning,2025-07-01,04013,25.3,25–50 miles,QTS,"Phoenix, AZ",2025 Q3
+72452,Carroll County,Arkansas,Moratorium,2026-06-16,05015,26.9,25–50 miles,Harrison Data Center,"Harrison, AR",2026 Q2
+72453,Independence County,Arkansas,Moratorium,2026-08-10,05063,90.5,50–100 miles,Harrison Data Center,"Harrison, AR",2026 Q3
+72454,Madison County,Arkansas,Moratorium,2026-08-17,05087,38.7,25–50 miles,Harrison Data Center,"Harrison, AR",2026 Q3
+72455,"Russellville, Pope County",Arkansas,Moratorium,2026-07-15,05115,13.1,Under 25 miles,Brightspeed Data Center,"Russellville, AR",2026 Q3
+72456,Union County,Arkansas,Moratorium,2026-06-30,05139,80.9,50–100 miles,DartPoints Data Center,"Shreveport, LA",2026 Q2
+72457,"Desert Hot Springs, Riverside County",California,Moratorium,2026-06-16,06065,165.9,100+ miles,Switch Las Vegas CORE campus,"Las Vegas, NV",2026 Q2
+72458,"Escondido, San Diego County",California,Moratorium,2026-08-26,06073,226.4,100+ miles,Switch Las Vegas CORE campus,"Las Vegas, NV",2026 Q3
+72459,Imperial County,California,Moratorium,2026-06-16,06025,191.4,100+ miles,Expedient Data Center,"Phoenix, AZ",2026 Q2
+72460,"Indio, Riverside County",California,Moratorium,2026-06-03,06065,165.9,100+ miles,Switch Las Vegas CORE campus,"Las Vegas, NV",2026 Q2
+72461,"Lake Elsinore, Riverside County",California,Moratorium,2026-08-25,06065,165.9,100+ miles,Switch Las Vegas CORE campus,"Las Vegas, NV",2026 Q3
+72462,Mendocino County,California,Moratorium,2026-09-01,06045,127.8,100+ miles,EdgeConneX Edge Data Center,"Rancho Cordoba, CA",2026 Q3
+72463,"Monterey Park, Los Angeles County",California,Moratorium,2026-01-21,06037,208.3,100+ miles,Switch Las Vegas CORE campus,"Las Vegas, NV",2026 Q1
+72464,"Monterey Park, Los Angeles County",California,Ban,2026-06-02,06037,208.3,100+ miles,Switch Las Vegas CORE campus,"Las Vegas, NV",2026 Q2
+72465,"Oakley, Contra Costa County",California,Moratorium,2026-04-14,06013,25.2,25–50 miles,NetworkOcean Data Center,"San Francisco, CA",2026 Q2
+72466,"Palm Springs, Riverside County",California,Moratorium,2026-08-26,06065,165.9,100+ miles,Switch Las Vegas CORE campus,"Las Vegas, NV",2026 Q3
+72467,Tulare County,California,Moratorium,2026-08-18,06107,185.9,100+ miles,Nautilus Data Technology,"Stockton, CA",2026 Q3
+72468,Boulder County,Colorado,Moratorium,2026-06-02,08013,30.8,25–50 miles,CoreSite DE1 Data Center,"Denver, CO",2026 Q2
+72469,Broomfield,Colorado,Moratorium,2026-07-07,08014,15.1,Under 25 miles,CoreSite DE1 Data Center,"Denver, CO",2026 Q3
+72470,Denver,Colorado,Moratorium,2026-05-21,08031,5.5,Under 25 miles,CoreSite DE2 Data Center,"Denver, CO",2026 Q2
+72471,Jefferson County,Colorado,Moratorium,2026-05-19,08059,17.5,Under 25 miles,CoreSite DE1 Data Center,"Denver, CO",2026 Q2
+72472,Larimer County,Colorado,Moratorium,2026-01-27,08069,68.2,50–100 miles,CoreSite DE1 Data Center,"Denver, CO",2026 Q1
+72473,"Mead, Weld County",Colorado,Moratorium,2026-08-31,08123,63.8,50–100 miles,CoreSite DE2 Data Center,"Denver, CO",2026 Q3
+72474,"Monument, El Paso County",Colorado,Moratorium,2026-07-20,08041,18.3,Under 25 miles,Colorado Springs Data Center,"Colorado Springs, CO",2026 Q3
+72475,"Woodland Park, Teller County",Colorado,Moratorium,2026-07-16,08119,21.4,Under 25 miles,Colorado Springs Data Center,"Colorado Springs, CO",2026 Q3
+72476,"Groton, New London County",Connecticut,Moratorium; Ban,2022-06-21,09011,80.4,50–100 miles,Markely Data Center,"Boston, MA",2022 Q2
+72477,"Morris, Litchfield County",Connecticut,Moratorium,2026-05-19,09005,64.6,50–100 miles,Orangeburg Data Center,"Orangeburg, NY",2026 Q2
+72478,"West Haven, New Haven County",Connecticut,Moratorium,2026-06-08,09009,60.2,50–100 miles,Orangeburg Data Center,"Orangeburg, NY",2026 Q2
+72480,Citrus County,Florida,Moratorium,2026-05-26,12017,251.3,100+ miles,Edge Presence,"Statesboro, GA",2026 Q2
+72481,Clay County,Florida,Moratorium,2026-06-23,12019,169.3,100+ miles,Edge Presence,"Statesboro, GA",2026 Q2
+72482,DeSoto County,Florida,Moratorium,2026-07-28,12027,362.5,100+ miles,Edge Presence,"Statesboro, GA",2026 Q3
+72483,Hernando County,Florida,Moratorium,2026-06-23,12053,270.9,100+ miles,Edge Presence,"Statesboro, GA",2026 Q2
+72484,Jackson County,Florida,Ban,2026-06-09,12063,119.3,100+ miles,JMF IXP Farm Colombus,"Columbus, GA",2026 Q2
+72485,Lake County,Florida,Moratorium,2026-06-23,12069,253.7,100+ miles,Edge Presence,"Statesboro, GA",2026 Q2
+72486,"Lakeland, Polk County",Florida,Moratorium,2026-08-03,12105,309.8,100+ miles,Edge Presence,"Statesboro, GA",2026 Q3
+72487,Leon County,Florida,Moratorium,2026-10-13,12073,145.5,100+ miles,JMF IXP Farm Colombus,"Columbus, GA",2026 Q4
+72488,Levy County,Florida,Moratorium,2026-09-08,12075,222.8,100+ miles,Edge Presence,"Statesboro, GA",2026 Q3
+72489,Nassau County,Florida,Moratorium,2026-06-08,12089,125.9,100+ miles,Edge Presence,"Statesboro, GA",2026 Q2
+72491,Pasco County,Florida,Moratorium,2026-07-14,12101,287.5,100+ miles,Edge Presence,"Statesboro, GA",2026 Q3
+72492,Polk County,Florida,Tax Exemption,2025-11-12,12105,309.8,100+ miles,Edge Presence,"Statesboro, GA",2025 Q4
+72493,Polk County,Florida,Zoning; Land Use; Tax Exemption,2026-04-15,12105,309.8,100+ miles,Edge Presence,"Statesboro, GA",2026 Q2
+72494,Sarasota County,Florida,Moratorium,2026-07-08,12115,364.2,100+ miles,Edge Presence,"Statesboro, GA",2026 Q3
+72496,Washington County,Florida,Moratorium,2026-08-20,12133,138.2,100+ miles,JMF IXP Farm Colombus,"Columbus, GA",2026 Q3
+72497,"Zephyrhills, Pasco County",Florida,Moratorium,2026-06-22,12101,287.5,100+ miles,Edge Presence,"Statesboro, GA",2026 Q2
+72498,"Albany, Dougherty County",Georgia,Moratorium,2026-08-31,13095,77.3,50–100 miles,JMF IXP Farm Colombus,"Columbus, GA",2026 Q3
+72499,Athens-Clarke County,Georgia,Moratorium,2025-12-01,13059,35.7,25–50 miles,Serverfarm ATL2,"Covington, GA",2025 Q4
+72500,"Atlanta, Fulton, DeKalb Counties",Georgia,Data Center Definition; Zoning,2024-09-04,13121,1.6,Under 25 miles,Edged ATL01-1,"Atlanta, GA",2024 Q3
+72501,"Atlanta, Fulton, DeKalb Counties",Georgia,Zoning; Ban,2025-06-01,13121,1.6,Under 25 miles,Edged ATL01-1,"Atlanta, GA",2025 Q2
+72502,Augusta-Richmond County,Georgia,Moratorium,2026-07-21,13245,50.4,50–100 miles,Cleanspark Sandersville,"Sandersville, GA",2026 Q3
+72503,Bartow County,Georgia,Noise; Zoning; Size; Setback,2025-01-01,13015,29.8,25–50 miles,Atlanta AT2,"Marietta, GA",2025 Q1
+72504,Camden County,Georgia,Moratorium,2026-05-05,13039,104.0,100+ miles,Edge Presence,"Statesboro, GA",2026 Q2
+72505,Cherokee County,Georgia,Moratorium,2026-07-21,13057,15.7,Under 25 miles,AT&T Data Center,"Alpharetta, GA",2026 Q3
+72506,Clayton County,Georgia,Moratorium,2025-09-03,13063,7.1,Under 25 miles,Intero Systems,"Atlanta, GA",2025 Q3
+72507,Clayton County,Georgia,Tax Exemption,2025-06-12,13063,7.1,Under 25 miles,Intero Systems,"Atlanta, GA",2025 Q2
+72508,Coweta County,Georgia,Zoning; Land Use,2025-12-16,13077,11.0,Under 25 miles,T5 @ Atlanta IV,"Newnan, GA",2025 Q4
+72510,DeKalb County,Georgia,Moratorium,2025-07-08,13089,7.4,Under 25 miles,Windstream Atlanta,"Atlanta, GA",2025 Q3
+72511,Dougherty County,Georgia,Moratorium,2026-08-31,13095,77.3,50–100 miles,JMF IXP Farm Colombus,"Columbus, GA",2026 Q3
+72512,Douglas County,Georgia,Moratorium,2026-03-17,13097,3.4,Under 25 miles,Stream Atlanta West Data Center,"Winston, GA",2026 Q1
+72513,Jones County,Georgia,Zoning; Land Use,2026-01-01,13169,41.9,25–50 miles,Cleanspark Sandersville,"Sandersville, GA",2026 Q1
+72514,Jones County,Georgia,Moratorium,2025-10-21,13169,41.9,25–50 miles,Cleanspark Sandersville,"Sandersville, GA",2025 Q4
+72515,Jones County,Georgia,Zoning; Setback; Noise; Decommissioning,2026-01-16,13169,41.9,25–50 miles,Cleanspark Sandersville,"Sandersville, GA",2026 Q1
+72516,Lowndes County,Georgia,Moratorium,2026-08-25,13185,141.6,100+ miles,Edge Presence,"Statesboro, GA",2026 Q3
+72517,Rockdale County,Georgia,Moratorium,2026-03-10,13247,11.3,Under 25 miles,Serverfarm ATL2,"Covington, GA",2026 Q1
+72518,"Savannah, Chatham County",Georgia,Moratorium,2026-08-27,13051,47.2,25–50 miles,Edge Presence,"Statesboro, GA",2026 Q3
+72520,Troup County,Georgia,Moratorium,2025-09-16,13285,36.5,25–50 miles,FOGO Carrollton,"Carrollton, GA",2025 Q3
+72521,Bannock County,Idaho,Moratorium,2026-07-30,16005,419.2,100+ miles,TierPoint - Spokane Data Center (SPO03),"Liberty Lake, WA",2026 Q3
+72522,Kootenai County,Idaho,Moratorium,2025-02-27,16055,18.3,Under 25 miles,TierPoint - Spokane Data Center (SPO03),"Liberty Lake, WA",2025 Q1
+72523,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,Moratorium,2025-09-25,17043,8.7,Under 25 miles,US Signal Data Center,"Aurora, IL",2025 Q3
+72524,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,Land Use; Zoning; Noise; Water; Energy Planning,2026-03-24,17043,8.7,Under 25 miles,US Signal Data Center,"Aurora, IL",2026 Q1
+72525,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,Water; Energy Planning; Air Quality; Decommissioning; Noise; Setback; Renewables; Zoning; Land Use,2026-03-24,17043,8.7,Under 25 miles,US Signal Data Center,"Aurora, IL",2026 Q1
+72526,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,Noise; Zoning; Land Use,2026-03-24,17043,8.7,Under 25 miles,US Signal Data Center,"Aurora, IL",2026 Q1
+72527,"Aurora, DuPage, Kane, Kendall, Will Counties",Illinois,Noise; Zoning; Land Use,2026-03-24,17043,8.7,Under 25 miles,US Signal Data Center,"Aurora, IL",2026 Q1
+72528,"Bloomington, McLean County",Illinois,Moratorium,2026-05-26,17113,94.4,50–100 miles,US Signal Data Center,"Aurora, IL",2026 Q2
+72529,Boone County,Illinois,Land Use; Zoning,2024-08-07,17007,30.2,25–50 miles,DKL Meta Data Center,"DeKalb, IL",2024 Q3
+72530,Champaign County,Illinois,Land Use; Zoning,2024-08-11,17019,105.5,100+ miles,US Signal Data Center,"Indianapolis, IN",2024 Q3
+72531,Champaign County,Illinois,Land Use; Zoning,2022-05-19,17019,105.5,100+ miles,US Signal Data Center,"Indianapolis, IN",2022 Q2
+72532,Champaign County,Illinois,Moratorium,2026-04-23,17019,105.5,100+ miles,US Signal Data Center,"Indianapolis, IN",2026 Q2
+72533,Cook County,Illinois,Land Use; Zoning,2025-02-27,17031,7.3,Under 25 miles,ORD-01 Data Center,"Northlake, IL",2025 Q1
+72534,Cook County,Illinois,Land Use; Zoning,2025-01-01,17031,7.3,Under 25 miles,ORD-01 Data Center,"Northlake, IL",2025 Q1
+72536,DuPage County,Illinois,Land Use; Zoning,2024-08-21,17043,8.7,Under 25 miles,US Signal Data Center,"Aurora, IL",2024 Q3
+72537,DuPage County,Illinois,Zoning,2024-08-07,17043,8.7,Under 25 miles,US Signal Data Center,"Aurora, IL",2024 Q3
+72538,Effingham County,Illinois,Zoning,2025-03-01,17049,91.4,50–100 miles,TierPoint - St Louis Olive Data Center,"St. Louis, MO",2025 Q1
+72539,Kendall County,Illinois,Energy Planning; Noise,2025-06-27,17093,16.6,Under 25 miles,US Signal Data Center,"Aurora, IL",2025 Q2
+72540,Lake County,Illinois,Moratorium,2026-09-10,17097,22.3,Under 25 miles,Stream Data Center: Chicago 1,"Elk Grove Village, IL",2026 Q3
+72541,Logan County,Illinois,Moratorium,2026-02-24,17107,112.4,100+ miles,TierPoint - St Louis Olive Data Center,"St. Louis, MO",2026 Q1
+72542,"Mattoon, Coles County",Illinois,Moratorium,2026-09-03,17029,108.2,100+ miles,US Signal Data Center,"Indianapolis, IN",2026 Q3
+72544,"Normal, McLean County",Illinois,Moratorium,2026-05-15,17113,94.4,50–100 miles,US Signal Data Center,"Aurora, IL",2026 Q2
+72545,Will County,Illinois,Land Use; Zoning,2024-11-26,17197,25.7,25–50 miles,US Signal Data Center,"Aurora, IL",2024 Q4
+72546,Will County,Illinois,Land Use; Zoning,2025-02-27,17197,25.7,25–50 miles,US Signal Data Center,"Aurora, IL",2025 Q1
+72547,Boone County,Indiana,Moratorium; Zoning,2026-06-15,18011,17.5,Under 25 miles,US Signal Data Center,"Indianapolis, IN",2026 Q2
+72548,Dearborn County,Indiana,Moratorium,2026-02-25,18029,23.6,Under 25 miles,H5 Data Center,"Cincinnati, OH",2026 Q1
+72549,"Elkhart, Elkhart County",Indiana,Moratorium,2026-08-27,18039,30.0,25–50 miles,Hyperscale Data Michigan Data Center,"Dowagiac, MI",2026 Q3
+72550,Franklin County,Indiana,Moratorium; Zoning,2026-02-26,18047,35.3,25–50 miles,H5 Data Center,"Cincinnati, OH",2026 Q1
+72551,Fulton County,Indiana,Moratorium,2026-03-02,18049,45.6,25–50 miles,New Carlisle Data Center,"New Carlisle, IN",2026 Q1
+72553,"Indianapolis, Marion County",Indiana,Moratorium,2026-08-19,18097,2.4,Under 25 miles,Netrality Data Center,"Indianapolis, IN",2026 Q3
+72554,Kosciusko County,Indiana,Zoning,2025-05-25,18085,44.1,25–50 miles,New Carlisle Data Center,"New Carlisle, IN",2025 Q2
+72555,Madison County,Indiana,Moratorium,2026-06-16,18095,26.4,25–50 miles,IND1,"Carmell, IN",2026 Q2
+72556,Marshall County,Indiana,Ban,2026-04-20,18099,27.4,25–50 miles,New Carlisle Data Center,"New Carlisle, IN",2026 Q2
+72557,Marshall County,Indiana,Moratorium,2025-01-23,18099,27.4,25–50 miles,New Carlisle Data Center,"New Carlisle, IN",2025 Q1
+72558,Owen County,Indiana,Moratorium,2026-09-22,18119,47.0,25–50 miles,Netrality Data Center,"Indianapolis, IN",2026 Q3
+72559,Pulaski County,Indiana,Moratorium,2026-02-02,18131,46.2,25–50 miles,New Carlisle Data Center,"New Carlisle, IN",2026 Q1
+72560,Putnam County,Indiana,Moratorium,2025-11-17,18133,35.3,25–50 miles,US Signal Data Center,"Indianapolis, IN",2025 Q4
+72561,Shelby County,Indiana,Moratorium,2026-02-23,18145,22.1,Under 25 miles,Lifeline Data Center,"Indianapolis, IN",2026 Q1
+72562,Spencer County,Indiana,Moratorium,2026-09-22,18147,97.3,50–100 miles,Google Clarksville Data Center,"Clarksville, TN",2026 Q3
+72563,Starke County,Indiana,Moratorium,2025-12-15,18149,29.6,25–50 miles,New Carlisle Data Center,"New Carlisle, IN",2025 Q4
+72564,White County,Indiana,Ban,2026-07-21,18181,66.3,50–100 miles,IND1,"Carmell, IN",2026 Q3
+72565,White County,Indiana,Moratorium,2025-10-20,18181,66.3,50–100 miles,IND1,"Carmell, IN",2025 Q4
+72566,"Zionsville, Boone County",Indiana,Moratorium,2026-09-21,18011,17.5,Under 25 miles,US Signal Data Center,"Indianapolis, IN",2026 Q3
+72567,Adair County,Iowa,Moratorium,2026-03-11,19001,36.5,25–50 miles,Project Mountain,"West Des Moines, IA",2026 Q1
+72568,Clarke County,Iowa,Moratorium,2026-06-01,19039,32.3,25–50 miles,Project Osmium,"Cumming, IA",2026 Q2
+72570,Dubuque County,Iowa,Moratorium,2026-05-26,19061,10.5,Under 25 miles,Dubuque Data Center,"Dubuque, IA",2026 Q2
+72571,Johnson County,Iowa,Moratorium,2025-11-06,19103,70.9,50–100 miles,Dubuque Data Center,"Dubuque, IA",2025 Q4
+72572,Madison County,Iowa,Moratorium; Zoning,2026-05-26,19121,16.4,Under 25 miles,Project Osmium,"Cumming, IA",2026 Q2
+72573,Marshall County,Iowa,Moratorium,2026-09-23,19127,51.4,50–100 miles,Project Alluvion,"West Des Moines, IA",2026 Q3
+72574,Brown County,Kansas,Moratorium,2026-03-02,20013,62.0,50–100 miles,Meta Data Kansas City Center,"Kansas City, MO",2026 Q1
+72575,Coffey County,Kansas,Moratorium,2026-05-11,20031,96.8,50–100 miles,Meta Data Kansas City Center,"Kansas City, MO",2026 Q2
+72576,"El Dorado, Butler County",Kansas,Moratorium,2026-07-14,20015,116.8,100+ miles,Cherokee Data Center,"Tulsa, OK",2026 Q3
+72577,Geary County,Kansas,Moratorium,2026-06-22,20061,117.4,100+ miles,Meta Data Kansas City Center,"Kansas City, MO",2026 Q2
+72578,Harvey County,Kansas,Moratorium,2026-01-13,20079,148.8,100+ miles,Cherokee Data Center,"Tulsa, OK",2026 Q1
+72579,Jefferson County,Kansas,Moratorium,2026-05-04,20087,42.2,25–50 miles,Meta Data Kansas City Center,"Kansas City, MO",2026 Q2
+72580,Kingman County,Kansas,Moratorium,2026-02-09,20095,143.2,100+ miles,Athlon Blockchain Technology,"El Reno, TX",2026 Q1
+72581,"Lawrence, Douglas County",Kansas,Moratorium,2026-07-14,20045,48.0,25–50 miles,Meta Data Kansas City Center,"Kansas City, MO",2026 Q3
+72582,Leavenworth County,Kansas,Moratorium,2026-05-13,20103,24.9,Under 25 miles,Meta Data Kansas City Center,"Kansas City, MO",2026 Q2
+72583,Lyon County,Kansas,Moratorium,2026-07-23,20111,102.8,100+ miles,Meta Data Kansas City Center,"Kansas City, MO",2026 Q3
+72584,McPherson County,Kansas,Moratorium,2026-02-13,20113,174.6,100+ miles,Lincoln Data Centers,"Lincoln, NE",2026 Q1
+72585,Miami County,Kansas,Moratorium,2026-05-04,20121,54.1,50–100 miles,Meta Data Kansas City Center,"Kansas City, MO",2026 Q2
+72586,Riley County,Kansas,Moratorium,2026-05-18,20161,104.7,100+ miles,Lincoln Data Centers,"Lincoln, NE",2026 Q2
+72587,Saline County,Kansas,Moratorium,2026-03-18,20169,148.9,100+ miles,Lincoln Data Centers,"Lincoln, NE",2026 Q1
+72588,Sedgwick County,Kansas,Moratorium,2026-01-14,20173,130.4,100+ miles,Cherokee Data Center,"Tulsa, OK",2026 Q1
+72589,"South Hutchinson, Reno County",Kansas,Moratorium,2026-05-26,20155,167.4,100+ miles,Cherokee Data Center,"Tulsa, OK",2026 Q2
+72590,"Topeka, Shawnee County",Kansas,Moratorium,2026-07-14,20177,65.0,50–100 miles,Meta Data Kansas City Center,"Kansas City, MO",2026 Q3
+72591,Allen County,Kentucky,Moratorium,2026-06-10,21003,25.6,25–50 miles,Gallatin Data Center,"Gallatin, TN",2026 Q2
+72592,"Ashland, Boyd County",Kentucky,Moratorium,2026-02-26,21019,99.7,50–100 miles,Amazon Jeffersonville Data Center,"Jeffersonville, OH",2026 Q1
+72593,Boyd County,Kentucky,Moratorium,2026-07-09,21019,99.7,50–100 miles,Amazon Jeffersonville Data Center,"Jeffersonville, OH",2026 Q3
+72594,Boyle County,Kentucky,Moratorium,2026-06-09,21021,35.2,25–50 miles,Lexington Data center,"Lexington, KY",2026 Q2
+72595,Butler County,Kentucky,Moratorium,2026-06-26,21031,51.6,50–100 miles,Google Clarksville Data Center,"Clarksville, TN",2026 Q2
+72596,"Cave City, Barren County",Kentucky,Moratorium,2026-05-20,21009,45.5,25–50 miles,Gallatin Data Center,"Gallatin, TN",2026 Q2
+72597,Daviess County,Kentucky,Moratorium,2026-05-28,21059,77.4,50–100 miles,Google Clarksville Data Center,"Clarksville, TN",2026 Q2
+72598,"Lexington, Fayette County",Kentucky,Moratorium,2026-06-09,21067,2.2,Under 25 miles,Lexington Data center,"Lexington, KY",2026 Q2
+72599,"Louisville, Jefferson County",Kentucky,Moratorium,2026-08-13,21111,63.8,50–100 miles,Lexington Data center,"Lexington, KY",2026 Q3
+72600,Meade County,Kentucky,Moratorium,2026-01-13,21163,85.7,50–100 miles,DartPoints Data Center,"Columbus, IN",2026 Q1
+72601,Mercer County,Kentucky,Moratorium,2026-08-11,21167,25.9,25–50 miles,Lexington Data center,"Lexington, KY",2026 Q3
+72602,Oldham County,Kentucky,Moratorium,2025-06-09,21185,57.1,50–100 miles,Lexington Data center,"Lexington, KY",2025 Q2
+72603,New Orleans,Lousiana,Moratorium,2026-01-28,22071,174.8,100+ miles,Amazon Madison Mega Site,"Canton, MS",2026 Q1
+72604,"Brunswick, Cumberland County",Maine,Moratorium,2026-04-01,23005,83.3,50–100 miles,First Light Data Center,"Bedford, NH",2026 Q2
+72605,"Eastport, Washington County",Maine,Moratorium,2026-08-13,23029,239.2,100+ miles,First Light Data Center,"Bedford, NH",2026 Q3
+72606,"Peru, Oxford County",Maine,Moratorium,2026-11-03,23017,114.1,100+ miles,First Light Data Center,"Bedford, NH",2026 Q4
+72607,"Sanford, York County",Maine,Moratorium,2026-08-04,23031,53.6,50–100 miles,First Light Data Center,"Bedford, NH",2026 Q3
+72608,"Scarborough, Cumberland County",Maine,Moratorium,2026-04-01,23005,83.3,50–100 miles,First Light Data Center,"Bedford, NH",2026 Q2
+72609,"Warren, Knox County",Maine,Moratorium,2026-05-19,23013,142.4,100+ miles,First Light Data Center,"Bedford, NH",2026 Q2
+72610,"Wells, York County",Maine,Moratorium,2026-06-16,23031,53.6,50–100 miles,First Light Data Center,"Bedford, NH",2026 Q2
+72611,"Wiscasset, Lincoln County",Maine,Moratorium,2026-11-03,23015,124.1,100+ miles,First Light Data Center,"Bedford, NH",2026 Q4
+72612,Baltimore City,Maryland,Moratorium,2026-06-16,24510,2.6,Under 25 miles,Tidepoint,"Baltimore, MD",2026 Q2
+72613,Baltimore County,Maryland,Zoning; Transparency; Energy Planning; Employment; Utility Rates; Water; Noise; Air Quality,2026-01-05,24005,9.7,Under 25 miles,BWI1,"Owings Mills, MD",2026 Q1
+72614,Baltimore County,Maryland,Moratorium,2026-09-22,24005,9.7,Under 25 miles,BWI1,"Owings Mills, MD",2026 Q3
+72615,Calvert County,Maryland,Moratorium,2026-08-28,24009,37.1,25–50 miles,VA 95 BUILDING NINE LP,"Springfield, VA",2026 Q3
+72616,Carroll County,Maryland,Moratorium,2026-02-01,24013,14.7,Under 25 miles,BWI1,"Owings Mills, MD",2026 Q1
+72618,Harford County,Maryland,Ban; Noise; Water; Energy Planning,2026-06-10,24025,24.7,Under 25 miles,Tidepoint,"Baltimore, MD",2026 Q2
+72619,Howard County,Maryland,Moratorium,2026-06-01,24027,13.5,Under 25 miles,Prosperity Drive Data Center,"Silver Spring, MD",2026 Q2
+72620,Montgomery County,Maryland,Moratorium,2026-07-28,24031,13.7,Under 25 miles,CYXTERA COLOCATION,"Sterling, VA",2026 Q3
+72621,Prince George's County,Maryland,Moratorium,2025-09-16,24033,17.0,Under 25 miles,Prosperity Drive Data Center,"Silver Spring, MD",2025 Q3
+72622,Queen Anne's County,Maryland,Moratorium,2026-06-04,24035,33.6,25–50 miles,Tidepoint,"Baltimore, MD",2026 Q2
+72623,"Greenfield, Franklin County",Massachusetts,Moratorium,2026-09-16,25011,62.0,50–100 miles,First Light Data Center,"Bedford, NH",2026 Q3
+72624,"Lowell, Middlesex County",Massachusetts,Moratorium,2026-03-10,25017,17.0,Under 25 miles,Medford Data Center,"Medford, MA",2026 Q1
+72625,"Shutesbury, Franklin County",Massachusetts,Moratorium,2025-09-30,25011,62.0,50–100 miles,First Light Data Center,"Bedford, NH",2025 Q3
+72626,"Westfield, Hampden County",Massachusetts,Moratorium,2026-07-06,25013,80.8,50–100 miles,First Light Data Center,"Bedford, NH",2026 Q3
+72627,"Armada Township, Macomb County",Michigan,Moratorium,2026-01-14,26099,111.8,100+ miles,CLE2,"Cleveland, OH",2026 Q1
+72628,"Augusta Township, Washtenaw County",Michigan,Land Use; Zoning,2026-02-01,26161,117.3,100+ miles,Hyperscale Data Michigan Data Center,"Dowagiac, MI",2026 Q1
+72630,"Big Rapids Township, Mecosta County",Michigan,Zoning; Ban,2025-12-02,26107,120.4,100+ miles,Hyperscale Data Michigan Data Center,"Dowagiac, MI",2025 Q4
+72631,"Comstock Township, Kalamazoo County",Michigan,Moratorium,2026-03-16,26077,34.0,25–50 miles,Hyperscale Data Michigan Data Center,"Dowagiac, MI",2026 Q1
+72632,"Dearborn Heights, Wayne County",Michigan,Moratorium,2026-02-24,26163,105.8,100+ miles,CLE2,"Cleveland, OH",2026 Q1
+72633,"Detroit, Wayne County",Michigan,Zoning,2019-08-07,26163,105.8,100+ miles,CLE2,"Cleveland, OH",2019 Q3
+72634,"Dundee Township, Monroe County",Michigan,Moratorium,2025-10-14,26115,107.0,100+ miles,CLE2,"Cleveland, OH",2025 Q4
+72635,"East Lansing, Ingham County",Michigan,Moratorium,2026-03-17,26065,97.6,50–100 miles,Hyperscale Data Michigan Data Center,"Dowagiac, MI",2026 Q1
+72636,"Flint, Genesee County",Michigan,Moratorium,2026-06-08,26049,141.1,100+ miles,Hyperscale Data Michigan Data Center,"Dowagiac, MI",2026 Q2
+72637,"Grand Blanc Township, Genesee County",Michigan,Moratorium,2026-01-21,26049,141.1,100+ miles,Hyperscale Data Michigan Data Center,"Dowagiac, MI",2026 Q1
+72638,"Green Charter Township, Mecosta County",Michigan,Moratorium,2025-12-09,26107,120.4,100+ miles,Hyperscale Data Michigan Data Center,"Dowagiac, MI",2025 Q4
+72639,"Haring Township, Wexford County",Michigan,Moratorium,2026-07-14,26165,157.5,100+ miles,Expedient Milwaukee (MKE1) Data Center,"Franklin, WI",2026 Q3
+72642,"Kalamazoo, Kalamazoo County",Michigan,Moratorium,2026-08-17,26077,34.0,25–50 miles,Hyperscale Data Michigan Data Center,"Dowagiac, MI",2026 Q3
+72643,"Manchester Township, Washtenaw County",Michigan,Moratorium,2025-10-14,26161,117.3,100+ miles,Hyperscale Data Michigan Data Center,"Dowagiac, MI",2025 Q4
+72644,"Marengo Township, Calhoun County",Michigan,Moratorium,2026-02-24,26025,58.7,50–100 miles,Hyperscale Data Michigan Data Center,"Dowagiac, MI",2026 Q1
+72645,"Mason, Ingham County",Michigan,Zoning,2026-02-02,26065,97.6,50–100 miles,Hyperscale Data Michigan Data Center,"Dowagiac, MI",2026 Q1
+72646,"Meridian Township, Ingham County",Michigan,Moratorium,2026-05-19,26065,97.6,50–100 miles,Hyperscale Data Michigan Data Center,"Dowagiac, MI",2026 Q2
+72648,"Northville, Oakland, Wayne Counties",Michigan,Moratorium,2026-01-06,26163,105.8,100+ miles,CLE2,"Cleveland, OH",2026 Q1
+72649,"Northville, Wayne County",Michigan,Moratorium,2026-01-06,26163,105.8,100+ miles,CLE2,"Cleveland, OH",2026 Q1
+72650,"Pittsfield Township, Washtenaw County",Michigan,Moratorium,2025-11-20,26161,117.3,100+ miles,Hyperscale Data Michigan Data Center,"Dowagiac, MI",2025 Q4
+72651,"Pontiac, Oakland County",Michigan,Moratorium,2026-01-21,26125,126.0,100+ miles,CLE2,"Cleveland, OH",2026 Q1
+72652,"Saginaw, Saginaw County",Michigan,Moratorium,2026-01-13,26145,139.4,100+ miles,Hyperscale Data Michigan Data Center,"Dowagiac, MI",2026 Q1
+72653,"Saline, Washtenaw County",Michigan,Moratorium,2026-01-12,26161,117.3,100+ miles,Hyperscale Data Michigan Data Center,"Dowagiac, MI",2026 Q1
+72654,"Springfield Township, Oakland County",Michigan,Moratorium,2026-01-07,26125,126.0,100+ miles,CLE2,"Cleveland, OH",2026 Q1
+72655,"Sterling Heights, Macomb County",Michigan,Moratorium,2026-02-03,26099,111.8,100+ miles,CLE2,"Cleveland, OH",2026 Q1
+72656,"Washington Township, Macomb County",Michigan,Moratorium,2026-05-23,26099,111.8,100+ miles,CLE2,"Cleveland, OH",2026 Q2
+72657,"Waterford Township, Oakland County",Michigan,Moratorium,2026-03-23,26125,126.0,100+ miles,CLE2,"Cleveland, OH",2026 Q1
+72658,"White River Township, Muskegon County",Michigan,Moratorium,2026-02-18,26121,89.8,50–100 miles,Hyperscale Data Michigan Data Center,"Dowagiac, MI",2026 Q1
+72659,"Wixom, Oakland County",Michigan,Moratorium,2026-03-24,26125,126.0,100+ miles,CLE2,"Cleveland, OH",2026 Q1
+72660,"Ypsilanti Township, Washtenaw County",Michigan,Land Use; Zoning,2025-08-22,26161,117.3,100+ miles,Hyperscale Data Michigan Data Center,"Dowagiac, MI",2025 Q3
+72661,"Ypsilanti Township, Washtenaw County",Michigan,Moratorium,2026-04-22,26161,117.3,100+ miles,Hyperscale Data Michigan Data Center,"Dowagiac, MI",2026 Q2
+72662,"Bloomington, Hennepin County",Minnesota,Noise; Zoning,2024-09-05,27053,11.1,Under 25 miles,Cologix MN3 Minneapolis Data Center,"Minneapolis, MN",2024 Q3
+72663,"Brainerd, Crow Wing County",Minnesota,Zoning; Data Center Definition,2025-05-05,27035,111.6,100+ miles,Cologix MN3 Minneapolis Data Center,"Minneapolis, MN",2025 Q2
+72664,"Cannon Falls, Goodhue County",Minnesota,Zoning,2025-08-12,27049,36.2,25–50 miles,DataBank Data Center,"Eagan, MN",2025 Q3
+72665,"Eagan, Dakota County",Minnesota,Moratorium,2026-02-12,27037,12.2,Under 25 miles,DataBank Data Center,"Eagan, MN",2026 Q1
+72666,"Hutchinson, McLeod County",Minnesota,Zoning,2025-09-09,27085,50.9,50–100 miles,Cologix MN3 Minneapolis Data Center,"Minneapolis, MN",2025 Q3
+72667,"Inver Grove Heights, Dakota County",Minnesota,Moratorium,2026-06-26,27037,12.2,Under 25 miles,DataBank Data Center,"Eagan, MN",2026 Q2
+72668,"Minneapolis, Hennepin County",Minnesota,Moratorium,2026-06-25,27053,11.1,Under 25 miles,Cologix MN3 Minneapolis Data Center,"Minneapolis, MN",2026 Q2
+72669,"North Mankato, Nicollet County",Minnesota,Moratorium,2026-09-21,27103,63.8,50–100 miles,DataBank Data Center,"Eagan, MN",2026 Q3
+72670,"Woodberry, Washington County",Minnesota,Moratorium,2026-09-23,27163,18.7,Under 25 miles,Cologix MN3 Minneapolis Data Center,"Minneapolis, MN",2026 Q3
+72671,"Jackson, Hinds County",Mississippi,Moratorium,2026-07-14,28049,30.4,25–50 miles,Amazon Madison Mega Site,"Canton, MS",2026 Q3
+72672,"Camdenton, Camden County",Missouri,Moratorium,2026-05-05,29029,126.4,100+ miles,Harrison Data Center,"Harrison, AR",2026 Q2
+72673,"Independence, Jackson County",Missouri,Moratorium,2026-07-06,29095,25.7,25–50 miles,Meta Data Kansas City Center,"Kansas City, MO",2026 Q3
+72674,Jackson County,Missouri,Moratorium,2026-06-22,29095,25.7,25–50 miles,Meta Data Kansas City Center,"Kansas City, MO",2026 Q2
+72675,"Neosho, Newton County",Missouri,Moratorium,2026-07-07,29145,71.6,50–100 miles,Google Pryor Data Center,"Lusta, OK",2026 Q3
+72676,"Springfield, Greene County",Missouri,Moratorium,2026-06-29,29077,73.5,50–100 miles,Harrison Data Center,"Harrison, AR",2026 Q2
+72677,St. Charles County,Missouri,Moratorium,2026-07-13,29183,27.3,25–50 miles,1831 Chestnut Condominium Data Center,"St. Louis, MO",2026 Q3
+72678,"St. Charles, St. Charles County",Missouri,Moratorium,2025-08-26,29183,27.3,25–50 miles,1831 Chestnut Condominium Data Center,"St. Louis, MO",2025 Q3
+72679,"St. Charles, St. Charles County",Missouri,Ban; Zoning,2026-05-19,29183,27.3,25–50 miles,1831 Chestnut Condominium Data Center,"St. Louis, MO",2026 Q2
+72680,Webster County,Missouri,Moratorium,2026-06-16,29225,74.5,50–100 miles,Harrison Data Center,"Harrison, AR",2026 Q2
+72682,Missoula County,Montana,Moratorium,2026-07-09,30063,154.8,100+ miles,TierPoint - Spokane Data Center (SPO03),"Liberty Lake, WA",2026 Q3
+72683,Cass County,Nebraska,Moratorium,2026-08-11,31025,14.4,Under 25 miles,Meta Data Center,"Springfield, NE",2026 Q3
+72684,"City of Broken Bow, Custer County",Nebraska,Moratorium,2026-07-15,31041,162.5,100+ miles,Lincoln Data Centers,"Lincoln, NE",2026 Q3
+72685,Nye County,Nevada,Moratorium; Ban,2026-06-02,32023,144.9,100+ miles,Novva Data Center,"Las Vegas, NV",2026 Q2
+72686,"Reno, Washoe County",Nevada,Moratorium,2026-05-14,32031,75.8,50–100 miles,Apple Data Center,"Sparks, NV",2026 Q2
+72687,"Nottingham, Rockingham County",New Hampshire,Moratorium,2026-09-08,33015,17.6,Under 25 miles,First Light Data Center,"Bedford, NH",2026 Q3
+72688,"Andover Township, Sussex County",New Jersey,Ban,2026-05-28,34037,36.4,25–50 miles,GI Partners Data Center,"Nutley, NJ",2026 Q2
+72689,"Millville, Cumberland County",New Jersey,Ban,2026-05-19,34011,36.1,25–50 miles,Tierpoint Philadelphia Navy Yard Data Center,"Philadelphia, PA",2026 Q2
+72690,"Pemberton Township, Burlington County",New Jersey,Ban,2026-02-20,34005,24.2,Under 25 miles,Philadelphia Vanguard Data Center,"Philadelphia, PA",2026 Q1
+72691,"Red Bank, Monmouth County",New Jersey,Ban,2026-06-11,34025,11.2,Under 25 miles,NJFX,"Wall, NJ",2026 Q2
+72692,"Sayreville, Middlesex County",New Jersey,Moratorium,2026-07-20,34023,13.6,Under 25 miles,QTS,"East Windsor, NJ",2026 Q3
+72693,Santa Fe County,New Mexico,Moratorium,2026-06-30,35049,47.8,25–50 miles,H5 Data Center,"Albuquerque, NM",2026 Q2
+72694,Sierra County,New Mexico,Moratorium,2026-07-21,35051,55.3,50–100 miles,Aerospace Data Facility Southwest,"Las Cruces, NM",2026 Q3
+72695,Socorro County,New Mexico,Moratorium,2026-06-09,35053,76.1,50–100 miles,bigbyte.cc Corp. Data Center,"Albuquerque, NM",2026 Q2
+72696,"Auburn, Cayuga County",New York,Moratorium,2026-08-06,36011,25.9,25–50 miles,Vulcan Infrastructure and Power Inc (formerly Greenidge Generation Yates County facility),"Dresden, NY",2026 Q3
+72697,"Brookhaven, Suffolk County",New York,Moratorium,2026-07-16,36103,60.0,50–100 miles,Orangeburg Data Center,"Orangeburg, NY",2026 Q3
+72698,"Clifton Park, Saratoga County",New York,Moratorium,2026-07-07,36091,121.8,100+ miles,First Light Data Center,"Bedford, NH",2026 Q3
+72699,"East Greenbush, Rensselaer County",New York,Moratorium,2026-07-15,36083,104.7,100+ miles,First Light Data Center,"Bedford, NH",2026 Q3
+72700,"Lysander, Onondaga County",New York,Moratorium,2026-05-07,36067,44.3,25–50 miles,Vulcan Infrastructure and Power Inc (formerly Greenidge Generation Yates County facility),"Dresden, NY",2026 Q2
+72701,"Newfield, Tompkins County",New York,Moratorium,2026-07-09,36109,28.6,25–50 miles,Vulcan Infrastructure and Power Inc (formerly Greenidge Generation Yates County facility),"Dresden, NY",2026 Q3
+72702,"Newport, Herkimer County",New York,Moratorium,2026-08-10,36043,106.1,100+ miles,Global AI,"Endicott, NY",2026 Q3
+72703,"Orangetown, Rockland County",New York,Zoning,2023-10-10,36087,8.0,Under 25 miles,DataBank LGA3 and LGA4,"Orangeburg, NY",2023 Q4
+72704,"Orangetown, Rockland County",New York,Moratorium,2026-08-25,36087,8.0,Under 25 miles,DataBank LGA3 and LGA4,"Orangeburg, NY",2026 Q3
+72705,"Perth, Fulton County",New York,Moratorium,2026-06-04,36035,108.1,100+ miles,Global AI,"Endicott, NY",2026 Q2
+72706,"Schroeppel, Oswego County",New York,Moratorium,2026-07-14,36075,65.8,50–100 miles,Vulcan Infrastructure and Power Inc (formerly Greenidge Generation Yates County facility),"Dresden, NY",2026 Q3
+72707,"Tonawanda, Erie County",New York,Moratorium,2026-08-04,36029,11.1,Under 25 miles,H5 Data Centers Buffalo,"Buffalo, NY",2026 Q3
+72708,Alamance County,North Carolina,Moratorium,2026-08-17,37001,36.9,25–50 miles,Crexi Cryptomine,"High Point, NC",2026 Q3
+72709,"Boone, Watauga County",North Carolina,Moratorium,2026-03-23,37189,50.7,50–100 miles,Apple Maiden Data Center,"Maiden, NC",2026 Q1
+72710,Brunswick County,North Carolina,Zoning; Land Use,2023-10-17,37019,163.6,100+ miles,Crexi Cryptomine,"High Point, NC",2023 Q4
+72712,"Canton, Haywood County",North Carolina,Moratorium,2026-02-11,37087,24.3,Under 25 miles,DartPoints Data Center,"Asheville, NC",2026 Q1
+72713,"Cary, Wake County",North Carolina,Moratorium,2026-08-27,37183,63.3,50–100 miles,Microsoft Data Center,"Boydton, VA",2026 Q3
+72714,"Charlotte, Mecklenburg County",North Carolina,Moratorium,2026-06-08,37119,1.8,Under 25 miles,CLT10 Data Center,"Charlotte, NC",2026 Q2
+72715,Chatham County,North Carolina,Moratorium,2026-02-11,37037,46.5,25–50 miles,Crexi Cryptomine,"High Point, NC",2026 Q1
+72716,Durham County,North Carolina,Moratorium,2026-08-24,37063,52.4,50–100 miles,Microsoft Data Center,"Boydton, VA",2026 Q3
+72717,Edgecombe County,North Carolina,Land Use,2025-11-03,37065,68.4,50–100 miles,Microsoft Data Center,"Boydton, VA",2025 Q4
+72718,Edgecombe County,North Carolina,Moratorium,2026-08-03,37065,68.4,50–100 miles,Microsoft Data Center,"Boydton, VA",2026 Q3
+72719,"Farmville, Pitt County",North Carolina,Moratorium,2026-08-03,37147,93.5,50–100 miles,Microsoft Data Center,"Boydton, VA",2026 Q3
+72720,Gates County,North Carolina,Moratorium,2025-12-17,37073,38.6,25–50 miles,EdgeConneX Norfolk,"Norfolk, VA",2025 Q4
+72721,"Greensboro, Guilford County",North Carolina,Moratorium,2026-08-18,37081,17.9,Under 25 miles,Crexi Cryptomine,"High Point, NC",2026 Q3
+72722,"Greenville, Pitt County",North Carolina,Zoning,2022-01-01,37147,93.5,50–100 miles,Microsoft Data Center,"Boydton, VA",2022 Q1
+72723,Harnett County,North Carolina,Moratorium,2026-05-04,37085,76.1,50–100 miles,Crexi Cryptomine,"High Point, NC",2026 Q2
+72724,Haywood County,North Carolina,Land Use,2023-11-06,37087,24.3,Under 25 miles,DartPoints Data Center,"Asheville, NC",2023 Q4
+72725,"Holly Springs, Wake County",North Carolina,Moratorium,2026-06-16,37183,63.3,50–100 miles,Microsoft Data Center,"Boydton, VA",2026 Q2
+72726,Jackson County,North Carolina,Moratorium,2026-08-18,37099,35.7,25–50 miles,DartPoints Data Center,"Asheville, NC",2026 Q3
+72727,Madison County,North Carolina,Zoning; Land Use,2023-06-16,37115,26.8,25–50 miles,DartPoints Data Center,"Asheville, NC",2023 Q2
+72728,Nash County,North Carolina,Moratorium,2026-09-08,37127,53.6,50–100 miles,Microsoft Data Center,"Boydton, VA",2026 Q3
+72729,Northampton County,North Carolina,Zoning,2020-11-16,37131,57.2,50–100 miles,Microsoft Data Center,"Boydton, VA",2020 Q4
+72730,Northampton County,North Carolina,Moratorium,2026-05-04,37131,57.2,50–100 miles,Microsoft Data Center,"Boydton, VA",2026 Q2
+72731,Orange County,North Carolina,Moratorium,2026-04-21,37135,52.4,50–100 miles,Crexi Cryptomine,"High Point, NC",2026 Q2
+72732,Pitt County,North Carolina,Zoning,2021-08-18,37147,93.5,50–100 miles,Microsoft Data Center,"Boydton, VA",2021 Q3
+72733,"Southport, Brunswick County",North Carolina,Moratorium,2026-09-10,37019,163.6,100+ miles,Crexi Cryptomine,"High Point, NC",2026 Q3
+72734,"Statesville, Iredell County",North Carolina,Moratorium,2026-09-14,37097,26.5,25–50 miles,Apple Maiden Data Center,"Maiden, NC",2026 Q3
+72735,Surry County,North Carolina,Moratorium,2026-07-20,37171,38.9,25–50 miles,"WhiteFiber/ Enovum Data Center, NC-1/ MAD01","Madison, NC",2026 Q3
+72736,Swain County,North Carolina,Moratorium,2026-04-21,37173,52.6,50–100 miles,DartPoints Data Center,"Asheville, NC",2026 Q2
+72737,"Waxhaw, Union County",North Carolina,Moratorium,2026-08-11,37179,23.6,Under 25 miles,CLT10 Data Center,"Charlotte, NC",2026 Q3
+72738,"Whiteville, Columbus County",North Carolina,Moratorium,2026-08-25,37047,138.7,100+ miles,Crexi Cryptomine,"High Point, NC",2026 Q3
+72739,"Wilson, Wilson County",North Carolina,Moratorium,2026-05-21,37195,71.9,50–100 miles,Microsoft Data Center,"Boydton, VA",2026 Q2
+72740,"Woodfin, Buncombe County",North Carolina,Moratorium,2026-05-19,37021,8.7,Under 25 miles,DartPoints Data Center,"Asheville, NC",2026 Q2
+72741,Barnes County,North Dakota,Moratorium,2026-05-19,38003,29.4,25–50 miles,CoreWeave/ Applied Digital,"Jamestown, ND",2026 Q2
+72743,"Ashville, Pickaway County",Ohio,Moratorium,2026-07-01,39129,14.6,Under 25 miles,Columbus Data Center,"Columbus, OH",2026 Q3
+72744,"Barberton, Summit County",Ohio,Moratorium; Ban,2025-11-20,39153,6.0,Under 25 miles,Viking Data Centers,"Akron, OH",2025 Q4
+72745,"Braceville Township, Trumbull County",Ohio,Moratorium,2026-06-02,39155,41.5,25–50 miles,Viking Data Centers,"Akron, OH",2026 Q2
+72746,"Cincinnati, Hamilton County",Ohio,Moratorium,2026-02-01,39061,6.2,Under 25 miles,H5 Data Center,"Cincinnati, OH",2026 Q1
+72747,"Hubbard, Trumbull County",Ohio,Moratorium; Transparency,2026-06-02,39155,41.5,25–50 miles,Viking Data Centers,"Akron, OH",2026 Q2
+72748,"Ironton, Lawrence County",Ohio,Moratorium,2026-02-12,39087,90.0,50–100 miles,Columbus Data Center,"Columbus, OH",2026 Q1
+72749,"Ironton, Lawrence County",Ohio,Zoning; Land Use,2026-05-14,39087,90.0,50–100 miles,Columbus Data Center,"Columbus, OH",2026 Q2
+72750,"Jackson Township, Franklin County",Ohio,Moratorium,2026-05-13,39049,7.2,Under 25 miles,CMH1,"Upper Arlington, OH",2026 Q2
+72751,"Jerome Township, Union County",Ohio,Land Use; Zoning,2026-03-17,39159,18.7,Under 25 miles,CMH2,"Dublin, OH",2026 Q1
+72752,"Jerome Township, Union County",Ohio,Moratorium,2026-09-03,39159,18.7,Under 25 miles,CMH2,"Dublin, OH",2026 Q3
+72753,"Lordstown, Trumbull County",Ohio,Moratorium,2026-07-05,39155,41.5,25–50 miles,Viking Data Centers,"Akron, OH",2026 Q3
+72754,"Massillon, Stark County",Ohio,Moratorium,2026-04-06,39151,4.6,Under 25 miles,Canton Data Center,"Canton, OH",2026 Q2
+72755,"Massillon, Stark County",Ohio,Zoning; Land Use,2026-08-03,39151,4.6,Under 25 miles,Canton Data Center,"Canton, OH",2026 Q3
+72756,"Maumee, Lucas County",Ohio,Moratorium,2026-02-02,39095,106.7,100+ miles,CMH3,"Lewis Center, OH",2026 Q1
+72757,"Monclova Township, Lucas County",Ohio,Moratorium,2026-02-18,39095,106.7,100+ miles,CMH3,"Lewis Center, OH",2026 Q1
+72758,"Muhlenberg Township, Pickaway County",Ohio,Moratorium,2026-02-02,39129,14.6,Under 25 miles,Columbus Data Center,"Columbus, OH",2026 Q1
+72759,"New Albany, Franklin, Licking Counties",Ohio,Tax Exemption,2024-10-02,39049,7.2,Under 25 miles,CMH1,"Upper Arlington, OH",2024 Q4
+72760,"Niles, Trumbull County",Ohio,Moratorium,2026-05-20,39155,41.5,25–50 miles,Viking Data Centers,"Akron, OH",2026 Q2
+72761,"Norton, Summit County",Ohio,Moratorium,2025-12-01,39153,6.0,Under 25 miles,Viking Data Centers,"Akron, OH",2025 Q4
+72762,"Perry Township, Stark County",Ohio,Tax Exemption,2026-03-24,39151,4.6,Under 25 miles,Canton Data Center,"Canton, OH",2026 Q1
+72763,"Plain Township, Stark County",Ohio,Moratorium,2026-03-27,39151,4.6,Under 25 miles,Canton Data Center,"Canton, OH",2026 Q1
+72764,"Plain, Athens County",Ohio,Moratorium,2026-03-01,39009,62.1,50–100 miles,Columbus Data Center,"Columbus, OH",2026 Q1
+72765,"Pleasant Township, Franklin County",Ohio,Moratorium; Ban,2026-02-24,39049,7.2,Under 25 miles,CMH1,"Upper Arlington, OH",2026 Q1
+72766,"South Bloomfield, Pickaway County",Ohio,Moratorium; Zoning; Land Use,2025-12-19,39129,14.6,Under 25 miles,Columbus Data Center,"Columbus, OH",2025 Q4
+72767,"South Point, Lawrence County",Ohio,Moratorium,2026-05-12,39087,90.0,50–100 miles,Columbus Data Center,"Columbus, OH",2026 Q2
+72768,"Vienna, Trumbull County",Ohio,Moratorium,2026-02-17,39155,41.5,25–50 miles,Viking Data Centers,"Akron, OH",2026 Q1
+72770,"Washington Township, Delaware, Franklin, Union Counties",Ohio,Moratorium,2025-12-08,39049,7.2,Under 25 miles,CMH1,"Upper Arlington, OH",2025 Q4
+72771,"Washington Township, Montgomery County",Ohio,Moratorium,2026-04-21,39113,39.2,25–50 miles,Amazon Jeffersonville Data Center,"Jeffersonville, OH",2026 Q2
+72772,"Washington, Montgomery County",Ohio,Moratorium,2026-04-20,39113,39.2,25–50 miles,Amazon Jeffersonville Data Center,"Jeffersonville, OH",2026 Q2
+72773,"Waterville, Lucas County",Ohio,Moratorium,2025-12-08,39095,106.7,100+ miles,CMH3,"Lewis Center, OH",2025 Q4
+72774,"Waterville, Lucas County",Ohio,Zoning,2025-09-10,39095,106.7,100+ miles,CMH3,"Lewis Center, OH",2025 Q3
+72775,"Broken Arrow, Tulsa County",Oklahoma,Moratorium,2026-06-15,40143,5.9,Under 25 miles,Tierpoint Data Center,"Tulsa, OK",2026 Q2
+72776,"Edmond, Oklahoma County",Oklahoma,Moratorium,2026-06-08,40109,6.5,Under 25 miles,Cerebras Systems Data Center,"Oklahoma City, OK",2026 Q2
+72777,"Luther, Oklahoma County",Oklahoma,Moratorium,2026-06-17,40109,6.5,Under 25 miles,Cerebras Systems Data Center,"Oklahoma City, OK",2026 Q2
+72778,"Marlow, Stephens County",Oklahoma,Moratorium,2026-08-25,40137,66.5,50–100 miles,Valor C3 Data Center,"Oklahoma City, OK",2026 Q3
+72779,"Norman, Cleveland County",Oklahoma,Moratorium,2026-06-23,40027,21.7,Under 25 miles,Valor C3 Data Center,"Oklahoma City, OK",2026 Q2
+72780,"Oklahoma City, Oklahoma County",Oklahoma,Moratorium,2026-04-21,40109,6.5,Under 25 miles,Cerebras Systems Data Center,"Oklahoma City, OK",2026 Q2
+72781,"Pawhuska, Osage County",Oklahoma,Moratorium,2026-04-14,40113,37.1,25–50 miles,Cherokee Data Center,"Tulsa, OK",2026 Q2
+72782,"Shawnee, Pottawatomie County",Oklahoma,Moratorium,2026-08-17,40125,39.5,25–50 miles,Cerebras Systems Data Center,"Oklahoma City, OK",2026 Q3
+72783,"Tulsa, Tulsa County",Oklahoma,Moratorium,2026-03-25,40143,5.9,Under 25 miles,Tierpoint Data Center,"Tulsa, OK",2026 Q1
+72784,"Hillsboro, Washington County",Oregon,Moratorium,2026-07-27,41067,7.7,Under 25 miles,Flexential Hillsboro 5,"Hillsboro, OR",2026 Q3
+72785,"Hood River, Hood River County",Oregon,Moratorium,2026-04-13,41027,60.0,50–100 miles,Flexential Hillsboro 2,"Hillsboro, OR",2026 Q2
+72787,"Salem, Marion County",Oregon,Moratorium,2026-09-21,41047,47.0,25–50 miles,Flexential Hillsboro 2,"Hillsboro, OR",2026 Q3
+72788,"Woodburn, Marion County",Oregon,Moratorium,2026-09-14,41047,47.0,25–50 miles,Flexential Hillsboro 2,"Hillsboro, OR",2026 Q3
+72789,"Adams, Butler County",Pennsylvania,Moratorium,2026-06-22,42019,12.4,Under 25 miles,Iron Mountain Data Center,"Boyers, PA",2026 Q2
+72790,"Bensalem, Bucks County",Pennsylvania,Moratorium,2026-06-08,42017,16.2,Under 25 miles,Philadelphia Vanguard Data Center,"Philadelphia, PA",2026 Q2
+72791,"Butler, Luzerne County",Pennsylvania,Moratorium,2026-05-12,42079,10.8,Under 25 miles,Nautilus crypto mine,"Berwick, PA",2026 Q2
+72792,"Cummings, Lycoming County",Pennsylvania,Moratorium,2026-07-14,42081,50.7,50–100 miles,Nautilus crypto mine,"Berwick, PA",2026 Q3
+72794,"Gregg, Union County",Pennsylvania,Moratorium,2026-08-20,42119,45.4,25–50 miles,Centre WISP SCDC1,"State College, PA",2026 Q3
+72795,"Hazle, Luzerne County",Pennsylvania,Moratorium,2026-06-08,42079,10.8,Under 25 miles,Nautilus crypto mine,"Berwick, PA",2026 Q2
+72796,"Lancaster, Butler County",Pennsylvania,Moratorium,2026-07-20,42019,12.4,Under 25 miles,Iron Mountain Data Center,"Boyers, PA",2026 Q3
+72798,"Muncy, Lycoming County",Pennsylvania,Moratorium,2026-04-28,42081,50.7,50–100 miles,Nautilus crypto mine,"Berwick, PA",2026 Q2
+72799,"Olyphant, Lackawanna County",Pennsylvania,Moratorium,2026-04-14,42069,37.4,25–50 miles,Nautilus crypto mine,"Berwick, PA",2026 Q2
+72800,"Watson, Lycoming County",Pennsylvania,Moratorium,2026-07-16,42081,50.7,50–100 miles,Nautilus crypto mine,"Berwick, PA",2026 Q3
+72801,"West Mahanoy, Schuylkill County",Pennsylvania,Moratorium,2026-09-15,42107,25.6,25–50 miles,Direct LTx Cloud Data Center,"Reading, PA",2026 Q3
+72802,"Smithfield, Providence County",Rhode Island,Zoning; Moratorium,2026-06-04,44007,42.7,25–50 miles,Markely Data Center,"Boston, MA",2026 Q2
+72803,Greenville County,South Carolina,Noise,2025-12-02,45045,6.1,Under 25 miles,DC Blox,"Greenville, SC",2025 Q4
+72804,Berkeley County,South Carolina,Land Use; Zoning; Moratorium,2022-08-22,45015,117.5,100+ miles,Edge Presence,"Statesboro, GA",2022 Q3
+72805,Clarendon County,South Carolina,Moratorium,2026-07-14,45027,107.3,100+ miles,York 1 Data Center,"Rock Hill, SC",2026 Q3
+72806,Colleton County,South Carolina,Land Use; Zoning; Data Center Definition,2025-11-10,45029,70.3,50–100 miles,Edge Presence,"Statesboro, GA",2025 Q4
+72807,Colleton County,South Carolina,Moratorium,2026-07-06,45029,70.3,50–100 miles,Edge Presence,"Statesboro, GA",2026 Q3
+72808,Fairfield County,South Carolina,Moratorium,2026-08-10,45039,44.2,25–50 miles,York 1 Data Center,"Rock Hill, SC",2026 Q3
+72809,Greenwood County,South Carolina,Moratorium,2026-07-14,45047,46.8,25–50 miles,DC Blox,"Greenville, SC",2026 Q3
+72810,Kershaw County,South Carolina,Zoning,2025-09-08,45055,56.3,50–100 miles,York 1 Data Center,"Rock Hill, SC",2025 Q3
+72811,Kershaw County,South Carolina,Moratorium,2026-07-21,45055,56.3,50–100 miles,York 1 Data Center,"Rock Hill, SC",2026 Q3
+72812,"Myrtle Beach, Horry County",South Carolina,Transmission,2022-11-08,45051,137.9,100+ miles,CLT10 Data Center,"Charlotte, NC",2022 Q4
+72813,Spartanburg County,South Carolina,Tax Exemption,2026-02-26,45083,21.8,Under 25 miles,DC Blox,"Greenville, SC",2026 Q1
+72814,Spartanburg County,South Carolina,Moratorium,2026-07-21,45083,21.8,Under 25 miles,DC Blox,"Greenville, SC",2026 Q3
+72815,"Aberdeen, Brown County",South Dakota,Moratorium,2026-07-20,46013,100.5,100+ miles,CoreWeave/ Applied Digital,"Jamestown, ND",2026 Q3
+72816,Yankton County,South Dakota,Moratorium,2026-07-21,46135,133.0,100+ miles,Omaha Data Center,"Omaha, NE",2026 Q3
+72817,Anderson County,Tennessee,Moratorium,2026-06-15,47001,87.8,50–100 miles,Duffield Premier Data Center Site,"Duffield, VA",2026 Q2
+72818,"Bristol, Sullivan County",Tennessee,Moratorium,2025-10-07,47163,30.9,25–50 miles,Duffield Premier Data Center Site,"Duffield, VA",2025 Q4
+72819,"Cedar Hill, Robertson County",Tennessee,Moratorium,2026-06-01,47147,22.8,Under 25 miles,Google Clarksville Data Center,"Clarksville, TN",2026 Q2
+72820,"Clinton, Anderson County",Tennessee,Moratorium,2026-06-22,47001,87.8,50–100 miles,Duffield Premier Data Center Site,"Duffield, VA",2026 Q2
+72821,Coffee County,Tennessee,Moratorium,2026-06-09,47031,43.6,25–50 miles,Google Data Center,"Bridgeport, AL",2026 Q2
+72822,"Crossville, Cumberland County",Tennessee,Moratorium,2026-08-11,47035,65.7,50–100 miles,DC Blox,"Chattanooga, TN",2026 Q3
+72823,Cumberland County,Tennessee,Moratorium,2026-06-15,47035,65.7,50–100 miles,DC Blox,"Chattanooga, TN",2026 Q2
+72824,Hamblen County,Tennessee,Moratorium,2026-07-06,47063,42.9,25–50 miles,Duffield Premier Data Center Site,"Duffield, VA",2026 Q3
+72825,Hamilton County,Tennessee,Moratorium,2026-07-15,47065,12.8,Under 25 miles,DC Blox,"Chattanooga, TN",2026 Q3
+72826,"Jonesborough, Washington County",Tennessee,Moratorium,2025-11-03,47179,33.6,25–50 miles,Duffield Premier Data Center Site,"Duffield, VA",2025 Q4
+72827,Knox County,Tennessee,Moratorium,2026-06-22,47093,80.4,50–100 miles,Duffield Premier Data Center Site,"Duffield, VA",2026 Q2
+72828,"Knoxville, Knox County",Tennessee,Moratorium,2026-07-07,47093,80.4,50–100 miles,Duffield Premier Data Center Site,"Duffield, VA",2026 Q3
+72829,Loudon County,Tennessee,Moratorium,2026-06-29,47105,74.0,50–100 miles,DC Blox,"Chattanooga, TN",2026 Q2
+72830,"Loudon, Loudon County",Tennessee,Moratorium,2026-08-24,47105,74.0,50–100 miles,DC Blox,"Chattanooga, TN",2026 Q3
+72831,"McMinnville, Warren County",Tennessee,Moratorium,2026-06-03,47177,52.2,50–100 miles,DC Blox,"Chattanooga, TN",2026 Q2
+72832,Morgan County,Tennessee,Moratorium,2026-06-12,47129,84.4,50–100 miles,DC Blox,"Chattanooga, TN",2026 Q2
+72833,"Nashville, Davidson County",Tennessee,Moratorium,2026-07-21,47037,28.3,25–50 miles,Gallatin Data Center,"Gallatin, TN",2026 Q3
+72834,"Spring City, Rhea County",Tennessee,Moratorium,2026-07-16,47143,45.1,25–50 miles,DC Blox,"Chattanooga, TN",2026 Q3
+72835,Van Buren County,Tennessee,Moratorium,2026-07-20,47175,46.6,25–50 miles,DC Blox,"Chattanooga, TN",2026 Q3
+72836,Washington County,Tennessee,Moratorium,2026-03-23,47179,33.6,25–50 miles,Duffield Premier Data Center Site,"Duffield, VA",2026 Q1
+72837,"Athens, Henderson County",Texas,Ban,2026-08-24,48213,56.9,50–100 miles,Colovore Data Center DFW01,"Mesquite, TX",2026 Q3
+72838,Austin County,Texas,Moratorium,2026-07-27,48015,31.8,25–50 miles,Houston One Data Center,"Katy, TX",2026 Q3
+72839,Hays County,Texas,Moratorium,2026-06-23,48209,21.3,Under 25 miles,Data Foundry 01,"Austin, TX",2026 Q2
+72840,"San Marcos, Hays County",Texas,Ban,2026-06-16,48209,21.3,Under 25 miles,Data Foundry 01,"Austin, TX",2026 Q2
+72841,Box Elder County,Utah,Moratorium,2026-06-10,49003,365.5,100+ miles,Apple Data Center,"Sparks, NV",2026 Q2
+72842,Cache County,Utah,Moratorium,2026-06-23,49005,378.7,100+ miles,CoreSite DE1 Data Center,"Denver, CO",2026 Q2
+72843,Grand County,Utah,Moratorium,2026-07-07,49019,249.9,100+ miles,CoreSite DE1 Data Center,"Denver, CO",2026 Q3
+72844,Iron County,Utah,Moratorium,2026-05-26,49021,146.5,100+ miles,Novva Data Center,"Las Vegas, NV",2026 Q2
+72845,"Logan, Cache County",Utah,Moratorium,2026-06-30,49005,378.7,100+ miles,CoreSite DE1 Data Center,"Denver, CO",2026 Q2
+72846,"Milford, Beaver County",Utah,Moratorium,2026-06-16,49001,175.3,100+ miles,Novva Data Center,"Las Vegas, NV",2026 Q2
+72847,Salt Lake County,Utah,Moratorium,2026-09-15,49035,347.7,100+ miles,Novva Data Center,"Las Vegas, NV",2026 Q3
+72848,"Royalton, Windsor County",Vermont,Moratorium,2026-03-03,50027,72.1,50–100 miles,First Light Data Center,"Bedford, NH",2026 Q1
+72852,Caroline County,Virginia,Land Use; Zoning,2024-10-24,51033,23.2,Under 25 miles,Pixel Factory,"Ashland, VA",2024 Q4
+72853,Chesapeake,Virginia,Land Use; Zoning; Data Center Definition,2026-08-18,51550,13.2,Under 25 miles,EdgeConneX Norfolk,"Norfolk, VA",2026 Q3
+72854,Chesterfield County,Virginia,Land Use; Zoning,2026-01-01,51041,14.2,Under 25 miles,Virginia Information Technologies Agency,"Chester, VA",2026 Q1
+72855,"Christiansburg, Montgomery County",Virginia,Zoning,2026-09-10,51121,2.4,Under 25 miles,Brush Mountain Blacksburg,"Blacksburg, VA",2026 Q3
+72856,Culpeper County,Virginia,Land Use; Zoning,2025-09-02,51047,2.6,Under 25 miles,Equinix Data Center,"Culpeper, VA",2025 Q3
+72857,Culpeper County,Virginia,Zoning,2024-03-28,51047,2.6,Under 25 miles,Equinix Data Center,"Culpeper, VA",2024 Q1
+72859,Fairfax County,Virginia,Land Use; Zoning,2024-09-11,51059,4.0,Under 25 miles,Northrop Grummon Systems Corporation,"Falls Church, VA",2024 Q3
+72860,Fauquier County,Virginia,Land Use; Zoning; Transmission,2023-12-13,51061,9.9,Under 25 miles,Amazon AWS IAD - John Marshall Campus,"Haymarket, VA",2023 Q4
+72861,Fauquier County,Virginia,Transmission,2025-10-10,51061,9.9,Under 25 miles,Amazon AWS IAD - John Marshall Campus,"Haymarket, VA",2025 Q4
+72863,Frederick County,Virginia,Zoning,2024-10-24,51069,13.0,Under 25 miles,Middletown Data Center,"MIddletown, VA",2024 Q4
+72865,Fredericksburg,Virginia,Land Use; Zoning; Water; Noise; Ban,2025-02-26,51630,6.4,Under 25 miles,Vantage Data Center,"Fredericksburg, VA",2025 Q1
+72868,Hanover County,Virginia,Land Use; Zoning,2023-09-27,51085,5.3,Under 25 miles,Pixel Factory,"Ashland, VA",2023 Q3
+72869,Harrisonburg,Virginia,Land Use; Zoning,2025-01-01,51660,48.2,25–50 miles,Swift Culpeper Data Center,"Culpeper, VA",2025 Q1
+72870,Henrico County,Virginia,Land Use; Zoning; Water; Noise,2025-06-01,51087,4.8,Under 25 miles,Richmond Data Center,"Richmond, VA",2025 Q2
+72871,Henry County,Virginia,Land Use; Zoning,2026-08-25,51089,20.2,Under 25 miles,"WhiteFiber/ Enovum Data Center, NC-1/ MAD01","Madison, NC",2026 Q3
+72872,James City County,Virginia,Land Use; Zoning; Water; Noise,2025-09-01,51095,27.0,25–50 miles,Meta Richmond Data Center,"Sandston, VA",2025 Q3
+72873,King George County,Virginia,Land Use; Zoning,2025-03-03,51099,18.6,Under 25 miles,Vantage Data Center,"Fredericksburg, VA",2025 Q1
+72874,King William County,Virginia,Land Use; Zoning,2026-01-29,51101,16.9,Under 25 miles,Bank of America,"Sandston, VA",2026 Q1
+72875,Loudoun County,Virginia,Land Use; Zoning,2025-03-18,51107,3.8,Under 25 miles,NVA06 Campus,"Leesburg, VA",2025 Q1
+72877,Loudoun County,Virginia,Zoning,2025-03-01,51107,3.8,Under 25 miles,NVA06 Campus,"Leesburg, VA",2025 Q1
+72882,Prince William County,Virginia,Noise; Zoning,2026-05-01,51153,1.0,Under 25 miles,MANUCHEHR VENTURES LLC,"Buckhall, VA",2026 Q2
+72883,Prince William County,Virginia,Noise; Zoning,2023-02-23,51153,1.0,Under 25 miles,MANUCHEHR VENTURES LLC,"Buckhall, VA",2023 Q1
+72884,Prince William County,Virginia,Zoning; Land Use,2021-05-18,51153,1.0,Under 25 miles,MANUCHEHR VENTURES LLC,"Buckhall, VA",2021 Q2
+72885,Prince William County,Virginia,Zoning; Land Use,,51153,1.0,Under 25 miles,MANUCHEHR VENTURES LLC,"Buckhall, VA",NaT
+72887,Virginia Beach,Virginia,Moratorium,2026-08-18,51810,13.9,Under 25 miles,EdgeConneX Norfolk,"Norfolk, VA",2026 Q3
+72889,"Warrenton, Fauquier County",Virginia,Land Use; Zoning; Ban,2025-07-08,51061,9.9,Under 25 miles,Amazon AWS IAD - John Marshall Campus,"Haymarket, VA",2025 Q3
+72890,York County,Virginia,Land Use,2025-06-01,51199,32.0,25–50 miles,EdgeConneX Norfolk,"Norfolk, VA",2025 Q2
+72891,"Burien, King County",Washington,Moratorium,2026-06-29,53033,21.1,Under 25 miles,Equinix Data Center,"Kent, WA",2026 Q2
+72892,"Cle Elum, Kittitas County",Washington,Moratorium,2026-07-31,53037,29.2,25–50 miles,Microsoft Malaga Campus,"Malaga, WA",2026 Q3
+72893,"Ellensburg, Kittitas County",Washington,Moratorium,2026-10-05,53037,29.2,25–50 miles,Microsoft Malaga Campus,"Malaga, WA",2026 Q4
+72894,"Federal Way, King County",Washington,Moratorium,2026-07-07,53033,21.1,Under 25 miles,Equinix Data Center,"Kent, WA",2026 Q3
+72895,Kittitas County,Washington,Moratorium,2026-08-10,53037,29.2,25–50 miles,Microsoft Malaga Campus,"Malaga, WA",2026 Q3
+72896,"Marysville, Snohomish County",Washington,Moratorium,2026-07-13,53061,31.4,25–50 miles,Csquare Seattle Data Center,"Lynnwood, WA",2026 Q3
+72897,"Millwood, Spokane County",Washington,Moratorium,2026-07-14,53063,14.8,Under 25 miles,TierPoint - Spokane Data Center (SPO03),"Liberty Lake, WA",2026 Q3
+72898,"Pasco, Franklin County",Washington,Moratorium,2026-07-20,53021,65.7,50–100 miles,Vantage Data Center,"Quincy, WA",2026 Q3
+72899,Pierce County,Washington,Moratorium,2026-08-25,53053,28.0,25–50 miles,Equinix Data Center,"Kent, WA",2026 Q3
+72900,"Renton, King County",Washington,Moratorium,2026-08-17,53033,21.1,Under 25 miles,Equinix Data Center,"Kent, WA",2026 Q3
+72901,"Seattle, King County",Washington,Moratorium,2026-06-09,53033,21.1,Under 25 miles,Equinix Data Center,"Kent, WA",2026 Q2
+72902,Skagit County,Washington,Moratorium,2026-06-01,53057,51.4,50–100 miles,Csquare Seattle Data Center,"Lynnwood, WA",2026 Q2
+72903,Skamania County,Washington,Moratorium,2026-08-18,53059,57.2,50–100 miles,Flexential Hillsboro 2,"Hillsboro, OR",2026 Q3
+72904,Snohomish County,Washington,Moratorium,2026-06-24,53061,31.4,25–50 miles,Csquare Seattle Data Center,"Lynnwood, WA",2026 Q2
+72905,Spokane County,Washington,Moratorium,2026-08-18,53063,14.8,Under 25 miles,TierPoint - Spokane Data Center (SPO03),"Liberty Lake, WA",2026 Q3
+72906,"Spokane, Spokane County",Washington,Moratorium,2026-06-22,53063,14.8,Under 25 miles,TierPoint - Spokane Data Center (SPO03),"Liberty Lake, WA",2026 Q2
+72907,Yakima County,Washington,Moratorium,2026-08-11,53077,68.0,50–100 miles,Microsoft Malaga Campus,"Malaga, WA",2026 Q3
+72908,"Ashwaubenon, Brown County",Wisconsin,Moratorium,2026-06-23,55009,109.9,100+ miles,Expedient Milwaukee (MKE1) Data Center,"Franklin, WI",2026 Q2
+72909,"Bellevue, Brown County",Wisconsin,Moratorium,2026-08-12,55009,109.9,100+ miles,Expedient Milwaukee (MKE1) Data Center,"Franklin, WI",2026 Q3
+72910,"Cassville, Grant County",Wisconsin,Zoning; Moratorium,2026-04-16,55043,29.3,25–50 miles,Dubuque Data Center,"Dubuque, IA",2026 Q2
+72911,Chippewa County,Wisconsin,Moratorium,2026-08-11,55017,92.6,50–100 miles,DataBank Data Center,"Eagan, MN",2026 Q3
+72912,"Cottage Grove, Dane County",Wisconsin,Moratorium,2026-07-20,55025,74.2,50–100 miles,Expedient Milwaukee (MKE1) Data Center,"Franklin, WI",2026 Q3
+72913,Dane County,Wisconsin,Moratorium,2026-06-04,55025,74.2,50–100 miles,Expedient Milwaukee (MKE1) Data Center,"Franklin, WI",2026 Q2
+72914,Dodge County,Wisconsin,Moratorium,2026-08-18,55027,53.0,50–100 miles,Expedient Milwaukee (MKE1) Data Center,"Franklin, WI",2026 Q3
+72915,Grant County,Wisconsin,Moratorium,2026-06-16,55043,29.3,25–50 miles,Dubuque Data Center,"Dubuque, IA",2026 Q2
+72916,Green County,Wisconsin,Moratorium,2026-07-14,55045,57.2,50–100 miles,Dubuque Data Center,"Dubuque, IA",2026 Q3
+72917,"Greenville, Outagamie County",Wisconsin,Zoning; Moratorium,2026-07-13,55087,110.0,100+ miles,Expedient Milwaukee (MKE1) Data Center,"Franklin, WI",2026 Q3
+72918,"Hampden, Columbia County",Wisconsin,Moratorium,2026-05-26,55021,80.0,50–100 miles,Expedient Milwaukee (MKE1) Data Center,"Franklin, WI",2026 Q2
+72919,"Hobart, Brown County",Wisconsin,Moratorium,2026-07-07,55009,109.9,100+ miles,Expedient Milwaukee (MKE1) Data Center,"Franklin, WI",2026 Q3
+72920,"Janesville (Town), Rock County",Wisconsin,Moratorium,2026-08-03,55105,56.7,50–100 miles,DKL Meta Data Center,"DeKalb, IL",2026 Q3
+72921,"Janesville, Rock County",Wisconsin,Moratorium,2026-09-28,55105,56.7,50–100 miles,DKL Meta Data Center,"DeKalb, IL",2026 Q3
+72922,La Crosse County,Wisconsin,Moratorium,2026-06-18,55063,103.4,100+ miles,Dubuque Data Center,"Dubuque, IA",2026 Q2
+72923,"Madison, Dane County",Wisconsin,Moratorium,2026-01-13,55025,74.2,50–100 miles,Expedient Milwaukee (MKE1) Data Center,"Franklin, WI",2026 Q1
+72924,Manitowoc County,Wisconsin,Moratorium,2026-04-28,55071,87.2,50–100 miles,Expedient Milwaukee (MKE1) Data Center,"Franklin, WI",2026 Q2
+72925,Marathon County,Wisconsin,Moratorium,2026-08-25,55073,165.9,100+ miles,DataBank Data Center,"Eagan, MN",2026 Q3
+72926,"Milton, Rock County",Wisconsin,Moratorium,2026-08-18,55105,56.7,50–100 miles,DKL Meta Data Center,"DeKalb, IL",2026 Q3
+72927,Monroe County,Wisconsin,Moratorium,2026-07-22,55081,103.8,100+ miles,Dubuque Data Center,"Dubuque, IA",2026 Q3
+72928,"New Denmark, Brown County",Wisconsin,Moratorium,2026-06-08,55009,109.9,100+ miles,Expedient Milwaukee (MKE1) Data Center,"Franklin, WI",2026 Q2
+72929,Oneida County,Wisconsin,Moratorium,2026-08-18,55085,186.1,100+ miles,DataBank Data Center,"Eagan, MN",2026 Q3
+72930,"Oshkosh, Winnebago County",Wisconsin,Moratorium,2026-09-08,55139,89.8,50–100 miles,Expedient Milwaukee (MKE1) Data Center,"Franklin, WI",2026 Q3
+72931,"Port Washington, Ozaukee County",Wisconsin,Zoning; Land Use; Tax Exemption,2026-04-07,55089,36.0,25–50 miles,Expedient Milwaukee (MKE1) Data Center,"Franklin, WI",2026 Q2
+72932,"Sheboygan, Sheboygan County",Wisconsin,Moratorium,2026-07-20,55117,59.3,50–100 miles,Expedient Milwaukee (MKE1) Data Center,"Franklin, WI",2026 Q3
+72933,"Sun Prairie, Dane County",Wisconsin,Moratorium,2026-09-01,55025,74.2,50–100 miles,Expedient Milwaukee (MKE1) Data Center,"Franklin, WI",2026 Q3
+72934,"Superior, Douglas County",Wisconsin,Moratorium,2026-06-16,55031,119.8,100+ miles,Cologix MN3 Minneapolis Data Center,"Minneapolis, MN",2026 Q2
+72935,"Westport, Dane County",Wisconsin,Moratorium,2026-04-06,55025,74.2,50–100 miles,Expedient Milwaukee (MKE1) Data Center,"Franklin, WI",2026 Q2
+72936,"Wrightstown, Brown County",Wisconsin,Moratorium,2026-07-07,55009,109.9,100+ miles,Expedient Milwaukee (MKE1) Data Center,"Franklin, WI",2026 Q3

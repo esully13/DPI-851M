@@ -1,0 +1,17 @@
+id,locality,state,status,kept,issues,suggested_fix
+72439,Laurens County,Alabama,Passed,True,"county 'Laurens County' is not in Alabama; exists in Georgia, South Carolina","Real mismatch: source is the Laurens County Advertiser (Laurens, SC). Change state to South Carolina."
+72499,Athens-Clarke County,Georgia,Passed,True,county 'Athens-Clarke County' not found in any state,"No fix: Athens-Clarke is a consolidated city-county (Clarke County, GA)."
+72502,Augusta-Richmond County,Georgia,Passed,True,county 'Augusta-Richmond County' not found in any state,"No fix: Augusta-Richmond is a consolidated city-county (Richmond County, GA)."
+72509,DeKalb County,Georgia,Introduced,False,link names California: https://ehq-production-us-california.s3.us-west-1.amazonaws.com/b9d5124d235b0328e0c68c7751c5a2998bd21d6d/original/1764799188/381c084dd7aa922f065564cd288d18f7_Data%20Center%20TA%20Draft%203.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA4KKNQAKIPIPQP5NM%2F20251215%2Fus-west-1%2Fs3%2Faws4_request&X-Amz-Date=20251215T035903Z&X-Amz-Expires=300&X-Amz-SignedHeaders=host&X-Amz-Signature=c29536b767dd5dcb673dd915d32f5acec5f98de0fe5269b74a891bbfcf8bbf4c,"No fix: ""california"" is only the file host (AWS server region)."
+72570,Dubeque County,Iowa,Passed,True,county 'Dubeque County' not found in any state,Typo: Dubeque -> Dubuque County (Iowa is correct).
+72606,"Peru, Oxford County",Maine,,False,no source link,No link; status also blank. Needs a source.
+72610,"Wells, York County",Maine,Passed,True,no source link,No link. Needs a source.
+72611,"Wiscasset, Lincoln County",Maine,Passed,True,no source link,No link. Needs a source.
+72630,"Big Rapids Township, Mecosta County",Michigan,Passed,True,no source link,"Broken link: starts ""ttps://"". Fix to https://. Michigan is correct."
+72669,"North Mankato, Nicolett County",Minnesota,Passed,True,county 'Nicolett County' not found in any state,Typo: Nicolett -> Nicollet County (Minnesota is correct).
+72688,"Andover Township, Sussex County",New Jersey,Passed,True,no source link,No link. Needs a source.
+72758,"Muhlenburg, Pickaway County",Ohio,Passed,True,no source link,No link. Also likely Muhlenberg Township (spelling). Needs a source.
+72772,"Washington, Mongtomery County",Ohio,Passed,True,county 'Mongtomery County' not found in any state,Typo: Mongtomery -> Montgomery County (Ohio is correct).
+72802,"Smithfield, Providence County",Rhode Island,Passed,True,county 'Providence County' is not in Rhode Island; exists in Rhode Island and Providence Plantations,No fix: reference list uses the old Rhode Island name.
+72848,"Royalton, Winsdor County",Vermont,Passed,True,county 'Winsdor County' not found in any state,Typo: Winsdor -> Windsor County (Vermont is correct).
+72860,Fauquier County,Virginia,Signed/Enacted,True,no source link,"No link; source field is text only (""Fauquier Data center policy 2023""). Needs a URL."
