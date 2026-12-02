@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Claude Made This · Data Center Atlas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { color-scheme: dark; --bg: #141917; --surface: #1c2220; --line: #303833; --text: #e7ebe7; --muted: #9ea7a1; --link: #8cc4ff; --accent: #c58cff; }
+  * { box-sizing: border-box; }
+  html, body { overflow-x: clip; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif; }
+  a { color: var(--link); }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+  header.top { border-bottom: 1px solid var(--line); }
+  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  header.top .brand { font-weight: 800; color: var(--text); text-decoration: none; }
+  nav a { color: var(--muted); text-decoration: none; margin-left: 20px; font-size: 15px; white-space: nowrap; }
+  nav a[aria-current="page"] { color: var(--bg); background: var(--text); padding: 6px 12px; border-radius: 999px; }
+  .eyebrow { font: 500 13px/1.4 "IBM Plex Mono", monospace; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 32px 0 8px; }
+  h1 { font-size: clamp(32px, 4.5vw, 50px); line-height: 1.05; margin: 0 0 12px; }
+  h2 { font-size: 22px; line-height: 1.2; margin: 0 0 6px; }
+  .lede { color: var(--muted); max-width: 46em; margin: 0 0 24px; font-size: 17px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; margin: 0 0 24px; }
+  .card > p.sub { color: var(--muted); margin: 0 0 16px; max-width: 50em; }
+  .split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .split h3 { font-size: 15px; margin: 0 0 8px; }
+  .split ul { margin: 0; padding-left: 18px; color: var(--muted); }
+  .split li { margin: 0 0 6px; }
+  .tools { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+  .tools li { border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font-size: 14px; color: var(--muted); }
+  .tools b { color: var(--text); font-weight: 600; }
+  ol.prompts { list-style: none; margin: 0; padding: 0; counter-reset: p var(--start, 0); }
+  ol.prompts li { counter-increment: p; display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 4px 12px; padding: 14px 0; border-top: 1px solid var(--line); }
+  ol.prompts li::before { content: counter(p); font: 500 13px/1.9 "IBM Plex Mono", monospace; color: var(--accent); }
+  ol.prompts blockquote { margin: 0; padding: 0 0 0 12px; border-left: 3px solid var(--accent); color: var(--text); }
+  ol.prompts .result { grid-column: 2; margin: 6px 0 0; color: var(--muted); font-size: 14px; }
+  .note { border: 1px dashed var(--line); border-radius: 8px; padding: 12px 14px; color: var(--muted); font-size: 14px; margin: 16px 0 0; }
+  .note b { color: var(--text); }
+  footer { border-top: 1px solid var(--line); padding: 24px 0 48px; color: var(--muted); font-size: 14px; }
+  footer p { margin: 0 0 8px; }
+  footer .updated { color: var(--text); font-size: 15px; margin-bottom: 16px; }
+  footer .foot-h { font-size: 13px; font-weight: 600; color: var(--text); margin: 0 0 6px; }
+  footer .sources { margin: 0 0 14px; padding-left: 18px; }
+  footer .sources li { margin: 0 0 8px; }
+  footer cite { font-style: normal; display: block; margin-top: 2px; }
+  footer .cav { display: block; margin-top: 6px; color: var(--text); }
+  a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+  @media (max-width: 900px) {
+    header.top .wrap { height: auto; flex-wrap: wrap; gap: 8px 16px; padding-top: 12px; padding-bottom: 12px; }
+    nav { display: flex; flex-wrap: wrap; gap: 6px; }
+    nav a { margin-left: 0; font-size: 14px; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; }
+    nav a[aria-current="page"] { border-color: var(--text); }
+    .split { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 600px) {
+    .card { padding: 14px; }
+    ol.prompts li { grid-template-columns: 30px minmax(0, 1fr); }
+  }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="operating.html">Data Center Atlas</a>
+  <nav><a href="operating.html">Operating Data Centers</a><a href="restrictions.html">Local Restrictions</a><a href="backlash.html">Backlash Next Door</a><a href="process.html" aria-current="page">How Claude Made This</a></nav>
+</div></header>
+
+<main class="wrap">
+  <p class="eyebrow">Process · how this site was built</p>
+  <h1>How Claude made this</h1>
+  <p class="lede">Eileen Sullivan built the Data Center Atlas with Claude, Anthropic's AI assistant, in one long conversation. She set the questions, chose the sources and the design to follow, and approved every data correction; Claude wrote the code, built the pages and charts, and ran the analysis. Below are the major prompts, in order, with what each one produced. Prompts are quoted as written, with typos fixed.</p>
+
+  <section class="card" aria-labelledby="who-h">
+    <h2 id="who-h">Who did what</h2>
+    <div class="split">
+      <div>
+        <h3>Eileen</h3>
+        <ul>
+          <li>Picked the two sources and the reference design (<a href="https://www.mappingdatacenters.com/">mappingdatacenters.com</a>).</li>
+          <li>Wrote the prompts and decided what each page should show.</li>
+          <li>Reviewed proposed data corrections before Claude made them.</li>
+          <li>Signed in to Datawrapper and Flourish so Claude could work in her accounts, and built the first Flourish treemap herself.</li>
+          <li>Reviewed the pages and asked for fixes.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Claude</h3>
+        <ul>
+          <li>Wrote the Python scripts that clean both datasets and rebuild every page (<code>site/scripts/</code>).</li>
+          <li>Built the three pages and their in-page maps and charts (d3).</li>
+          <li>Made and published the Datawrapper charts, and set up the Flourish treemap's hover popups.</li>
+          <li>Ran the distance, timing and regression analyses.</li>
+          <li>Checked every number against the data, and published the site to GitHub Pages.</li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin:18px 0 8px;color:var(--muted)">Tools used</p>
+    <ul class="tools">
+      <li><b>Claude</b> (Anthropic)</li><li><b>Python</b> · pandas, numpy</li><li><b>d3</b> · in-page maps and charts</li>
+      <li><b>Datawrapper</b> · maps, line chart, scatter plots</li><li><b>Flourish</b> · treemap</li><li><b>GitHub Pages</b> · hosting</li>
+    </ul>
+  </section>
+
+  <section class="card" aria-labelledby="s1">
+    <h2 id="s1">1. Setting up and checking the data</h2>
+    <p class="sub">Before building anything, Claude read both sources, reported problems, and fixed them only after Eileen approved.</p>
+    <ol class="prompts" style="--start:0">
+      <li><blockquote>Have Claude save its data-prep and build scripts, the published page and its data files into the folder (for example a <code>site/</code> subfolder).</blockquote><p class="result">Set up the <code>site/</code> folder that every later step writes to, so the whole site can be rebuilt with one command.</p></li>
+      <li><blockquote>Read the "FracTracker Data Centers" tab of Google Sheet 1JJ6kcVo-… List its columns, count rows by status, and flag rows with missing coordinates or dates. Don't build anything yet.</blockquote><p class="result">A profile of the FracTracker data: its columns, counts by status, and rows missing locations or dates.</p></li>
+      <li><blockquote>Read policies.csv from my folder. Count policies by status, type and level (state or local), and show the date range. Keep only local policies with status Passed or Signed/Enacted.</blockquote><p class="result">The 470 passed or enacted local policies the site is built on.</p></li>
+      <li><blockquote>Check each local policy's state against its county and its source link. List any that don't match, and show me the list before correcting anything.</blockquote><p class="result">A list of mismatched locations for review.</p></li>
+      <li><blockquote>I approve. Please change the scripts. For the 6 policies with no usable link, look up the source for each one.</blockquote><p class="result">Corrections written into the cleaning script, so they are reapplied on every refresh, and sources found for the six policies with no usable link.</p></li>
+      <li><blockquote>Brainstorm three ways to tell the story of grassroots resistance to data centers with these two sources. For each, list the pages and charts. Don't build yet.</blockquote><p class="result">Three story outlines; their pieces became the three pages of this site.</p></li>
+    </ol>
+  </section>
+
+  <section class="card" aria-labelledby="s2">
+    <h2 id="s2">2. Local Restrictions page</h2>
+    <ol class="prompts" style="--start:6">
+      <li><blockquote>Build a county map of the local policies. Color each county by its strongest action: ban, then moratorium, then zoning. Show expired moratoria in a lighter color, and use colors that are easy to tell apart.</blockquote><p class="result">The county map, in Datawrapper and on the page, with a colorblind-checked palette.</p></li>
+      <li><blockquote>Can you make it look more like the chart on this site: https://www.mappingdatacenters.com/</blockquote><p class="result">The dark style used across the whole site.</p></li>
+      <li><blockquote>When a county is clicked, list its policies in a side panel with the place, type, date passed and source link. Add a table of states below the map.</blockquote></li>
+      <li><blockquote>Add filters for each policy type, a "hide expired moratoria" checkbox, and summary numbers above the map that update with the filters.</blockquote></li>
+      <li><blockquote>Use the Datawrapper connector to build a line chart with this data. It should be interactive and look like this: https://www.datawrapper.de/_/NBhpu/</blockquote><p class="result">The "Local data center moratoria took off in 2026" line chart.</p></li>
+      <li><blockquote>I tried to make the treemap in Flourish, but the CSV file didn't seem ready. Can you restructure the CSV file so that the resulting treemap would look like this: https://public.flourish.studio/visualisation/31003026/</blockquote><p class="result">A reshaped CSV that Eileen used to build the Flourish treemap.</p></li>
+      <li><blockquote>Can you make the line graph and tree map have a dark format to match the site?</blockquote></li>
+      <li><blockquote>Cite The Data Center Policy Database in the footer with its suggested citation and DOI, and add a "Last updated" date.</blockquote></li>
+    </ol>
+  </section>
+
+  <section class="card" aria-labelledby="s3">
+    <h2 id="s3">3. Operating Data Centers page</h2>
+    <ol class="prompts" style="--start:14">
+      <li><blockquote>Build a symbol map of FracTracker sites with status Operating, all location-confidence levels. Size dots by size class, color them bright orange where community pushback is Yes, and give a dashed outline to sites whose location confidence isn't High.</blockquote></li>
+      <li><blockquote>Add zoom buttons, a hover tooltip, and a side panel with a facility's details and source links when a dot is clicked.</blockquote></li>
+      <li><blockquote>The chart should look like this one: https://www.mappingdatacenters.com/#operating</blockquote></li>
+      <li><blockquote>Add a state table with facilities, hyperscale or mega campuses, sites with a reported MW figure, and total reported MW. Only add single MW values, skip ranges, and explain that under the table. Also, cite FracTracker Alliance in the footer, say that its list of operating sites is still incomplete, and add a "Last updated" date.</blockquote></li>
+    </ol>
+  </section>
+
+  <section class="card" aria-labelledby="s4">
+    <h2 id="s4">4. Putting the site together</h2>
+    <ol class="prompts" style="--start:18">
+      <li><blockquote>Please ensure these two pages are combined into one site.</blockquote></li>
+      <li><blockquote>Check the combined site at desktop and phone widths, in light and dark mode. Fix anything that overlaps, gets cut off or scrolls sideways.</blockquote><p class="result">Phone layouts for the menu, maps and tables.</p></li>
+      <li><blockquote>Instead of Data Center Grassroots Atlas, please have the title and headers just say Data Center Atlas.</blockquote></li>
+    </ol>
+  </section>
+
+  <section class="card" aria-labelledby="s5">
+    <h2 id="s5">5. Backlash Next Door page</h2>
+    <ol class="prompts" style="--start:21">
+      <li><blockquote>Propose two or three methods to test whether local restrictions are geographically related to operating and proposed data centers. Explain the tradeoffs of each. Don't run anything yet.</blockquote></li>
+      <li><blockquote>Use distance bands. For each restriction, compute the straight-line miles to the nearest operating data center and group them into under 25, 25–50, 50–100 and 100+ miles. Show how the mix changes by quarter.</blockquote><p class="result">The animated distance map and the quarterly column chart.</p></li>
+      <li><blockquote>For restrictions since mid-2024, what share came after FracTracker logged a proposal within 25 miles? Compare it with random U.S. towns given the same dates, and report the median gap in months.</blockquote><p class="result">The "proposals first" comparison and the map linking each restriction to the proposal it followed.</p></li>
+      <li><blockquote>For each state, count operating sites, proposals and restrictions. Make two scatter plots on log scales with trend lines, and report a rank correlation for each.</blockquote></li>
+      <li><blockquote>The maps, scatter plots, and other plots should look like this page: https://www.mappingdatacenters.com/#backlash</blockquote></li>
+      <li><blockquote>Run a negative binomial regression of each state's restriction count on log2(1 + operating) and log2(1 + proposed). Show each effect per doubling with 95% intervals in a forest plot, and check whether it holds without Virginia and Texas. Build page 3, "Backlash next door," from these results: an animated map, a quarterly column chart, the scatter plots, the forest plot, plain-language takeaways and a methods note. Add a caveat that outliers may reflect gaps in FracTracker's data.</blockquote><p class="result">The finished Backlash Next Door page.</p></li>
+    </ol>
+  </section>
+
+  <section class="card" aria-labelledby="s6">
+    <h2 id="s6">6. Checking and publishing</h2>
+    <ol class="prompts" style="--start:27">
+      <li><blockquote>Check every number in the text against the data and list any that don't match. Don't fix anything until I've seen the list.</blockquote><p class="result">Eight problems on Backlash Next Door, among them a 60% vs. 61% rounding mismatch and a claim about population that the numbers didn't support.</p></li>
+      <li><blockquote>Fix these eight then check the other two pages.</blockquote><p class="result">Four more problems found on Local Restrictions, all fixed after Eileen approved; dates and chart descriptions are now read from the data so they stay correct.</p></li>
+      <li><blockquote>Make a GitHub Pages version of the site that has all three pages and interactive charts. Push it to my repository … and add a note in the README file that explains what it is and how to open a usable link.</blockquote></li>
+      <li><blockquote>How Claude made this tab with the major prompts. Interactive tree map: when I hover over each state, I would like to see the restriction type and number of local policies.</blockquote><p class="result">This page, and hover popups on the treemap.</p></li>
+    </ol>
+    <p class="note"><b>A note on accuracy:</b> AI tools can make mistakes. Every figure on this site comes from code run on the two datasets, not from Claude's memory, and the number check in step 28 compared the text on every page with the data. The scripts are in this site's repository so anyone can rerun them.</p>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p class="updated"><b>Last updated:</b> <time datetime="2026-12-02">Dec 2, 2026</time></p>
+  <h2 class="foot-h">Sources</h2>
+  <ul class="sources">
+    <li><b>FracTracker Alliance, Open U.S. Data Centers Tracker</b> (operating sites and proposals). Data refreshed Dec 2, 2026; most recent record Oct 27, 2026.<br>
+      <cite>Data centers identified by FracTracker Alliance / © FracTracker Alliance. <a href="https://www.fractracker.org/data-centers">https://www.fractracker.org/data-centers</a></cite>
+      <span class="cav">FracTracker's list of operating data centers is still incomplete.</span></li>
+    <li><b>Data Center Policy Database</b> (local policies, Passed or Signed/Enacted). Data refreshed Nov 30, 2026; most recent record Nov 3, 2026.<br>
+      <cite>Bridges, Lauren, Grace Gould, Catarina Coelho Herrera, Isabella Scoresone, and Jack Hauger. 2026. <i>The Data Center Policy Database</i>. June 1. <a href="https://doi.org/10.17613/PVSTG-4A775">https://doi.org/10.17613/PVSTG-4A775</a></cite></li>
+  </ul>
+</div></footer>
+</body>
+</html>
